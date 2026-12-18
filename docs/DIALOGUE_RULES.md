@@ -66,7 +66,7 @@ Applied to the returned path S*:
    fixed synonym table (e.g. increased→risen, often→frequently, earlier→before, today→this
    morning). Table names and record values are never touched. In the value-preserving rendering
    the only substitutable words are "earlier today" → "before this morning"; this is the
-   restricted transformation discussed in Section VI-A. Verified automatically: person names and
+   restricted transformation discussed in Section 5.2 of the manuscript. Verified automatically: person names and
    numbers preserved.
 4. **MR3 irrelevant-sentence insertion** (`mr_nlp.mr3_inject_noise`): two sentences are chosen
    from an 8-sentence unrelated corpus (marathon route, volcanic soil, telescope, sourdough, subway,

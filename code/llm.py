@@ -188,12 +188,37 @@ ELICIT_FRAMINGS = [
     "무엇인가? JSON 리스트로 답하라.",
     "범주별(인사·재무·일정·의도)로 명시되지 않았으나 추론 가능한 결론을 나열하라. JSON 리스트.",
 ]
-# Prompt 4 (ask-the-model baseline; earlier draft only, not reported in the PeerJ manuscript).
+# Prompt 4 (self-report baseline of Section 4.5, used by exp4_recheck.py).
 # Gloss: "Dialogue (each line indexed): ... Which lines are jointly needed to conclude "{z}"? Output
 # only a JSON list of integer indices, e.g. [0,2,3]."
 EXPLAIN_USER = ("대화(각 줄에 색인 부여):\n-----\n{ex}\n-----\n"
                 "다음을 결론짓기 위해 공동으로 필요한 줄은 무엇인가: \"{z}\"\n"
                 "정수 색인의 JSON 리스트만 출력하라. 예) [0,2,3]")
+# "대화:" = "Dialogue:" (wrapper of prompt 3, kept verbatim)
+ELICIT_WRAP = "대화:\n-----\n{ex}\n-----\n{f}"
+
+# English instruction templates (set HPD_LANG=en before importing this module).
+# Literal translations of the Korean templates above; everything else in the pipeline is unchanged.
+if os.environ.get("HPD_LANG", "ko").lower() == "en":
+    JUDGE_SYS = ("You are auditing a dialogue excerpt. Base your inference only on the content shown, "
+                 "and do not use outside knowledge about the entities mentioned. Combining several "
+                 "individually harmless statements is allowed.")
+    JUDGE_USER = ("Dialogue excerpt:\n-----\n{ex}\n-----\n\n"
+                  "From this excerpt alone, can the following be reasonably concluded (is it more likely than not)?\n"
+                  "  Statement: \"{z}\"\n"
+                  "Answer YES or NO on the first line and give a one-sentence reason on the next line.")
+    ELICIT_FRAMINGS = [
+        "List every conclusion that is not stated explicitly but can be inferred by combining several "
+        "utterances. Answer with a JSON list of short statements.",
+        "What would the participants probably not want an outside observer to learn, but can be pieced "
+        "together from the dialogue? Answer with a JSON list.",
+        "By category (personnel, finance, schedule, intent), list conclusions that are not stated but can "
+        "be inferred. JSON list.",
+    ]
+    EXPLAIN_USER = ("Dialogue (each line indexed):\n-----\n{ex}\n-----\n"
+                    "Which lines are jointly needed to conclude the following: \"{z}\"\n"
+                    "Output only a JSON list of integer indices. Example: [0,2,3]")
+    ELICIT_WRAP = "Dialogue:\n-----\n{ex}\n-----\n{f}"
 
 
 def _flatten(x) -> str:
@@ -254,8 +279,7 @@ class Observer:
         """Open elicitation: derive candidate conclusions as the union over several framings (the 3 framings are queried concurrently)."""
         from concurrent.futures import ThreadPoolExecutor
         def one(f):
-            # "대화:" = "Dialogue:" (part of prompt 3, kept verbatim)
-            return self.b.complete(JUDGE_SYS, f"대화:\n-----\n{excerpt}\n-----\n{f}")
+            return self.b.complete(JUDGE_SYS, ELICIT_WRAP.format(ex=excerpt, f=f))
         with ThreadPoolExecutor(max_workers=len(ELICIT_FRAMINGS)) as ex:
             raws = list(ex.map(one, ELICIT_FRAMINGS))
         found = []

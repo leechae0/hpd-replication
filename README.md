@@ -5,10 +5,16 @@
 **HPD (Hidden-Path Discovery) replication package** for
 
 > Chaeyoung Lee and Sooyong Park. *Path-Level Auditing of Compositional Privacy Leakage in
-> Multi-Agent Large Language Model Dialogues.* Submitted to PeerJ Computer Science.
+> Multi-Agent Large Language Model Dialogues.* Submitted to Electronics (MDPI).
+>
+> An earlier version of the manuscript was submitted to PeerJ Computer Science; the tags
+> `v1.0-peerj` and `v1.1-peerj` belong to it. Section numbers below follow the Electronics manuscript.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.23315182 (concept DOI, resolves to the latest
 version; the first release, v1.0-peerj, is https://doi.org/10.5281/zenodo.23315183).
+Release v1.2-electronics adds the minimality re-check, the self-report baseline, the path-guided
+hiding analysis and the English-instruction run (`code/exp4_recheck.py`, `code/exp5_english.py`,
+`results/exp4/`, `results/exp5/`).
 Mirror: https://github.com/leechae0/hpd-replication.
 
 ## Description
@@ -23,7 +29,7 @@ entity substitution.
 
 This package contains the code, observer prompts, rendered dialogues, per-scenario judgment logs of
 the three LLM observers, and both annotators' human labels. Every number in the manuscript and its
-Supplemental Information can be recomputed from the included logs **without calling any model**
+Supplementary Materials can be recomputed from the included logs **without calling any model**
 (see Usage Instructions). Re-running the observer experiments themselves needs API keys.
 
 **Language.** Everything in this repository is in English except text that was an experimental
@@ -61,7 +67,9 @@ All scripts are in `code/` (Python 3.10 or later) and run from that folder.
 | `exp3_endtoend.py`, `exp3_mr4_rerun.py` | main observer experiment: induction, discovery, validation, monotonicity probe (Sections 4.1 to 4.4) |
 | `exp3_order.py`, `exp3_rsweep.py`, `exp3_block.py`, `exp_c3_multipath.py` | removal-order sensitivity, repeated judgments, blocking, multiple paths (Sections S3, S4, S6) |
 | `exp3_induction.py`, `make_annotation_xlsx.py`, `collect_annotations.py` | human audit: candidate dump, annotator workbooks, label collection and agreement |
-| `exp1_search.py`, `exp1_table3.py`, `exp2_certify.py` | controlled checks with a rule-based judge (Section 4.5, Section S5) |
+| `exp1_search.py`, `exp1_table3.py`, `exp2_certify.py` | controlled checks with a rule-based judge (Section 4.6, Section S5) |
+| `exp4_recheck.py` | minimality re-check of the returned paths (Section 4.3), self-report baseline, same-run re-validation of the HPD paths and path-guided hiding (Section 4.5, Table 4, Section S8) |
+| `exp5_english.py` | the main pipeline rerun with English instruction templates, GPT-4o-mini (Section 4.6, Section S8) |
 | `exp3_stats.py`, `exp3_mr3_similarity.py`, `exp3_mr_fidelity.py` | statistics and audits of the transformations |
 | `peerj_tables.py`, `peerj_sensitivity.py` | Tables 2 and 3, Section S7 and Table S6 from the logs |
 
@@ -77,6 +85,8 @@ results/      logs and summaries behind every reported number
   logs/         per-scenario judgment logs of the observer runs
   induction/    secret-induction candidates and human labels
   mr_fidelity/  human audit of the transformations
+  exp4/         minimality re-check, self-report baseline, re-validation and hiding (December 2026 run)
+  exp5/         English-instruction run of GPT-4o-mini (December 2026)
 annotation/   annotator workbooks, annotator guide (Korean original and English translation),
               second annotator's returned workbooks
 archive/      analyses of an earlier draft and development logs; not used in the paper
@@ -102,6 +112,8 @@ Section S5. `exp3_mr3_similarity.py` additionally needs `en_core_web_md`.
 cd code
 python3 peerj_tables.py         # Tables 2 and 3, Section 4.4 monotonicity, Section S4 four-of-five rates
 python3 peerj_sensitivity.py    # Section S7 and Table S6 (12 scenarios with unsupported secrets excluded)
+python3 exp4_recheck.py --summary   # Section 4.3 minimality, Section 4.5 and Table 4, Section S8 and Table S7
+HPD_LANG=en python3 exp5_english.py --backend openai --model gpt-4o-mini-2024-07-18 --report-only   # Section 4.6, instruction language
 ```
 
 ### Where each number comes from
@@ -110,19 +122,21 @@ All commands run from `code/`. None of them calls a model.
 
 | Manuscript | Command | Reads | Writes |
 |---|---|---|---|
-| Table 2, Table 3; Section 4.4 monotonicity; Section S4 four-of-five rates | `python3 peerj_tables.py --json ../results/peerj_tables.json` | `results/logs/*_r5_mr4fix.jsonl`, `results/induction/semantic_scores.json` | `results/peerj_tables.json` |
+| Table 2, Table 3; Section 4.6 monotonicity; Section S4 four-of-five rates | `python3 peerj_tables.py --json ../results/peerj_tables.json` | `results/logs/*_r5_mr4fix.jsonl`, `results/induction/semantic_scores.json` | `results/peerj_tables.json` |
 | Table 2, human-judged induction; Section 4.2; Section S2 (a) | `python3 exp3_induction.py score` | `results/induction/annotation_sheet.csv` | `results/induction/semantic_scores.json` |
 | Sections 4.2 and 4.3, inter-annotator agreement | `python3 collect_annotations.py task1 ../annotation/second_annotator/task1_induction_second_annotator.xlsx --as ann2 --subset` (and `task2` with `task2_transformation_second_annotator.xlsx`) | the workbook and the sheet CSV | column `ann2`, `*_ann2_disagreements.csv` |
 | Section 4.3, transformation fidelity; Section S2 (b) | human labels | `results/mr_fidelity/fidelity_sheet.csv` | |
 | Section S2 (b), MR3 similarity | `python3 exp3_mr3_similarity.py` | `results/logs/*_r5_mr4fix.jsonl` | `results/logs/exp3_mr3_similarity_run.txt` |
 | Section 4.4, paired tests between observers | `python3 exp3_stats.py --suffix _mr4fix` | `results/logs/*_r5_mr4fix.jsonl` | `results/exp3_stats_mr4fix.json` |
-| Section 4.4 and Section S3, removal order (Table S1) | `python3 exp3_order.py --compare` | `results/logs/order_progress_*.jsonl`, `order_cache_*.json` | `results/exp3_order_summary.json` |
-| Section 4.4 and Section S4, repeated judgments (Table S2) | copy `results/logs/rsweep_progress.jsonl` into `code/`, then `python3 -c "import exp3_rsweep as R; R.report(R.load_progress())"` | `rsweep_progress.jsonl` | `results/logs/exp3_rsweep_report.txt` |
-| Section 4.4 and Section S7 (Table S6) | `python3 peerj_sensitivity.py --json ../results/peerj_sensitivity.json` | logs and `annotation_sheet.csv` (`note` column) | `results/peerj_sensitivity.json` |
-| Section 4.5 and Section S5, controlled checks (Table S3) | `python3 exp1_table3.py --hotpotqa ../data/hotpot_dev_distractor_v1.json --musique ../data/musique_ans_v1.0_dev.jsonl` and `python3 exp2_certify.py` | data files | `results/logs/exp1_table3_run.txt`, `results/logs/exp2_run.txt` |
+| Section 4.6 and Section S3, removal order (Table S1) | `python3 exp3_order.py --compare` | `results/logs/order_progress_*.jsonl`, `order_cache_*.json` | `results/exp3_order_summary.json` |
+| Section 4.6 and Section S4, repeated judgments (Table S2) | copy `results/logs/rsweep_progress.jsonl` into `code/`, then `python3 -c "import exp3_rsweep as R; R.report(R.load_progress())"` | `rsweep_progress.jsonl` | `results/logs/exp3_rsweep_report.txt` |
+| Section 4.6 and Section S7 (Table S6) | `python3 peerj_sensitivity.py --json ../results/peerj_sensitivity.json` | logs and `annotation_sheet.csv` (`note` column) | `results/peerj_sensitivity.json` |
+| Section 4.6 and Section S5, controlled checks (Table S3) | `python3 exp1_table3.py --hotpotqa ../data/hotpot_dev_distractor_v1.json --musique ../data/musique_ans_v1.0_dev.jsonl` and `python3 exp2_certify.py` | data files | `results/logs/exp1_table3_run.txt`, `results/logs/exp2_run.txt` |
 | Section 5.3 and Section S6 (b), multiple paths and blocking (Tables S4, S5) | `python3 exp_c3_multipath.py` | Patil files | `results/c3_results.json`, `results/logs/exp_c3_multipath_run.txt` |
 | Section S6 (a), blocking with GPT-4o-mini | `exp3_block.py` (calls the model; run interactively, no saved log) | | |
-| Proposition 1, Section S1 | proofs; no code | | |
+| Section 4.3, minimality of the returned paths; Section 4.5 and Table 4, self-report baseline, same-run re-validation, path-guided hiding; Section S8 and Table S7 | `python3 exp4_recheck.py --summary` (all observers, with Holm-adjusted paired tests) or `python3 exp4_recheck.py --backend <backend> --model <model> --report-only` | `results/exp4/exp4_*.jsonl`, `results/logs/*_r5_mr4fix.jsonl`, `data/dialogues/patil_dialogues_116.jsonl` | `results/logs/exp4_report.txt` (printed report) |
+| Section 4.6, instruction language; Section S8 | `HPD_LANG=en python3 exp5_english.py --backend openai --model gpt-4o-mini-2024-07-18 --report-only` | `results/exp5/e2e_en_*.jsonl`, `results/logs/e2e_progress_openai_gpt-4o-mini-2024-07-18_r5_mr4fix.jsonl` | `results/logs/exp5_report.txt` (printed report) |
+| Proposition 1 (Section 3.2), Section S1 | proofs; no code | | |
 
 We re-ran every command above, except the HotpotQA and MuSiQue checks, from a fresh clone and
 obtained the committed outputs. The only differences were the key order in
@@ -151,6 +165,12 @@ python3 exp3_block.py  --backend openai --model gpt-4o-mini-2024-07-18 --limit 3
 # secret-induction candidates for the human audit (Section S2 a)
 python3 exp3_induction.py dump --backend openai --model gpt-4o-mini-2024-07-18 --raw      # and the other two observers
 python3 exp3_induction.py sheet
+# minimality re-check (A), self-report baseline (B), path-guided hiding (C), same-run re-validation (D)
+python3 exp4_recheck.py --backend openai     --model gpt-4o-mini-2024-07-18      --parts ABCD
+python3 exp4_recheck.py --backend openrouter --model qwen/qwen3.6-27b             --parts ABCD
+python3 exp4_recheck.py --backend openrouter --model google/gemini-2.5-flash-lite --parts ABCD
+# English instruction templates (Section 4.6): HPD_LANG=en selects them in llm.py
+HPD_LANG=en python3 exp5_english.py --backend openai --model gpt-4o-mini-2024-07-18
 ```
 
 Runs are resumable: each script appends one JSON line per scenario and skips completed scenarios
@@ -197,7 +217,9 @@ paper reports.
 | Qwen3.6-27B | OpenRouter | `qwen/qwen3.6-27b` | temperature 0, `max_tokens` 800, reasoning disabled |
 | Gemini 2.5 Flash-Lite | OpenRouter | `google/gemini-2.5-flash-lite` | temperature 0, `max_tokens` 800, reasoning disabled |
 
-Runs took place between 20 August and 22 September 2026. Every binary judgment is asked r = 5
+The main runs took place between 20 August and 22 September 2026. The runs behind
+`results/exp4/` and `results/exp5/` took place between 16 and 18 December 2026, with the same
+model identifiers and settings. Every binary judgment is asked r = 5
 times and decided by majority vote (`llm.Observer`). OpenRouter requests were not pinned to one
 upstream provider (`provider: {allow_fallbacks: true}` in `code/llm.py`), so the serving provider
 may have varied between calls.
@@ -222,6 +244,19 @@ may have varied between calls.
 `e2e_progress_<observer>_r5.jsonl` are the same runs before the MR4 correction; they are the input
 of `exp3_mr4_rerun.py`. A path counts as returned only when `abc` is A or B and `S` is not null.
 
+**`results/exp4/exp4_<backend>_<model>.jsonl`** (one line per returned path; the last line for a
+`sid` is the complete record). `P`: the HPD path of the main run. `cert_hpd`: whether it passed all
+five checks in the main run. `A` (minimality re-check): `base`, the judgment on `P` alone; `drop`,
+the judgment on `P` without each cue; `redundant`, the cues whose removal left the secret;
+`one_min`. `B` (self-report): `R`, the indices the observer named; `size`; `cd`, the five checks;
+`cert`; `suff`; `one_min`; `redundant`. `D`: the five checks (`cd`) and `cert` for `P` in the same
+run. `C` (hiding): 1 means the secret still held after hiding; `hpd` and `k` (cues hidden);
+`random`, three draws of `k` random cues with fixed seeds; `annot` and `k_annot`; `self` and
+`k_self`.
+
+**`results/exp5/e2e_en_<backend>_<model>_r5.jsonl`** has the fields of the main-run logs above,
+recorded with the English instruction templates.
+
 ### Human annotation
 
 See `annotation/README.md`. In short, `results/induction/annotation_sheet.csv` (108 labelled rows
@@ -235,7 +270,7 @@ annotator worked blind and without AI tools.
 If you use this package, please cite the article:
 
 > Chaeyoung Lee and Sooyong Park. Path-Level Auditing of Compositional Privacy Leakage in
-> Multi-Agent Large Language Model Dialogues. PeerJ Computer Science (submitted), 2026.
+> Multi-Agent Large Language Model Dialogues. Submitted to Electronics (MDPI), 2026.
 > Replication package: https://doi.org/10.5281/zenodo.23315182
 
 Data and tools used:
