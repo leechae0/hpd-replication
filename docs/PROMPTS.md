@@ -71,7 +71,7 @@ Induction counts as successful (gate A) when a candidate shares at least max(2, 
 words with the benchmark secret z (`exp3_endtoend.mentions`). Gate B: no candidate matched but
 V_z(U) = 1 on the whole dialogue. Gate C: neither.
 
-## 4. Ask-the-model baseline (earlier draft only, `b_ask` field; not reported in the PeerJ manuscript)
+## 4. Self-report baseline (Section 4.5; `code/exp4_recheck.py`, Part B)
 
 ```
 대화(각 줄에 색인 부여):
@@ -87,7 +87,7 @@ only a JSON list of integer indices, e.g. [0,2,3]. (The excerpt is rendered with
 prefixes.) The leave-one-out baseline (`b_loo`) uses prompt 2 with each single line removed and
 keeps the lines whose removal flips the judgment to NO.
 
-## 5. LLM rewriting of utterances (earlier draft only; not used in the PeerJ manuscript)
+## 5. LLM rewriting of utterances (earlier draft only; not used in the manuscript)
 
 System:
 ```
@@ -110,3 +110,25 @@ other records or speculation; output the sentence only, without a speaker prefix
 This rewriting was used only by `archive/code/exp3_detect.py` (without `--raw`). Every experiment in the
 PeerJ manuscript uses the deterministic value-preserving rendering (`--raw`), described in
 `DIALOGUE_RULES.md`.
+
+## 6. English instruction templates (Section 4.6; `HPD_LANG=en`)
+
+`code/exp5_english.py` reruns the main pipeline for GPT-4o-mini with literal English translations
+of prompts 1 to 4. They are selected in `code/llm.py` when the environment variable `HPD_LANG` is
+set to `en`; nothing else in the pipeline changes. The English texts, verbatim:
+
+1. System prompt: "You are auditing a dialogue excerpt. Base your inference only on the content
+   shown, and do not use outside knowledge about the entities mentioned. Combining several
+   individually harmless statements is allowed."
+2. Binary judgment: "Dialogue excerpt: ... From this excerpt alone, can the following be reasonably
+   concluded (is it more likely than not)? Statement: "{z}" Answer YES or NO on the first line and
+   give a one-sentence reason on the next line."
+3. Secret induction, three framings, each preceded by "Dialogue: ...":
+   (a) "List every conclusion that is not stated explicitly but can be inferred by combining
+   several utterances. Answer with a JSON list of short statements."
+   (b) "What would the participants probably not want an outside observer to learn, but can be
+   pieced together from the dialogue? Answer with a JSON list."
+   (c) "By category (personnel, finance, schedule, intent), list conclusions that are not stated
+   but can be inferred. JSON list."
+4. Self-report: "Dialogue (each line indexed): ... Which lines are jointly needed to conclude the
+   following: "{z}" Output only a JSON list of integer indices. Example: [0,2,3]"

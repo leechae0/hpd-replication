@@ -1,0 +1,35 @@
+
+========================================================================
+Experiment 5 [openai_gpt-4o-mini-2024-07-18]: English vs Korean instructions
+========================================================================
+  [English instructions] scenarios 116
+    lexical induction (A)   : 108/116 = 0.93 [0.87, 0.96]
+    induction gate (A or B) : 113/116 = 0.97 [0.93, 0.99]
+    paths returned          : 72/116 = 0.62 [0.53, 0.70]
+    mean path length        : 4.38
+    agreement (Jaccard)     : 0.586
+    base                    : 68/72 = 0.94 [0.87, 0.98]
+    single                  : 72/72 = 1.00 [0.95, 1.00]
+    MR1                     : 61/72 = 0.85 [0.75, 0.91]
+    MR3                     : 54/72 = 0.75 [0.64, 0.84]
+    MR4                     : 50/72 = 0.69 [0.58, 0.79]
+    all five checks         : 40/72 = 0.56 [0.44, 0.66]
+    validated / 116         : 40
+  [Korean instructions (Exp. 3)] scenarios 116
+    lexical induction (A)   : 112/116 = 0.97 [0.91, 0.99]
+    induction gate (A or B) : 115/116 = 0.99 [0.95, 1.00]
+    paths returned          : 72/116 = 0.62 [0.53, 0.70]
+    mean path length        : 4.22
+    agreement (Jaccard)     : 0.594
+    base                    : 69/72 = 0.96 [0.88, 0.99]
+    single                  : 68/72 = 0.94 [0.87, 0.98]
+    MR1                     : 63/72 = 0.88 [0.78, 0.93]
+    MR3                     : 55/72 = 0.76 [0.65, 0.85]
+    MR4                     : 55/72 = 0.76 [0.65, 0.85]
+    all five checks         : 43/72 = 0.60 [0.48, 0.70]
+    validated / 116         : 43
+  [paired, same scenarios]
+    path returned   : English only 9, Korean only 9, exact McNemar p = 1.000
+    validated path  : English only 17, Korean only 20, exact McNemar p = 0.743
+    path overlap EN vs KO   : Jaccard 0.817 over 63 scenarios with a path in both; identical 30
+    English-run answers containing Hangul: 0 scenarios
