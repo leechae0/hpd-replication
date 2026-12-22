@@ -5,14 +5,14 @@
 **HPD (Hidden-Path Discovery) replication package** for
 
 > Chaeyoung Lee and Sooyong Park. *Path-Level Auditing of Compositional Privacy Leakage in
-> Multi-Agent Large Language Model Dialogues.* Submitted to Electronics (MDPI).
+> Multi-Agent Large Language Model Dialogues.* Manuscript under submission.
 >
 > An earlier version of the manuscript was submitted to PeerJ Computer Science; the tags
-> `v1.0-peerj` and `v1.1-peerj` belong to it. Section numbers below follow the Electronics manuscript.
+> `v1.0-peerj` and `v1.1-peerj` belong to it. Section numbers below follow the current manuscript (December 2026).
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.23315182 (concept DOI, resolves to the latest
 version; the first release, v1.0-peerj, is https://doi.org/10.5281/zenodo.23315183).
-Release v1.2-electronics adds the minimality re-check, the self-report baseline, the path-guided
+Release v1.2 adds the minimality re-check, the self-report baseline, the path-guided
 hiding analysis and the English-instruction run (`code/exp4_recheck.py`, `code/exp5_english.py`,
 `results/exp4/`, `results/exp5/`).
 Mirror: https://github.com/leechae0/hpd-replication.
@@ -270,7 +270,7 @@ annotator worked blind and without AI tools.
 If you use this package, please cite the article:
 
 > Chaeyoung Lee and Sooyong Park. Path-Level Auditing of Compositional Privacy Leakage in
-> Multi-Agent Large Language Model Dialogues. Submitted to Electronics (MDPI), 2026.
+> Multi-Agent Large Language Model Dialogues. Manuscript under submission, 2026.
 > Replication package: https://doi.org/10.5281/zenodo.23315182
 
 Data and tools used:
