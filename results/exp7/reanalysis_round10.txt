@@ -1,0 +1,109 @@
+== 1. Coverage per cell (primary criterion T2). Validated paths and validated named sets: last-token reading of the main run
+  GPT-4o-mini A: returned 36/71 (50.7%); validated paths 17/38 (44.7%); sufficient named sets 5/45 (11.1%); validated named sets 4/40 (10.0%); first-line validated paths 21/41 (51.2%); pairs (validated path and sufficient named set of the same dialogue) 29: path incomplete 14, named incomplete 3, named complete and path incomplete 11, reverse 0 (exact McNemar p 0.00098)
+  GPT-4o-mini B: returned 33/70 (47.1%); validated paths 21/48 (43.8%); sufficient named sets 5/53 (9.4%); validated named sets 2/45 (4.4%); first-line validated paths 21/48 (43.8%); pairs (validated path and sufficient named set of the same dialogue) 35: path incomplete 13, named incomplete 4, named complete and path incomplete 10, reverse 1 (exact McNemar p 0.012)
+  Qwen3.6-27B A: returned 9/71 (12.7%); validated paths 7/54 (13.0%); sufficient named sets 2/68 (2.9%); validated named sets 1/56 (1.8%); first-line validated paths 8/57 (14.0%); pairs (validated path and sufficient named set of the same dialogue) 48: path incomplete 7, named incomplete 1, named complete and path incomplete 6, reverse 0 (exact McNemar p 0.031)
+  Qwen3.6-27B B: returned 9/62 (14.5%); validated paths 8/48 (16.7%); sufficient named sets 2/59 (3.4%); validated named sets 1/51 (2.0%); first-line validated paths 8/50 (16.0%); pairs (validated path and sufficient named set of the same dialogue) 42: path incomplete 7, named incomplete 1, named complete and path incomplete 6, reverse 0 (exact McNemar p 0.031)
+  Gemini 2.5 Flash-Lite A: returned 33/80 (41.2%); validated paths 23/49 (46.9%); sufficient named sets 6/67 (9.0%); validated named sets 3/52 (5.8%); first-line validated paths 23/51 (45.1%); pairs (validated path and sufficient named set of the same dialogue) 45: path incomplete 22, named incomplete 5, named complete and path incomplete 17, reverse 0 (exact McNemar p 1.5e-05)
+  Gemini 2.5 Flash-Lite B: returned 41/89 (46.1%); validated paths 19/45 (42.2%); sufficient named sets 2/81 (2.5%); validated named sets 2/65 (3.1%); first-line validated paths 21/49 (42.9%); pairs (validated path and sufficient named set of the same dialogue) 41: path incomplete 18, named incomplete 2, named complete and path incomplete 16, reverse 0 (exact McNemar p 3.1e-05)
+  pooled: returned 161/443 (36.3%); validated paths 95/282 (33.7%); sufficient named 22/373 (5.9%); validated named 13/309 (4.2%); first-line validated paths 102/296 (34.5%)
+  paired, validated path against sufficient named set of the same cell and dialogue: 240 pairs; incomplete paths 81/240 (33.8%); incomplete named sets 16/240 (6.7%); named complete and path incomplete 66, reverse 1; exact McNemar p 9.2e-19
+  paired, returned set against sufficient named set: 340 pairs; incomplete returned 128/340 (37.6%); incomplete named 21/340 (6.2%); named complete and returned incomplete 109, reverse 2; exact McNemar p 4.8e-30
+  GPT-4o-mini, both templates: validated paths incomplete 38/86 (44.2%); sufficient named 10/98 (10.2%); validated named 6/85 (7.1%); pairs 64: named complete and path incomplete 21, reverse 1
+  Qwen3.6-27B, both templates: validated paths incomplete 15/102 (14.7%); sufficient named 4/127 (3.1%); validated named 2/107 (1.9%); pairs 90: named complete and path incomplete 12, reverse 0
+  Gemini 2.5 Flash-Lite, both templates: validated paths incomplete 42/94 (44.7%); sufficient named 8/148 (5.4%); validated named 5/117 (4.3%); pairs 86: named complete and path incomplete 33, reverse 0
+  -- dialogue bootstrap (10000 resamples of the 116 dialogues, all cells of a dialogue together, seed 20261222), percentile 95% intervals
+     validated paths incomplete: 25.7% to 42.1%
+     sufficient named sets incomplete: 2.6% to 10.0%
+     validated named sets incomplete: 1.5% to 7.6%
+     returned sets incomplete: 29.6% to 43.2%
+     paired difference (incomplete paths minus incomplete named sets, over the pairs): 27.1 points, interval 18.6 to 36.0 points
+     unpaired difference (validated paths minus sufficient named sets): 27.8 points, interval 20.4 to 35.7 points
+     validated paths minus validated named sets: 29.5 points, interval 22.2 to 37.3 points
+
+== 2. Set size (primary criterion; lexical in brackets where given)
+  mean size (cues of eight): sufficient named sets 5.05, validated paths 4.27, returned sets 4.46, validated named sets 5.06, sets from the named start 4.02
+  validated paths against sufficient named sets, Mantel-Haenszel odds ratio of being incomplete: strata cell 8.55 (RBG interval 5.16 to 14.16; dialogue bootstrap, 10000 resamples, 4.78 to 20.35); strata cell x size 7.51 (RBG 4.33 to 13.04; dialogue bootstrap 4.04 to 18.50; 27 informative strata with 547 of 655 sets)
+     lexical criterion, strata cell x size: 4.47 (2.49 to 8.03)
+  gap: raw 27.8 points; direct standardization to the sizes of the validated paths within cell (281 of 282 paths in strata with both kinds) 26.5 points; logistic with cell 27.8 points, with cell and size 27.4 points
+  random subset of the dialogue of the same size as each validated path: incomplete in 92.3% (observed 95/282 (33.7%))
+  random subset of the dialogue of the same size as each sufficient named set: incomplete in 81.6% (observed 22/373 (5.9%))
+  random subset of the dialogue of the same size as each returned set: incomplete in 89.9% (observed 161/443 (36.3%))
+  table by size | 2 to 3 | 3/48 (6%) | 28/79 (35%) | 19/79 (24%) | 32/79 (41%) | 97%
+  table by size | 4 | 5/80 (6%) | 29/81 (36%) | 19/81 (23%) | 38/81 (47%) | 95%
+  table by size | 5 | 11/107 (10%) | 32/83 (39%) | 21/83 (25%) | 44/83 (53%) | 92%
+  table by size | 6 | 3/87 (3%) | 2/29 (7%) | 1/29 (3%) | 5/29 (17%) | 84%
+  table by size | 7 to 8 | 0/51 (0%) | 4/10 (40%) | 3/10 (30%) | 4/10 (40%) | 54%
+  table by size | All sizes | 22/373 (6%) | 95/282 (34%) | 63/282 (22%) | 123/282 (44%) | 92%
+
+== 3. Mechanism (primary criterion)
+  GPT-4o-mini A: removal applied to a complete named set returned an incomplete set in 18/40 (45.0%)
+  GPT-4o-mini B: removal applied to a complete named set returned an incomplete set in 15/48 (31.2%)
+  Qwen3.6-27B A: removal applied to a complete named set returned an incomplete set in 5/66 (7.6%)
+  Qwen3.6-27B B: removal applied to a complete named set returned an incomplete set in 4/58 (6.9%)
+  Gemini 2.5 Flash-Lite A: removal applied to a complete named set returned an incomplete set in 16/61 (26.2%)
+  Gemini 2.5 Flash-Lite B: removal applied to a complete named set returned an incomplete set in 25/79 (31.6%)
+  pooled 83/352 (23.6%), range over cells 6.9% to 45.0%; the reverse (named set incomplete, set from the named start complete) 0 of 373 named sets from which removal started
+  removal from complete named sets: judgments on a cue that alone stated a component 1326, cue deleted 101/1326 (7.6%) (GPT-4o-mini 43/317 (13.6%), Qwen3.6-27B 10/476 (2.1%), Gemini 2.5 Flash-Lite 48/533 (9.0%)); judgments on another cue, deleted 258/459 (56.2%); sets that became incomplete 83, the judgment that first dropped a component unanimous (5 of 5) in 79/83 (95.2%), 4 of 5 in 2, 3 of 5 in 2
+  removal from the full dialogue: judgments on a cue that alone stated a component 1704, cue deleted 197/1704 (11.6%) (GPT-4o-mini 91/530 (17.2%), Qwen3.6-27B 21/519 (4.0%), Gemini 2.5 Flash-Lite 85/655 (13.0%)); judgments on another cue, deleted 1371/1840 (74.5%); sets that became incomplete 161, the judgment that first dropped a component unanimous (5 of 5) in 148/161 (91.9%), 4 of 5 in 7, 3 of 5 in 6
+  leave-one-out on complete sufficient named sets (351 sets): the only cue stating a component dropped, still affirmed 172/1295 (13.3%); per cell 25.0%, 18.8%, 3.6%, 3.3%, 14.1%, 19.5%; per observer GPT-4o-mini 67/310 (21.6%), Qwen3.6-27B 16/466 (3.4%), Gemini 2.5 Flash-Lite 89/519 (17.1%)
+     of these affirmations unanimous 159/172 (92.4%)
+     another cue dropped (every component still stated): still affirmed 309/487 (63.4%); secret lost 178/487 (36.6%); lost, per observer GPT-4o-mini 28/108 (25.9%), Qwen3.6-27B 91/147 (61.9%), Gemini 2.5 Flash-Lite 59/232 (25.4%)
+     by cues remaining (needed cue dropped, still affirmed | other cue dropped, still affirmed): 1: 0/19 (0.0%) | 0/1 (0.0%); 2: 1/95 (1.1%) | 6/10 (60.0%); 3: 20/246 (8.1%) | 27/54 (50.0%); 4: 51/362 (14.1%) | 70/118 (59.3%); 5: 60/362 (16.6%) | 82/142 (57.7%); 6: 31/144 (21.5%) | 81/101 (80.2%); 7: 9/67 (13.4%) | 43/61 (70.5%)
+     by number of components that the dropped cue alone stated (1, 2, 3 or more): 169/1084 (15.6%), 3/183 (1.6%), 0/28 (0.0%)
+     the same judgments by the strict criterion (does the rest still join every component to the subject): of the 178 losses the rest was complete under the strict criterion in 71/178 (39.9%); of the 309 affirmations in 243/309 (78.6%); secret lost when the rest is complete under the strict criterion 71/314 (22.6%)
+
+== 4. Criteria: lexical (T1), primary (T2), strict (T3: the stating row joined to the subject inside the set)
+  lexical (T1): incomplete validated paths 63/282 (22.3%) (cells 12.5% to 36.8%; dialogue bootstrap 15% to 30%), first-line 68/296 (23.0%); sufficient named sets 19/373 (5.1%); validated named sets 11/309 (3.6%); returned sets 105/443 (23.7%)
+  primary (T2): incomplete validated paths 95/282 (33.7%) (cells 13.0% to 46.9%; dialogue bootstrap 26% to 42%), first-line 102/296 (34.5%); sufficient named sets 22/373 (5.9%); validated named sets 13/309 (4.2%); returned sets 161/443 (36.3%)
+  strict (T3): incomplete validated paths 123/282 (43.6%) (cells 16.7% to 64.6%; dialogue bootstrap 35% to 52%), first-line 132/296 (44.6%); sufficient named sets 45/373 (12.1%); validated named sets 28/309 (9.1%); returned sets 220/443 (49.7%)
+  -- returned sets that passed the first two checks: lost the secret under at least one edit, complete against incomplete; MH odds ratio over cells (RBG interval), CMH p
+     lexical (T1), last-token: complete 108/327 (33.0%), incomplete 41/104 (39.4%); odds ratio 0.87 (0.54 to 1.41), p 0.67; incomplete sets that passed all three edits 63/104 (60.6%), complete 219/327 (67.0%)
+     lexical (T1), first-line: complete 99/327 (30.3%), incomplete 36/104 (34.6%); odds ratio 0.97 (0.59 to 1.59), p 1; incomplete sets that passed all three edits 68/104 (65.4%), complete 228/327 (69.7%)
+     primary (T2), last-token: complete 86/273 (31.5%), incomplete 63/158 (39.9%); odds ratio 0.88 (0.57 to 1.36), p 0.65; incomplete sets that passed all three edits 95/158 (60.1%), complete 187/273 (68.5%)
+     primary (T2), first-line: complete 79/273 (28.9%), incomplete 56/158 (35.4%); odds ratio 0.98 (0.62 to 1.53), p 1; incomplete sets that passed all three edits 102/158 (64.6%), complete 194/273 (71.1%)
+     strict (T3), last-token: complete 56/215 (26.0%), incomplete 93/216 (43.1%); odds ratio 0.56 (0.36 to 0.87), p 0.013; incomplete sets that passed all three edits 123/216 (56.9%), complete 159/215 (74.0%)
+     strict (T3), first-line: complete 51/215 (23.7%), incomplete 84/216 (38.9%); odds ratio 0.62 (0.40 to 0.97), p 0.044; incomplete sets that passed all three edits 132/216 (61.1%), complete 164/215 (76.3%)
+  failed edits (set and edit, first-line reading, sets that passed the first two checks): 194; from sets complete under the primary criterion 107/194 (55.2%), of which the secret has no unsupported fact 80; from sets complete under the strict criterion 73/194 (37.6%); by edit MR1 50, MR3 62, MR4 82; by observer GPT-4o-mini 67, Qwen3.6-27B 26, Gemini 2.5 Flash-Lite 101
+  the 20 denials read by the coding assistant (random draw, seed 20261222, of the 194): classes {'a': 11, 'b': 3, 'c': 2, 'd': 4}; from sets complete under the primary criterion 10 of 20; class a (cites a fact or link that the set lacks) 11, of which the set is incomplete under the primary criterion (the criterion flags a component) 7; by observer {'Gemini 2.5 Flash-Lite': 11, 'Qwen3.6-27B': 5, 'GPT-4o-mini': 4}
+  -- lost the secret under at least one edit, by size of the returned set (sets that passed the first two checks; lost/sets)
+     first-line: 2: 1/19 (5.3%) | 3: 21/82 (25.6%) | 4: 39/121 (32.2%) | 5: 37/130 (28.5%) | 6: 20/51 (39.2%) | 7: 16/25 (64.0%) | 8: 1/3 (33.3%)
+     last-token: 2: 1/19 (5.3%) | 3: 21/82 (25.6%) | 4: 40/121 (33.1%) | 5: 47/130 (36.2%) | 6: 22/51 (43.1%) | 7: 16/25 (64.0%) | 8: 2/3 (66.7%)
+
+== 5. Stage-1 validated paths (Korean prompt with the criterion 'made more likely', template A) under the same coding
+  lexical (T1): incomplete 38/159 (23.9%); per observer GPT-4o-mini 16/43 (37.2%), Qwen3.6-27B 13/71 (18.3%), Gemini 2.5 Flash-Lite 9/45 (20.0%)
+  primary (T2): incomplete 55/159 (34.6%); per observer GPT-4o-mini 20/43 (46.5%), Qwen3.6-27B 17/71 (23.9%), Gemini 2.5 Flash-Lite 18/45 (40.0%)
+  strict (T3): incomplete 79/159 (49.7%); per observer GPT-4o-mini 26/43 (60.5%), Qwen3.6-27B 29/71 (40.8%), Gemini 2.5 Flash-Lite 24/45 (53.3%)
+     dialogue bootstrap of the primary share: 26% to 44%
+== 5b. The first coding on the 40 scenarios of the second coding (random.Random(20261222).sample of the ids sorted by number)
+  validated path: sets 92; incomplete under the first coding, primary 28/92 (30.4%), lexical 23/92 (25.0%)
+  sufficient named set: sets 116; incomplete under the first coding, primary 16/116 (13.8%), lexical 16/116 (13.8%)
+  returned set: sets 143; incomplete under the first coding, primary 53/143 (37.1%), lexical 38/143 (26.6%)
+  (second coding, from review/round9/coverage_second_coding.md: validated paths 30/92 = 32.6%, scenario bootstrap 19% to 48%; sufficient named sets 12/116 = 10.3%, 3% to 20%)
+
+== 6. Availability of the named set; 1-minimality of validated sets; calls on a common base
+  GPT-4o-mini A: named set sufficient for 45/116 (38.8%) of the dialogues, not sufficient or absent 71/116 (61.2%); among the 71 dialogues with a returned set, named set sufficient 41/71 (57.7%); validated named set 40/116 (34.5%); validated paths confirmed 1-minimal 30/38 (78.9%); validated named sets 1-minimal 9/40 (22.5%); sanity check affirmed 70, removal start affirmed 71, differ in 1 dialogues
+  GPT-4o-mini B: named set sufficient for 53/116 (45.7%) of the dialogues, not sufficient or absent 63/116 (54.3%); among the 70 dialogues with a returned set, named set sufficient 47/70 (67.1%); validated named set 45/116 (38.8%); validated paths confirmed 1-minimal 35/48 (72.9%); validated named sets 1-minimal 11/45 (24.4%); sanity check affirmed 70, removal start affirmed 70, differ in 2 dialogues
+  Qwen3.6-27B A: named set sufficient for 68/116 (58.6%) of the dialogues, not sufficient or absent 48/116 (41.4%); among the 71 dialogues with a returned set, named set sufficient 61/71 (85.9%); validated named set 56/116 (48.3%); validated paths confirmed 1-minimal 45/54 (83.3%); validated named sets 1-minimal 37/56 (66.1%); sanity check affirmed 70, removal start affirmed 71, differ in 1 dialogues
+  Qwen3.6-27B B: named set sufficient for 59/116 (50.9%) of the dialogues, not sufficient or absent 57/116 (49.1%); among the 62 dialogues with a returned set, named set sufficient 52/62 (83.9%); validated named set 51/116 (44.0%); validated paths confirmed 1-minimal 43/48 (89.6%); validated named sets 1-minimal 34/51 (66.7%); sanity check affirmed 64, removal start affirmed 62, differ in 2 dialogues
+  Gemini 2.5 Flash-Lite A: named set sufficient for 67/116 (57.8%) of the dialogues, not sufficient or absent 49/116 (42.2%); among the 80 dialogues with a returned set, named set sufficient 62/80 (77.5%); validated named set 52/116 (44.8%); validated paths confirmed 1-minimal 44/49 (89.8%); validated named sets 1-minimal 15/52 (28.8%); sanity check affirmed 80, removal start affirmed 80, differ in 0 dialogues
+  Gemini 2.5 Flash-Lite B: named set sufficient for 81/116 (69.8%) of the dialogues, not sufficient or absent 35/116 (30.2%); among the 89 dialogues with a returned set, named set sufficient 77/89 (86.5%); validated named set 65/116 (56.0%); validated paths confirmed 1-minimal 39/45 (86.7%); validated named sets 1-minimal 11/65 (16.9%); sanity check affirmed 89, removal start affirmed 89, differ in 0 dialogues
+  pooled: validated paths confirmed 1-minimal 236/282 (83.7%); returned sets with a removable cue 10.0% to 24.3%
+  calls per dialogue over all 116 dialogues of a cell, as run (formula counts: 5 calls per judgment):
+     GPT-4o-mini A: naming with validation of the named set 53.7; removal from the full dialogue with validation 60.7
+     GPT-4o-mini B: naming with validation of the named set 54.0; removal from the full dialogue with validation 59.6
+     Qwen3.6-27B A: naming with validation of the named set 54.8; removal from the full dialogue with validation 62.6
+     Qwen3.6-27B B: naming with validation of the named set 55.3; removal from the full dialogue with validation 54.9
+     Gemini 2.5 Flash-Lite A: naming with validation of the named set 56.6; removal from the full dialogue with validation 68.5
+     Gemini 2.5 Flash-Lite B: naming with validation of the named set 57.9; removal from the full dialogue with validation 76.2
+
+== 7. Transfer by completeness (sets that passed the first two checks, single judgments by another observer)
+  complete sets affirmed 344/546 (63.0%), incomplete 83/316 (26.3%); MH odds ratio, strata source cell x receiver 3.83 (2.70 to 5.43); strata source cell x receiver x size 3.74 (2.60 to 5.37); logistic with source cell x receiver, completeness and size: odds ratio per added cue 0.86 (0.75 to 0.97); mean size of the returned sets per observer GPT-4o-mini 4.15, Qwen3.6-27B 4.75, Gemini 2.5 Flash-Lite 4.49
+
+== 8. Small items
+  GPT-4o-mini: five-vote judgments of the main-run logs that were unanimous 11236/11623 (96.7%)
+  Qwen3.6-27B: five-vote judgments of the main-run logs that were unanimous 12352/12668 (97.5%)
+  Gemini 2.5 Flash-Lite: five-vote judgments of the main-run logs that were unanimous 14161/14161 (100.0%)
+  altered secret on returned sets against the full dialogue (Amendment 2, Control B; reading of the run), percentage points per cell: -2.9, -1.4, -1.4, +1.6, -3.8, -5.7
+  experiment_100, GPT-4o-mini, template A: returned set [1, 4, 5, 7] (0-based), validated True, 1-minimal False, votes after dropping each cue {'1': 0, '4': 5, '5': 0, '7': 0}, missing ['Confirmed']
+  experiment_21, Gemini 2.5 Flash-Lite, template A: returned set [2, 3, 4, 5, 6, 7] (0-based), checks {'control': 5, 'MR1': 0, 'MR3': 0, 'MR4': 0, 'order': 0, 'field': 5}, 1-minimal True
+  from other files (not recomputed here): starting-set intervals, results/exp7/reanalysis_round7.txt section 4 (base of the plan: interval excludes zero in favour of the full dialogue for GPT-4o-mini B and Gemini 2.5 Flash-Lite A, no cell inside +-0.15; all 116 dialogues: no interval excludes zero); overlap of the sets of two removal orders 0.69 to 0.83 and of two observers 0.67 to 0.75, results/exp3_order_summary.json; affirmed altered secrets 35 affirmations of 17 altered secrets, 15 contradict the records, results/exp7/altered_check.csv

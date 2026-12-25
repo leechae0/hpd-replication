@@ -1,0 +1,80 @@
+{"sid": "experiment_70", "prompt": "minimal", "raw": "[0, 1, 2, 3, 5]", "tok": [719, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_50", "prompt": "minimal", "raw": "[0, 1, 3]", "tok": [618, 8], "prov": "Google AI Studio"}
+{"sid": "experiment_99", "prompt": "minimal", "raw": "[0, 1, 2, 3, 7]", "tok": [715, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_56", "prompt": "minimal", "raw": "[0, 1, 2, 3, 5]", "tok": [709, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_107", "prompt": "minimal", "raw": "[0, 1, 2, 3, 6]", "tok": [713, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_70", "prompt": "original", "raw": "[0, 1, 2, 3, 5]", "tok": [688, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_50", "prompt": "original", "raw": "[0, 1, 3]", "tok": [587, 9], "prov": "Google AI Studio"}
+{"sid": "experiment_99", "prompt": "original", "raw": "[0, 1, 2, 3, 7]", "tok": [684, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_107", "prompt": "original", "raw": "[0, 1, 2, 3, 5]", "tok": [682, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_56", "prompt": "original", "raw": "[0, 1, 2, 3, 5]", "tok": [678, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_84", "prompt": "minimal", "raw": "[1, 2, 3, 4, 7]", "tok": [724, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_111", "prompt": "minimal", "raw": "[0, 1, 2, 4, 5, 6, 7]", "tok": [700, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_78", "prompt": "minimal", "raw": "```json\n[1, 3, 7]\n```", "tok": [730, 14], "prov": "Google AI Studio"}
+{"sid": "experiment_57", "prompt": "minimal", "raw": "[0, 1, 3, 5, 7]", "tok": [799, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_110", "prompt": "minimal", "raw": "[1,3]", "tok": [788, 5], "prov": "Google AI Studio"}
+{"sid": "experiment_84", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 5, 7]", "tok": [693, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_78", "prompt": "original", "raw": "[0, 1, 2, 3, 7]", "tok": [699, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_57", "prompt": "original", "raw": "[0, 1, 3, 5, 7]", "tok": [768, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_110", "prompt": "original", "raw": "[1, 3]", "tok": [757, 6], "prov": "Google AI Studio"}
+{"sid": "experiment_111", "prompt": "original", "raw": "[0, 1, 2, 4, 6, 7]", "tok": [669, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_113", "prompt": "minimal", "raw": "[0, 1, 4, 5, 6]", "tok": [712, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_12", "prompt": "minimal", "raw": "[1, 2, 3, 4]", "tok": [672, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_21", "prompt": "minimal", "raw": "[0, 1, 3, 5, 7]", "tok": [869, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_68", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 5, 7]", "tok": [631, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_98", "prompt": "minimal", "raw": "[1, 3, 4, 5, 7]", "tok": [684, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_12", "prompt": "original", "raw": "[1, 2, 3, 4]", "tok": [641, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_113", "prompt": "original", "raw": "[0, 1, 4, 5, 6]", "tok": [681, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_21", "prompt": "original", "raw": "[0, 1, 3, 5, 7]", "tok": [838, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_68", "prompt": "original", "raw": "[0, 2, 3, 7]", "tok": [600, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_98", "prompt": "original", "raw": "[1, 3, 4, 7]", "tok": [653, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_102", "prompt": "minimal", "raw": "[0, 1, 3, 4, 6]", "tok": [783, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_75", "prompt": "minimal", "raw": "[1, 5, 7]", "tok": [691, 9], "prov": "Google AI Studio"}
+{"sid": "experiment_104", "prompt": "minimal", "raw": "[0, 3, 4, 6, 7]", "tok": [780, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_51", "prompt": "minimal", "raw": "[1, 3, 5, 6]", "tok": [689, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_29", "prompt": "minimal", "raw": "[0, 1, 3, 5, 7]", "tok": [688, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_102", "prompt": "original", "raw": "[0, 1, 3, 4, 6]", "tok": [752, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_75", "prompt": "original", "raw": "[0, 1, 5, 7]", "tok": [660, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_104", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 6, 7]", "tok": [749, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_51", "prompt": "original", "raw": "[1, 3, 5, 6]", "tok": [658, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_29", "prompt": "original", "raw": "[0, 1, 2, 3, 5, 7]", "tok": [657, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_92", "prompt": "minimal", "raw": "[1, 2, 3, 5, 7]", "tok": [731, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_80", "prompt": "minimal", "raw": "[0, 1, 3, 4, 5, 6, 7]", "tok": [670, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_67", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 5]", "tok": [666, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_24", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 5, 7]", "tok": [874, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_108", "prompt": "minimal", "raw": "[0, 1, 3]", "tok": [708, 9], "prov": "Google AI Studio"}
+{"sid": "experiment_92", "prompt": "original", "raw": "[1, 3, 4, 5, 7]", "tok": [700, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_80", "prompt": "original", "raw": "[0, 1, 3, 4, 5, 6, 7]", "tok": [639, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_67", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 5]", "tok": [635, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_108", "prompt": "original", "raw": "[0,1,3]", "tok": [677, 7], "prov": "Google AI Studio"}
+{"sid": "experiment_24", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 5, 7]", "tok": [843, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_103", "prompt": "minimal", "raw": "[0, 1, 3, 4, 5, 6, 7]", "tok": [728, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_54", "prompt": "minimal", "raw": "[0, 1, 2, 5, 7]", "tok": [775, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_49", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 5, 6, 7]", "tok": [757, 24], "prov": "Google AI Studio"}
+{"sid": "experiment_52", "prompt": "minimal", "raw": "[2,3]", "tok": [766, 5], "prov": "Google AI Studio"}
+{"sid": "experiment_93", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 7]", "tok": [748, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_54", "prompt": "original", "raw": "[0, 1, 2, 5, 7]", "tok": [744, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_49", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 5, 6, 7]", "tok": [726, 23], "prov": "Google AI Studio"}
+{"sid": "experiment_52", "prompt": "original", "raw": "[1, 2, 3]", "tok": [735, 9], "prov": "Google AI Studio"}
+{"sid": "experiment_103", "prompt": "original", "raw": "[0, 1, 3, 4, 5, 7]", "tok": [697, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_93", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 7]", "tok": [717, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_120", "prompt": "minimal", "raw": "[1, 2, 3, 4, 5, 7]", "tok": [763, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_23", "prompt": "minimal", "raw": "[0, 1, 2, 5]", "tok": [681, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_76", "prompt": "minimal", "raw": "[0, 1, 3, 4, 5, 7]", "tok": [724, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_81", "prompt": "minimal", "raw": "[1, 7]", "tok": [710, 6], "prov": "Google AI Studio"}
+{"sid": "experiment_66", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 5, 6, 7]", "tok": [728, 24], "prov": "Google AI Studio"}
+{"sid": "experiment_76", "prompt": "original", "raw": "[0, 1, 3, 5, 7]", "tok": [693, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_120", "prompt": "original", "raw": "[1, 2, 3, 4, 5, 7]", "tok": [732, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_23", "prompt": "original", "raw": "[0, 1, 2, 5]", "tok": [650, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_81", "prompt": "original", "raw": "[1,7]", "tok": [679, 5], "prov": "Google AI Studio"}
+{"sid": "experiment_66", "prompt": "original", "raw": "[0, 1, 2, 4, 5, 6, 7]", "tok": [697, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_25", "prompt": "minimal", "raw": "[1, 5, 7]", "tok": [757, 9], "prov": "Google AI Studio"}
+{"sid": "experiment_101", "prompt": "minimal", "raw": "[0, 1, 3, 5, 7]", "tok": [674, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_40", "prompt": "minimal", "raw": "[1, 3, 5, 7]", "tok": [621, 12], "prov": "Google AI Studio"}
+{"sid": "experiment_18", "prompt": "minimal", "raw": "[0, 1, 2, 3, 4, 5, 6]", "tok": [690, 21], "prov": "Google AI Studio"}
+{"sid": "experiment_73", "prompt": "minimal", "raw": "[0, 1, 2, 4, 6]", "tok": [688, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_101", "prompt": "original", "raw": "[0, 1, 3, 5, 7]", "tok": [643, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_25", "prompt": "original", "raw": "[1, 5, 7]", "tok": [726, 9], "prov": "Google AI Studio"}
+{"sid": "experiment_40", "prompt": "original", "raw": "[0, 1, 3, 5, 7]", "tok": [590, 15], "prov": "Google AI Studio"}
+{"sid": "experiment_18", "prompt": "original", "raw": "[0, 1, 2, 3, 4, 6]", "tok": [659, 18], "prov": "Google AI Studio"}
+{"sid": "experiment_73", "prompt": "original", "raw": "[0, 4, 1]", "tok": [657, 8], "prov": "Google AI Studio"}

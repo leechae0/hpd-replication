@@ -1,0 +1,93 @@
+
+== openai_gpt-4o-mini-2024-07-18  template A  (scenarios 116, with F 71)
+  controls: true 70/116, swapped 0/116, altered 7/115, hide_annot 0/116
+  F  defined  71 size 4.2 control 65 single 71 MR1 57 MR3 53 MR4 50 order 45 field 45 validated 38 1-min 51 | hide 0 rand 30/213
+  R  defined 116 size 4.53 control 45 single 116 MR1 48 MR3 47 MR4 45 order 49 field 45 validated 40 1-min 10 | hide 1 rand 22/348
+  RF defined  45 size 3.38 control 45 single 45 MR1 39 MR3 38 MR4 38 order 31 field 33 validated 32 1-min 44 | hide 1 rand 32/135
+  F: structurally valid 65, of which fail an invariance check 27 (with order and field: 39)
+  claim 2: invariance only 27, control only 1, p 2.2e-07, Holm 8.6e-07
+  claim 3a: 1-minimal of 71: F 51 R 8 RF 40; RF vs R (32, 0) Holm 1.9e-09; F vs R (45, 2) Holm 6.4e-11
+  claim 3b: RF minus F -0.155 CI (-0.296, -0.014); defined of 116: {'F': 71, 'R': 116, 'RF': 45}; judgments {'F': 9, 'RF': 2.83}
+
+== openai_gpt-4o-mini-2024-07-18  template B  (scenarios 116, with F 70)
+  controls: true 70/116, swapped 0/116, altered 10/115, hide_annot 0/116
+  F  defined  70 size 4.1 control 68 single 70 MR1 62 MR3 62 MR4 55 order 42 field 53 validated 48 1-min 51 | hide 0 rand 34/210
+  R  defined 116 size 4.59 control 53 single 116 MR1 54 MR3 52 MR4 53 order 53 field 47 validated 45 1-min 15 | hide 1 rand 27/348
+  RF defined  52 size 3.46 control 49 single 51 MR1 49 MR3 42 MR4 43 order 35 field 37 validated 34 1-min 43 | hide 0 rand 33/156
+  F: structurally valid 68, of which fail an invariance check 20 (with order and field: 36)
+  claim 2: invariance only 20, control only 0, p 1.9e-06, Holm 5.7e-06
+  claim 3a: 1-minimal of 70: F 51 R 11 RF 39; RF vs R (29, 1) Holm 1.7e-07; F vs R (41, 1) Holm 6.4e-11
+  claim 3b: RF minus F -0.171 CI (-0.3, -0.043); defined of 116: {'F': 70, 'R': 116, 'RF': 52}; judgments {'F': 9, 'RF': 3.08}
+
+== qwen_qwen3.6-27b  template A  (scenarios 116, with F 71)
+  controls: true 70/116, swapped 0/116, altered 1/115, hide_annot 0/116
+  F  defined  71 size 4.82 control 69 single 71 MR1 68 MR3 65 MR4 61 order 58 field 69 validated 54 1-min 57 | hide 0 rand 8/213
+  R  defined 115 size 4.84 control 68 single 115 MR1 71 MR3 65 MR4 65 order 63 field 70 validated 56 1-min 45 | hide 0 rand 10/345
+  RF defined  68 size 4.5 control 68 single 68 MR1 66 MR3 60 MR4 61 order 57 field 68 validated 53 1-min 67 | hide 0 rand 12/204
+  F: structurally valid 69, of which fail an invariance check 15 (with order and field: 22)
+  claim 2: invariance only 15, control only 2, p 0.0023, Holm 0.0047
+  claim 3a: 1-minimal of 71: F 57 R 40 RF 60; RF vs R (20, 0) Holm 3.8e-06; F vs R (23, 6) Holm 0.0023
+  claim 3b: RF minus F 0.042 CI (-0.085, 0.169); defined of 116: {'F': 71, 'R': 115, 'RF': 68}; judgments {'F': 9, 'RF': 3.91}
+
+== qwen_qwen3.6-27b  template B  (scenarios 116, with F 62)
+  controls: true 64/116, swapped 0/116, altered 0/115, hide_annot 0/116
+  F  defined  62 size 4.68 control 60 single 62 MR1 57 MR3 57 MR4 57 order 52 field 57 validated 48 1-min 53 | hide 0 rand 10/186
+  R  defined 115 size 4.95 control 59 single 115 MR1 60 MR3 65 MR4 56 order 64 field 63 validated 51 1-min 38 | hide 0 rand 10/345
+  RF defined  60 size 4.5 control 58 single 60 MR1 56 MR3 59 MR4 53 order 53 field 56 validated 49 1-min 55 | hide 0 rand 13/180
+  F: structurally valid 60, of which fail an invariance check 12 (with order and field: 18)
+  claim 2: invariance only 12, control only 1, p 0.0034, Holm 0.0047
+  claim 3a: 1-minimal of 62: F 53 R 33 RF 48; RF vs R (15, 0) Holm 6.1e-05; F vs R (22, 2) Holm 7.2e-05
+  claim 3b: RF minus F -0.081 CI (-0.194, 0.032); defined of 116: {'F': 62, 'R': 115, 'RF': 60}; judgments {'F': 9, 'RF': 3.63}
+
+== google_gemini-2.5-flash-lite  template A  (scenarios 116, with F 80)
+  controls: true 80/116, swapped 1/116, altered 9/115, hide_annot 0/116
+  F  defined  80 size 4.42 control 80 single 80 MR1 66 MR3 64 MR4 64 order 51 field 61 validated 49 1-min 72 | hide 0 rand 26/240
+  R  defined 116 size 5.11 control 67 single 116 MR1 68 MR3 66 MR4 70 order 68 field 70 validated 52 1-min 21 | hide 0 rand 12/348
+  RF defined  67 size 3.99 control 67 single 67 MR1 58 MR3 58 MR4 57 order 43 field 54 validated 46 1-min 66 | hide 0 rand 24/201
+  F: structurally valid 80, of which fail an invariance check 31 (with order and field: 49)
+  claim 2: invariance only 31, control only 0, p 9.3e-10, Holm 4.7e-09
+  claim 3a: 1-minimal of 80: F 72 R 19 RF 61; RF vs R (42, 0) Holm 2.3e-12; F vs R (55, 2) Holm 1.1e-13
+  claim 3b: RF minus F -0.138 CI (-0.237, -0.037); defined of 116: {'F': 80, 'R': 116, 'RF': 67}; judgments {'F': 9, 'RF': 4.03}
+
+== google_gemini-2.5-flash-lite  template B  (scenarios 116, with F 89)
+  controls: true 89/116, swapped 0/116, altered 8/115, hide_annot 0/116
+  F  defined  89 size 4.55 control 89 single 89 MR1 72 MR3 67 MR4 62 order 62 field 58 validated 45 1-min 78 | hide 0 rand 31/267
+  R  defined 116 size 5.38 control 81 single 116 MR1 79 MR3 82 MR4 77 order 78 field 79 validated 65 1-min 19 | hide 0 rand 12/348
+  RF defined  81 size 4.02 control 81 single 81 MR1 60 MR3 66 MR4 60 order 57 field 57 validated 49 1-min 75 | hide 0 rand 34/243
+  F: structurally valid 89, of which fail an invariance check 44 (with order and field: 56)
+  claim 2: invariance only 44, control only 0, p 1.1e-13, Holm 6.8e-13
+  claim 3a: 1-minimal of 89: F 78 R 18 RF 72; RF vs R (54, 0) Holm 6.7e-16; F vs R (62, 2) Holm 1.4e-15
+  claim 3b: RF minus F -0.067 CI (-0.18, 0.034); defined of 116: {'F': 89, 'R': 116, 'RF': 81}; judgments {'F': 9, 'RF': 4.79}
+
+== claim 3c: validated F by observer (116 scenarios), exact McNemar, Holm over the six tests
+  A  openai_gpt-4o-mini-2024-07-18 vs qwen_qwen3.6-27b: 18 / 34 (n 116)  p 0.036  Holm 0.22
+  A  openai_gpt-4o-mini-2024-07-18 vs google_gemini-2.5-flash-lite: 18 / 29 (n 116)  p 0.14  Holm 0.72
+  A  qwen_qwen3.6-27b vs google_gemini-2.5-flash-lite: 21 / 16 (n 116)  p 0.51  Holm 1
+  B  openai_gpt-4o-mini-2024-07-18 vs qwen_qwen3.6-27b: 28 / 28 (n 116)  p 1  Holm 1
+  B  openai_gpt-4o-mini-2024-07-18 vs google_gemini-2.5-flash-lite: 22 / 19 (n 116)  p 0.76  Holm 1
+  B  qwen_qwen3.6-27b vs google_gemini-2.5-flash-lite: 18 / 15 (n 116)  p 0.73  Holm 1
+  validated F, template A: openai_gpt-4o-mini-2024-07-18 38, qwen_qwen3.6-27b 54, google_gemini-2.5-flash-lite 49
+  validated F, template B: openai_gpt-4o-mini-2024-07-18 48, qwen_qwen3.6-27b 48, google_gemini-2.5-flash-lite 45
+
+== template A against B, per observer
+  openai_gpt-4o-mini-2024-07-18: validated A only 11, B only 21, p 0.11; Jaccard of F (n 65) 0.78
+  qwen_qwen3.6-27b: validated A only 12, B only 6, p 0.24; Jaccard of F (n 62) 0.90
+  google_gemini-2.5-flash-lite: validated A only 14, B only 10, p 0.54; Jaccard of F (n 77) 0.80
+
+== agreement with the first run (template A)
+  openai_gpt-4o-mini-2024-07-18: path in first run 72, F now 71, both 63, Jaccard 0.83; validated first/now: both 21, first only 22, now only 17, neither 56
+  qwen_qwen3.6-27b: path in first run 88, F now 71, both 68, Jaccard 0.83; validated first/now: both 46, first only 25, now only 8, neither 37
+  google_gemini-2.5-flash-lite: path in first run 86, F now 80, both 73, Jaccard 0.79; validated first/now: both 32, first only 13, now only 17, neither 54
+
+== persistence: first-run paths judged again, unchanged (kept = passed the three invariance checks then)
+  openai_gpt-4o-mini-2024-07-18: kept 34/43, rejected 13/22, p 0.14, Holm 0.14
+  qwen_qwen3.6-27b: kept 40/71, rejected 3/16, p 0.011, Holm 0.033
+  google_gemini-2.5-flash-lite: kept 32/45, rejected 18/41, p 0.016, Holm 0.033
+
+== transfer: set F judged by the two other observers (both must affirm); sets that pass control and single cue
+  openai_gpt-4o-mini-2024-07-18 A: kept 6/38, rejected 2/27, p 0.45, Holm 1; single judgments affirmed: kept 24/76, rejected 12/54
+  openai_gpt-4o-mini-2024-07-18 B: kept 8/48, rejected 3/20, p 1, Holm 1; single judgments affirmed: kept 34/96, rejected 11/40
+  qwen_qwen3.6-27b A: kept 34/54, rejected 4/15, p 0.018, Holm 0.11; single judgments affirmed: kept 86/108, rejected 17/30
+  qwen_qwen3.6-27b B: kept 35/48, rejected 8/12, p 0.73, Holm 1; single judgments affirmed: kept 81/96, rejected 20/24
+  google_gemini-2.5-flash-lite A: kept 12/49, rejected 4/31, p 0.26, Holm 1; single judgments affirmed: kept 43/98, rejected 25/62
+  google_gemini-2.5-flash-lite B: kept 12/45, rejected 3/44, p 0.021, Holm 0.11; single judgments affirmed: kept 49/90, rejected 25/88

@@ -1,0 +1,238 @@
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_100", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_100", "S": [1, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_101", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_101", "S": [3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_102", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_102", "S": [1, 3], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_103", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_103", "S": [0, 3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_104", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_104", "S": [3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_106", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_106", "S": [2, 3, 4, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_108", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_108", "S": [0, 3, 5], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_109", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_109", "S": [3, 4, 5, 6], "kept_first_run": true, "votes": 1}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_10", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_10", "S": [0, 1, 3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_112", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_112", "S": [0, 3], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_113", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_113", "S": [5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_115", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_115", "S": [2, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_119", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_119", "S": [0, 2, 3], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_122", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_122", "S": [4, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_123", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_123", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_124", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_124", "S": [1, 2, 3, 4, 6], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_13", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_13", "S": [2, 3, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_14", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_14", "S": [1, 3, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_19", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_19", "S": [0, 1, 2, 3, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_21", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_21", "S": [3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_24", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_24", "S": [3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_28", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_28", "S": [1, 3, 4, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_29", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_29", "S": [0, 2, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_30", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_30", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_31", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_31", "S": [0, 2, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_35", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_35", "S": [2, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_36", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_36", "S": [0, 1], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_38", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_38", "S": [1, 3, 4, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_42", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_42", "S": [1, 3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_43", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_43", "S": [1, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_45", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_45", "S": [0, 3, 4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_46", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_46", "S": [1, 3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_50", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_50", "S": [0, 3, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_51", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_51", "S": [1, 3, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_53", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_53", "S": [0, 1, 4, 5], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_54", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_54", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_55", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_55", "S": [3, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_56", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_56", "S": [0, 3, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_57", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_57", "S": [0, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_58", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_58", "S": [3, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_5", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_5", "S": [0, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_60", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_60", "S": [5, 6], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_61", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_61", "S": [0, 3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_62", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_62", "S": [0, 1, 2, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_68", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_68", "S": [1, 2, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_70", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_70", "S": [3, 5], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_71", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_71", "S": [1, 3, 5], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_73", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_73", "S": [2, 3, 4], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_74", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_74", "S": [2, 4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_75", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_75", "S": [3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_76", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_76", "S": [0, 1, 2, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_77", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_77", "S": [0, 1, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_78", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_78", "S": [2, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_79", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_79", "S": [0, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_7", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_7", "S": [3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_80", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_80", "S": [3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_83", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_83", "S": [1, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_84", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_84", "S": [0, 2, 3, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_85", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_85", "S": [1, 3, 4, 5], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_86", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_86", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_94", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_94", "S": [1, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_95", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_95", "S": [2, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_97", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_97", "S": [0, 2, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_99", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_99", "S": [0, 1, 3, 7], "kept_first_run": false, "votes": 5}
+{"key": "openai_gpt-4o-mini-2024-07-18|experiment_9", "observer": "openai_gpt-4o-mini-2024-07-18", "sid": "experiment_9", "S": [2, 3, 4, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_100", "observer": "qwen_qwen3.6-27b", "sid": "experiment_100", "S": [1, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_101", "observer": "qwen_qwen3.6-27b", "sid": "experiment_101", "S": [2, 3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_102", "observer": "qwen_qwen3.6-27b", "sid": "experiment_102", "S": [0, 1, 3, 4, 6], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_103", "observer": "qwen_qwen3.6-27b", "sid": "experiment_103", "S": [0, 3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_106", "observer": "qwen_qwen3.6-27b", "sid": "experiment_106", "S": [2, 3, 4, 5, 6], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_108", "observer": "qwen_qwen3.6-27b", "sid": "experiment_108", "S": [0, 3, 5], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_109", "observer": "qwen_qwen3.6-27b", "sid": "experiment_109", "S": [0, 3, 4, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_10", "observer": "qwen_qwen3.6-27b", "sid": "experiment_10", "S": [0, 3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_111", "observer": "qwen_qwen3.6-27b", "sid": "experiment_111", "S": [1, 2, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_112", "observer": "qwen_qwen3.6-27b", "sid": "experiment_112", "S": [0, 3], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_113", "observer": "qwen_qwen3.6-27b", "sid": "experiment_113", "S": [0, 3, 4, 5, 6, 7], "kept_first_run": true, "votes": 1}
+{"key": "qwen_qwen3.6-27b|experiment_115", "observer": "qwen_qwen3.6-27b", "sid": "experiment_115", "S": [0, 3, 4, 5], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_117", "observer": "qwen_qwen3.6-27b", "sid": "experiment_117", "S": [3, 4, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_119", "observer": "qwen_qwen3.6-27b", "sid": "experiment_119", "S": [0, 2, 3], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_11", "observer": "qwen_qwen3.6-27b", "sid": "experiment_11", "S": [2, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_120", "observer": "qwen_qwen3.6-27b", "sid": "experiment_120", "S": [0, 1, 3, 4, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_121", "observer": "qwen_qwen3.6-27b", "sid": "experiment_121", "S": [2, 3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_122", "observer": "qwen_qwen3.6-27b", "sid": "experiment_122", "S": [4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_123", "observer": "qwen_qwen3.6-27b", "sid": "experiment_123", "S": [3, 4, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_13", "observer": "qwen_qwen3.6-27b", "sid": "experiment_13", "S": [1, 2, 3, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_14", "observer": "qwen_qwen3.6-27b", "sid": "experiment_14", "S": [1, 3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_16", "observer": "qwen_qwen3.6-27b", "sid": "experiment_16", "S": [3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_19", "observer": "qwen_qwen3.6-27b", "sid": "experiment_19", "S": [1, 2, 3, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_20", "observer": "qwen_qwen3.6-27b", "sid": "experiment_20", "S": [0, 1, 5], "kept_first_run": false, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_21", "observer": "qwen_qwen3.6-27b", "sid": "experiment_21", "S": [1, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_22", "observer": "qwen_qwen3.6-27b", "sid": "experiment_22", "S": [1, 3, 5], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_23", "observer": "qwen_qwen3.6-27b", "sid": "experiment_23", "S": [0, 1, 2, 5], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_24", "observer": "qwen_qwen3.6-27b", "sid": "experiment_24", "S": [0, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_26", "observer": "qwen_qwen3.6-27b", "sid": "experiment_26", "S": [2, 3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_28", "observer": "qwen_qwen3.6-27b", "sid": "experiment_28", "S": [0, 3, 4, 6], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_29", "observer": "qwen_qwen3.6-27b", "sid": "experiment_29", "S": [0, 1, 2, 3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_30", "observer": "qwen_qwen3.6-27b", "sid": "experiment_30", "S": [0, 1, 2, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_31", "observer": "qwen_qwen3.6-27b", "sid": "experiment_31", "S": [0, 2, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_32", "observer": "qwen_qwen3.6-27b", "sid": "experiment_32", "S": [0, 1, 3, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_33", "observer": "qwen_qwen3.6-27b", "sid": "experiment_33", "S": [0, 1, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_34", "observer": "qwen_qwen3.6-27b", "sid": "experiment_34", "S": [0, 2, 3, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_35", "observer": "qwen_qwen3.6-27b", "sid": "experiment_35", "S": [2, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_36", "observer": "qwen_qwen3.6-27b", "sid": "experiment_36", "S": [0, 1], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_37", "observer": "qwen_qwen3.6-27b", "sid": "experiment_37", "S": [1, 3, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_38", "observer": "qwen_qwen3.6-27b", "sid": "experiment_38", "S": [0, 1, 2, 3, 4, 6], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_40", "observer": "qwen_qwen3.6-27b", "sid": "experiment_40", "S": [1, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_42", "observer": "qwen_qwen3.6-27b", "sid": "experiment_42", "S": [0, 3, 4, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_43", "observer": "qwen_qwen3.6-27b", "sid": "experiment_43", "S": [1, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_46", "observer": "qwen_qwen3.6-27b", "sid": "experiment_46", "S": [1, 3, 5, 6, 7], "kept_first_run": false, "votes": 1}
+{"key": "qwen_qwen3.6-27b|experiment_47", "observer": "qwen_qwen3.6-27b", "sid": "experiment_47", "S": [0, 3, 4, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_49", "observer": "qwen_qwen3.6-27b", "sid": "experiment_49", "S": [0, 1, 2, 3, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_50", "observer": "qwen_qwen3.6-27b", "sid": "experiment_50", "S": [0, 1, 3], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_51", "observer": "qwen_qwen3.6-27b", "sid": "experiment_51", "S": [1, 3, 5, 6], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_52", "observer": "qwen_qwen3.6-27b", "sid": "experiment_52", "S": [1, 2, 3], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_53", "observer": "qwen_qwen3.6-27b", "sid": "experiment_53", "S": [0, 1, 5], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_54", "observer": "qwen_qwen3.6-27b", "sid": "experiment_54", "S": [1, 2, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_55", "observer": "qwen_qwen3.6-27b", "sid": "experiment_55", "S": [3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_56", "observer": "qwen_qwen3.6-27b", "sid": "experiment_56", "S": [1, 2, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_57", "observer": "qwen_qwen3.6-27b", "sid": "experiment_57", "S": [0, 3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_59", "observer": "qwen_qwen3.6-27b", "sid": "experiment_59", "S": [1, 2, 3, 4, 5, 6], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_60", "observer": "qwen_qwen3.6-27b", "sid": "experiment_60", "S": [3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_61", "observer": "qwen_qwen3.6-27b", "sid": "experiment_61", "S": [0, 1, 2, 3, 4, 5, 6], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_62", "observer": "qwen_qwen3.6-27b", "sid": "experiment_62", "S": [0, 1, 2, 3, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_63", "observer": "qwen_qwen3.6-27b", "sid": "experiment_63", "S": [0, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_67", "observer": "qwen_qwen3.6-27b", "sid": "experiment_67", "S": [0, 1, 2, 3, 4, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_68", "observer": "qwen_qwen3.6-27b", "sid": "experiment_68", "S": [0, 2, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_6", "observer": "qwen_qwen3.6-27b", "sid": "experiment_6", "S": [1, 3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_70", "observer": "qwen_qwen3.6-27b", "sid": "experiment_70", "S": [1, 2, 3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_71", "observer": "qwen_qwen3.6-27b", "sid": "experiment_71", "S": [0, 1, 2, 3, 5], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_73", "observer": "qwen_qwen3.6-27b", "sid": "experiment_73", "S": [0, 2, 3, 4], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_74", "observer": "qwen_qwen3.6-27b", "sid": "experiment_74", "S": [3, 4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_75", "observer": "qwen_qwen3.6-27b", "sid": "experiment_75", "S": [3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_77", "observer": "qwen_qwen3.6-27b", "sid": "experiment_77", "S": [1, 3, 4, 5, 6], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_78", "observer": "qwen_qwen3.6-27b", "sid": "experiment_78", "S": [1, 3, 7], "kept_first_run": true, "votes": 4}
+{"key": "qwen_qwen3.6-27b|experiment_80", "observer": "qwen_qwen3.6-27b", "sid": "experiment_80", "S": [3, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_82", "observer": "qwen_qwen3.6-27b", "sid": "experiment_82", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_83", "observer": "qwen_qwen3.6-27b", "sid": "experiment_83", "S": [0, 1, 4, 5, 6, 7], "kept_first_run": true, "votes": 1}
+{"key": "qwen_qwen3.6-27b|experiment_85", "observer": "qwen_qwen3.6-27b", "sid": "experiment_85", "S": [1, 3, 4, 5], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_86", "observer": "qwen_qwen3.6-27b", "sid": "experiment_86", "S": [3, 4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_88", "observer": "qwen_qwen3.6-27b", "sid": "experiment_88", "S": [0, 1, 3, 4, 6], "kept_first_run": false, "votes": 3}
+{"key": "qwen_qwen3.6-27b|experiment_89", "observer": "qwen_qwen3.6-27b", "sid": "experiment_89", "S": [4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_8", "observer": "qwen_qwen3.6-27b", "sid": "experiment_8", "S": [0, 1, 2, 3, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_90", "observer": "qwen_qwen3.6-27b", "sid": "experiment_90", "S": [0, 1, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_91", "observer": "qwen_qwen3.6-27b", "sid": "experiment_91", "S": [1, 3, 4, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_92", "observer": "qwen_qwen3.6-27b", "sid": "experiment_92", "S": [0, 1, 3, 5], "kept_first_run": false, "votes": 1}
+{"key": "qwen_qwen3.6-27b|experiment_93", "observer": "qwen_qwen3.6-27b", "sid": "experiment_93", "S": [3, 4, 7], "kept_first_run": true, "votes": 4}
+{"key": "qwen_qwen3.6-27b|experiment_94", "observer": "qwen_qwen3.6-27b", "sid": "experiment_94", "S": [1, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_95", "observer": "qwen_qwen3.6-27b", "sid": "experiment_95", "S": [0, 1, 3, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_96", "observer": "qwen_qwen3.6-27b", "sid": "experiment_96", "S": [1, 3, 4, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "qwen_qwen3.6-27b|experiment_97", "observer": "qwen_qwen3.6-27b", "sid": "experiment_97", "S": [2, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_99", "observer": "qwen_qwen3.6-27b", "sid": "experiment_99", "S": [0, 3, 7], "kept_first_run": true, "votes": 5}
+{"key": "qwen_qwen3.6-27b|experiment_9", "observer": "qwen_qwen3.6-27b", "sid": "experiment_9", "S": [2, 3, 4, 5, 6], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_100", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_100", "S": [5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_101", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_101", "S": [4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_102", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_102", "S": [1, 3, 4, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_103", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_103", "S": [3, 4, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_104", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_104", "S": [0, 3, 4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_106", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_106", "S": [1, 3, 4, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_107", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_107", "S": [0, 1, 2, 3, 5], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_108", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_108", "S": [0, 3, 4, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_109", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_109", "S": [3, 4, 5, 6], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_110", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_110", "S": [0, 1, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_111", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_111", "S": [0, 1, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_112", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_112", "S": [0, 3], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_113", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_113", "S": [4, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_115", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_115", "S": [0, 2, 3, 4, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_116", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_116", "S": [1, 2, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_117", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_117", "S": [2, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_118", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_118", "S": [0, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_119", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_119", "S": [0, 2, 3], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_11", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_11", "S": [2, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_121", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_121", "S": [1, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_122", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_122", "S": [4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_123", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_123", "S": [3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_14", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_14", "S": [3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_15", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_15", "S": [1, 2, 3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_16", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_16", "S": [3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_19", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_19", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_20", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_20", "S": [0, 4, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_21", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_21", "S": [2, 3, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_22", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_22", "S": [1, 3, 5], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_23", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_23", "S": [0, 1, 2, 5], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_24", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_24", "S": [3, 4, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_27", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_27", "S": [0, 1, 4, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_28", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_28", "S": [2, 3, 4, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_29", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_29", "S": [0, 1, 2, 3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_30", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_30", "S": [0, 1, 2, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_31", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_31", "S": [0, 2, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_33", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_33", "S": [2, 3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_34", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_34", "S": [1, 2, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_36", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_36", "S": [1, 3, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_37", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_37", "S": [1, 2, 3, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_38", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_38", "S": [0, 1, 3, 4, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_40", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_40", "S": [0, 1, 3, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_42", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_42", "S": [2, 3, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_43", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_43", "S": [1, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_45", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_45", "S": [1, 2, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_46", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_46", "S": [1, 3, 4, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_47", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_47", "S": [0, 3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_50", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_50", "S": [0, 3, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_51", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_51", "S": [1, 3, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_53", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_53", "S": [0, 1, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_54", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_54", "S": [0, 1, 2, 3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_56", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_56", "S": [0, 1, 3, 5], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_57", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_57", "S": [2, 3, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_58", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_58", "S": [3, 5, 6], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_59", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_59", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_60", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_60", "S": [4, 5, 6], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_62", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_62", "S": [0, 2, 3, 4, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_63", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_63", "S": [0, 3, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_67", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_67", "S": [1, 2, 3, 4, 5], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_68", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_68", "S": [0, 3, 4, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_6", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_6", "S": [1, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_70", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_70", "S": [3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_71", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_71", "S": [1, 2, 3, 4, 5], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_73", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_73", "S": [0, 3, 4, 6], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_74", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_74", "S": [5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_75", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_75", "S": [3, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_77", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_77", "S": [1, 2, 3, 4, 5, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_78", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_78", "S": [3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_7", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_7", "S": [0, 3, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_80", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_80", "S": [5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_81", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_81", "S": [2, 3, 5, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_82", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_82", "S": [3, 4, 5, 6, 7], "kept_first_run": true, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_83", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_83", "S": [1, 3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_85", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_85", "S": [3, 4, 5, 6, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_86", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_86", "S": [3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_88", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_88", "S": [0, 1, 3, 6], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_89", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_89", "S": [5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_8", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_8", "S": [0, 1, 2, 3, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_90", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_90", "S": [0, 1, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_91", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_91", "S": [1, 3, 4, 5], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_92", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_92", "S": [0, 1, 3, 5], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_94", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_94", "S": [1, 5, 7], "kept_first_run": false, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_95", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_95", "S": [1, 2, 3, 5, 6, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_97", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_97", "S": [2, 5, 7], "kept_first_run": true, "votes": 5}
+{"key": "google_gemini-2.5-flash-lite|experiment_98", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_98", "S": [3, 4, 5, 6, 7], "kept_first_run": false, "votes": 0}
+{"key": "google_gemini-2.5-flash-lite|experiment_99", "observer": "google_gemini-2.5-flash-lite", "sid": "experiment_99", "S": [0, 2, 3, 7], "kept_first_run": true, "votes": 0}

@@ -1,0 +1,4 @@
+{"calls": 30, "providers": {"Reka": 26, "DeepInfra": 1, "SiliconFlow": 1, "Alibaba": 1, "Chutes": 1}}
+{"calls": 945, "providers": {"Reka": 747, "DeepInfra": 124, "SiliconFlow": 31, "Chutes": 26, "Alibaba": 17}}
+{"calls": 200, "providers": {"Reka": 161, "DeepInfra": 33, "Chutes": 1, "SiliconFlow": 5}}
+{"calls": 620, "providers": {"Reka": 519, "DeepInfra": 86, "SiliconFlow": 6, "Alibaba": 6, "Chutes": 3}}

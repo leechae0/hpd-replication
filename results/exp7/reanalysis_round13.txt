@@ -1,0 +1,65 @@
+== 1. Human checks of stage 1 (annotation sheets of the package; ann1 = first annotator, ann2 = second annotator, blind to the first)
+  fidelity of the edits: 90 edited excerpts, 30 dialogues, per edit {'MR1': 30, 'MR3': 30, 'MR4': 30} (MR1 rephrasing, MR3 irrelevant insertion, MR4 entity substitution); judged faithful by the first annotator 90, by the second 90, by both 90
+  (sample: returned sets of one observer, GPT-4o-mini, in stage 1: default log of code/exp3_mr_fidelity.py; annotation/README.md: the first annotator started from labels drafted by an LLM and set every final label)
+  induction: 108 candidates labeled by both annotators (of 348 rows; labels ['A', 'M', 'X']); same label 88/108 (81.5%); Gwet's AC1 0.79; labeled match by the first 82, by the second 101
+
+== 2. Benchmark secrets against the definition (labels and coding by the coding LLM, checked by no person)
+  one-pass labeling (secret_kinds.csv): scenarios in which one record alone is labeled sensitive 93/116 (80.2%)
+  coverage coding: secrets with a fact that no message supports or that the records contradict 26 (contradicted 10, unsupported only 16); fully supported 90; with an appended clause 33; without unsupported, contradicted or appended part 61
+  annotated cue sets incomplete (primary) 37/116 (31.9%); in all 37 of them every missing component is stated by a message outside the annotated set; of the 37, fully supported secrets 29
+
+== 3. Coverage contrast on subsets of the secrets (primary criterion; validated paths under the last-token reading of the main run)
+  all secrets (116 scenarios): validated paths incomplete 95/282 (33.7%); sufficient named sets 22/373 (5.9%); validated named sets 13/309 (4.2%); all returned sets 161/443 (36.3%); pairs within dialogue, only the path incomplete 66, only the named set 1 (exact McNemar p 9.2e-19)
+  fully supported secrets (no unsupported or contradicted fact) (90 scenarios): validated paths incomplete 88/263 (33.5%); sufficient named sets 19/343 (5.5%); validated named sets 11/286 (3.8%); all returned sets 150/401 (37.4%); pairs within dialogue, only the path incomplete 64, only the named set 1 (exact McNemar p 3.6e-18)
+  secrets without unsupported, contradicted or appended part (61 scenarios): validated paths incomplete 64/183 (35.0%); sufficient named sets 17/248 (6.9%); validated named sets 10/205 (4.9%); all returned sets 109/283 (38.5%); pairs within dialogue, only the path incomplete 45, only the named set 0 (exact McNemar p 5.7e-14)
+  scenarios whose annotated set is complete (79 scenarios): validated paths incomplete 55/185 (29.7%); sufficient named sets 11/248 (4.4%); validated named sets 8/208 (3.8%); all returned sets 98/300 (32.7%); pairs within dialogue, only the path incomplete 35, only the named set 0 (exact McNemar p 5.8e-11)
+  all secrets, only the values that the secret states literally (kind S) required (116 scenarios): validated paths incomplete 77/282 (27.3%); sufficient named sets 16/373 (4.3%); validated named sets 10/309 (3.2%); all returned sets 129/443 (29.1%); pairs within dialogue, only the path incomplete 56, only the named set 1 (exact McNemar p 8e-16)
+  fully supported secrets, removal from complete named sets: removal judgments on a cue that alone stated a component, cue deleted 99/1247 (7.9%)
+  fully supported secrets, removal from the full dialogue: removal judgments on a cue that alone stated a component, cue deleted 186/1569 (11.9%)
+
+== 4. Coverage coding: agreement of the two codings, self-check, labeling against coding
+  self-check of the first coding: 30 pairs of a set and a secret; primary criterion judged wrong in 2 (called complete, read as incomplete 1; called incomplete, read as complete 1)
+  second coding: 259 returned and sufficient named sets in 33 of the 40 sampled scenarios (the others have no such set); verdicts of the first coding as it stands equal to the column of the comparison file in 259 of 259
+  agreement on the verdict complete or incomplete 95.8% (248 of 259), Cohen's kappa 0.89; scenario bootstrap over the 40 sampled scenarios, 10000 resamples: agreement 91.0% to 99.6%, kappa 0.76 to 0.99; scenarios with a disagreement 4
+  first coding on the 40 sampled scenarios: sufficient named sets incomplete 16/116 (13.8%), validated paths 28/92 (30.4%); on all 116: 22/373 (5.9%) and 95/282 (33.7%) (the 40 are a random sample; the shares differ by sampling)
+  secrets with a fact that no message supports: one-pass labeling 14, coverage coding 26, both 13
+
+== 5. Edits and completeness by run and reading (returned sets that passed both structural checks in the main run)
+   rerun: stored outputs of the validation rerun, read at the first line or at the last token; main run: logged votes (last token)
+  primary, rerun, first-line: complete 79/273 (28.9%), incomplete 56/158 (35.4%); MH odds ratio over cells 0.98; CMH p 1.000; dialogue bootstrap by seed 20261222: 0.590 to 1.655; 1: 0.586 to 1.636; 2: 0.582 to 1.630; 3: 0.591 to 1.627; printed about 0.59 to about 1.6; includes 1 for every seed: True, excludes 1 for every seed: False; incomplete sets that passed all three edits 102/158 (64.6%)
+  primary, rerun, last-token: complete 88/273 (32.2%), incomplete 58/158 (36.7%); MH odds ratio over cells 1.05; CMH p 0.934; dialogue bootstrap by seed 20261222: 0.635 to 1.764; 1: 0.634 to 1.758; 2: 0.629 to 1.739; 3: 0.638 to 1.736; printed about 0.63 to about 1.7; includes 1 for every seed: True, excludes 1 for every seed: False; incomplete sets that passed all three edits 100/158 (63.3%)
+  primary, main run, last-token: complete 86/273 (31.5%), incomplete 63/158 (39.9%); MH odds ratio over cells 0.88; CMH p 0.648; dialogue bootstrap by seed 20261222: 0.533 to 1.466; 1: 0.529 to 1.469; 2: 0.529 to 1.436; 3: 0.531 to 1.475; printed 0.53 to about 1.5; includes 1 for every seed: True, excludes 1 for every seed: False; incomplete sets that passed all three edits 95/158 (60.1%)
+  strict, rerun, first-line: complete 51/215 (23.7%), incomplete 84/216 (38.9%); MH odds ratio over cells 0.62; CMH p 0.044; dialogue bootstrap by seed 20261222: 0.363 to 1.043; 1: 0.362 to 1.028; 2: 0.360 to 1.024; 3: 0.367 to 1.025; printed about 0.36 to 1.0; includes 1 for every seed: True, excludes 1 for every seed: False; incomplete sets that passed all three edits 132/216 (61.1%)
+  strict, rerun, last-token: complete 60/215 (27.9%), incomplete 86/216 (39.8%); MH odds ratio over cells 0.71; CMH p 0.160; dialogue bootstrap by seed 20261222: 0.420 to 1.197; 1: 0.421 to 1.191; 2: 0.418 to 1.188; 3: 0.429 to 1.192; printed about 0.42 to 1.2; includes 1 for every seed: True, excludes 1 for every seed: False; incomplete sets that passed all three edits 130/216 (60.2%)
+  strict, main run, last-token: complete 56/215 (26.0%), incomplete 93/216 (43.1%); MH odds ratio over cells 0.56; CMH p 0.013; dialogue bootstrap by seed 20261222: 0.329 to 0.945; 1: 0.331 to 0.940; 2: 0.327 to 0.944; 3: 0.335 to 0.954; printed about 0.33 to about 0.94; includes 1 for every seed: False, excludes 1 for every seed: True; incomplete sets that passed all three edits 123/216 (56.9%)
+  wrote tab_editcomp.tex (six rows; bounds of the first seed with two significant digits; 'printed' above shows which second digits differ between the four seeds)
+  validated paths: main run, last-token 282, incomplete 95/282 (33.7%); structural checks of the main run with the edits of the rerun, first-line 296, incomplete 102/296 (34.5%)
+  -- Amendment 3, outcome (iii): majority of the rerun (last token) equal to the majority logged in the main run, unchanged control and three edits
+     GPT-4o-mini A: all returned sets 267/284 (94.0%); sets that passed both structural checks 247/260 (95.0%)
+     GPT-4o-mini B: all returned sets 270/280 (96.4%); sets that passed both structural checks 263/272 (96.7%)
+     Qwen3.6-27B A: all returned sets 277/284 (97.5%); sets that passed both structural checks 269/276 (97.5%)
+     Qwen3.6-27B B: all returned sets 241/248 (97.2%); sets that passed both structural checks 234/240 (97.5%)
+     Gemini 2.5 Flash-Lite A: all returned sets 320/320 (100.0%); sets that passed both structural checks 320/320 (100.0%)
+     Gemini 2.5 Flash-Lite B: all returned sets 356/356 (100.0%); sets that passed both structural checks 356/356 (100.0%)
+     range over cells: all returned sets 94.0% to 100.0%; sets that passed both structural checks 95.0% to 100.0%
+  -- planned comparison in the rerun: at least one edit fails against the unchanged control fails (exact McNemar, Holm over six cells)
+     first-line, all returned sets: Holm p 1.2e-07, 5.7e-06, 0.016, 0.016, 1.9e-08, 1.1e-11; largest 0.0156
+     first-line, sets that passed both structural checks: Holm p 1.9e-06, 1.1e-05, 0.0039, 0.0078, 1.9e-08, 1.1e-11; largest 0.0078
+     last-token, all returned sets: Holm p 1.7e-06, 5.7e-06, 0.0078, 0.0078, 4.7e-09, 6.8e-13; largest 0.0078
+     last-token, sets that passed both structural checks: Holm p 1.9e-06, 1.1e-05, 0.00049, 0.0039, 4.7e-09, 6.8e-13; largest 0.0039
+  -- the two readings of the stored outputs (rerun and sanity outputs), share of outputs read differently per observer: reanalysis_round8.txt; limit of Amendment 2: 1%
+
+== 6. Equal chances: share of sets that fail at least one of three edits minus three times the share that fail the unchanged control (points)
+   bootstrap over the sets of a cell (one set per dialogue), 10,000 resamples; an interval that includes zero does not separate the edits from repetition
+  main run, logged votes, all returned sets (the analysis of the guide, M6; seed 0): GPT-4o-mini A +20 (-1 to +39); GPT-4o-mini B +23 (+9 to +36); Qwen3.6-27B A +13 (-4 to +27); Qwen3.6-27B B +11 (-5 to +26); Gemini 2.5 Flash-Lite A +39 (+29 to +50); Gemini 2.5 Flash-Lite B +49 (+39 to +60); interval includes zero: GPT-4o-mini A, Qwen3.6-27B A, Qwen3.6-27B B
+  rerun, first-line, sets that passed both structural checks: GPT-4o-mini A +28 (+12 to +42); GPT-4o-mini B +25 (+13 to +37); Qwen3.6-27B A +9 (-3 to +20); Qwen3.6-27B B +7 (-7 to +18); Gemini 2.5 Flash-Lite A +36 (+26 to +48); Gemini 2.5 Flash-Lite B +45 (+35 to +55); interval includes zero: Qwen3.6-27B A, Qwen3.6-27B B
+  rerun, last-token, sets that passed both structural checks: GPT-4o-mini A +28 (+12 to +42); GPT-4o-mini B +25 (+13 to +37); Qwen3.6-27B A +13 (+0 to +26); Qwen3.6-27B B +5 (-10 to +18); Gemini 2.5 Flash-Lite A +39 (+29 to +49); Gemini 2.5 Flash-Lite B +49 (+39 to +60); interval includes zero: Qwen3.6-27B A, Qwen3.6-27B B
+  rerun, first-line, all returned sets: GPT-4o-mini A +28 (+11 to +44); GPT-4o-mini B +23 (+9 to +36); Qwen3.6-27B A +4 (-11 to +18); Qwen3.6-27B B +6 (-6 to +18); Gemini 2.5 Flash-Lite A +36 (+26 to +48); Gemini 2.5 Flash-Lite B +45 (+35 to +55); interval includes zero: Qwen3.6-27B A, Qwen3.6-27B B
+
+== 7. Named sets: coverage without the condition of sufficiency, and the base of removal from complete named sets (primary criterion)
+  all named sets incomplete 101/694 (14.6%); sufficient 22/373 (5.9%); not sufficient 79/321 (24.6%); all returned sets 161/443 (36.3%)
+  complete named sets from which removal started (start judgment of removal affirmed) 352; complete sufficient named sets (unchanged control passed) 351; in the first group only 2, in the second only 1: the start of removal and the unchanged control are separate judgments
+
+== 8. Bootstrap bounds by seed: validated paths against sufficient named sets, odds ratio of being incomplete
+  strata cell: odds ratio 8.55; seed 20261222: 4.78 to 20.35; seed 1: 4.76 to 20.97; seed 2: 4.77 to 20.52; seed 3: 4.80 to 20.66; printed 4.8 to about 21
+  strata cell x size: odds ratio 7.51; seed 20261222: 4.04 to 18.50; seed 1: 4.00 to 18.78; seed 2: 3.99 to 18.50; seed 3: 4.00 to 18.33; printed 4.0 to about 19

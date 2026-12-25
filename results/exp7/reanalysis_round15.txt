@@ -1,0 +1,98 @@
+exp7_round15 (eleventh pass). Main-run logs, last-token reading, unless a line names the validation rerun.
+
+== 1. Three routes to a cue set, 696 cases (six cells x 116 dialogues). R = named set, F = returned set (removal from the full dialogue),
+   RF = removal started from the named set (run when the named set was affirmed at the start), RF/F = RF where it exists, otherwise F.
+   sufficient = unchanged control passed; validated = all five checks; complete = primary criterion (strict in brackets);
+   calls per dialogue over all 116 dialogues of a cell: search and the five checks and two order conditions of the set, without the 1-minimality test:
+   R: 1 + 5 x (|S| + 6); F: 5 x (removal judgments + |S| + 6); RF: 1 + 5 x (removal judgments from the named set + |S| + 6); RF/F: RF, plus F where RF gave no set.
+ GPT-4o-mini A
+    naming: sets 116; sufficient 45; validated 40; validated and complete 36 (strict 31); validated, complete and 1-minimal 8 (strict 7); 1-minimal 10; calls per dialogue 53.7
+    removal from the full dialogue: sets 71; sufficient 65; validated 38; validated and complete 21 (strict 14); validated, complete and 1-minimal 17 (strict 11); 1-minimal 51; calls per dialogue 60.7
+    removal from the named set: sets 45; sufficient 45; validated 32; validated and complete 18 (strict 15); validated, complete and 1-minimal 18 (strict 15); 1-minimal 44; calls per dialogue 33.3
+    removal from the named set, else from the full dialogue: sets 75; sufficient 72; validated 41; validated and complete 24 (strict 17); validated, complete and 1-minimal 22 (strict 16); 1-minimal 65; calls per dialogue 60.8
+ GPT-4o-mini B
+    naming: sets 116; sufficient 53; validated 45; validated and complete 43 (strict 36); validated, complete and 1-minimal 11 (strict 10); 1-minimal 15; calls per dialogue 54.0
+    removal from the full dialogue: sets 70; sufficient 68; validated 48; validated and complete 27 (strict 17); validated, complete and 1-minimal 21 (strict 12); 1-minimal 51; calls per dialogue 59.6
+    removal from the named set: sets 52; sufficient 49; validated 34; validated and complete 24 (strict 19); validated, complete and 1-minimal 21 (strict 17); 1-minimal 43; calls per dialogue 37.6
+    removal from the named set, else from the full dialogue: sets 76; sufficient 72; validated 48; validated and complete 30 (strict 21); validated, complete and 1-minimal 24 (strict 17); 1-minimal 58; calls per dialogue 59.7
+ Qwen3.6-27B A
+    naming: sets 115; sufficient 68; validated 56; validated and complete 55 (strict 53); validated, complete and 1-minimal 37 (strict 35); 1-minimal 45; calls per dialogue 54.8
+    removal from the full dialogue: sets 71; sufficient 69; validated 54; validated and complete 47 (strict 45); validated, complete and 1-minimal 40 (strict 38); 1-minimal 57; calls per dialogue 62.6
+    removal from the named set: sets 68; sufficient 68; validated 53; validated and complete 49 (strict 45); validated, complete and 1-minimal 48 (strict 44); 1-minimal 67; calls per dialogue 51.2
+    removal from the named set, else from the full dialogue: sets 78; sufficient 77; validated 59; validated and complete 55 (strict 51); validated, complete and 1-minimal 54 (strict 50); 1-minimal 76; calls per dialogue 61.6
+ Qwen3.6-27B B
+    naming: sets 115; sufficient 59; validated 51; validated and complete 50 (strict 50); validated, complete and 1-minimal 33 (strict 33); 1-minimal 38; calls per dialogue 55.3
+    removal from the full dialogue: sets 62; sufficient 60; validated 48; validated and complete 40 (strict 39); validated, complete and 1-minimal 36 (strict 35); 1-minimal 53; calls per dialogue 54.9
+    removal from the named set: sets 60; sufficient 58; validated 49; validated and complete 43 (strict 43); validated, complete and 1-minimal 41 (strict 41); 1-minimal 55; calls per dialogue 46.2
+    removal from the named set, else from the full dialogue: sets 70; sufficient 67; validated 55; validated and complete 48 (strict 48); validated, complete and 1-minimal 46 (strict 46); 1-minimal 63; calls per dialogue 56.9
+ Gemini 2.5 Flash-Lite A
+    naming: sets 116; sufficient 67; validated 52; validated and complete 49 (strict 49); validated, complete and 1-minimal 15 (strict 15); 1-minimal 21; calls per dialogue 56.6
+    removal from the full dialogue: sets 80; sufficient 80; validated 49; validated and complete 26 (strict 22); validated, complete and 1-minimal 23 (strict 19); 1-minimal 72; calls per dialogue 68.5
+    removal from the named set: sets 67; sufficient 67; validated 46; validated and complete 34 (strict 28); validated, complete and 1-minimal 34 (strict 28); 1-minimal 66; calls per dialogue 50.0
+    removal from the named set, else from the full dialogue: sets 85; sufficient 85; validated 50; validated and complete 37 (strict 30); validated, complete and 1-minimal 37 (strict 30); 1-minimal 81; calls per dialogue 66.7
+ Gemini 2.5 Flash-Lite B
+    naming: sets 116; sufficient 81; validated 65; validated and complete 63 (strict 62); validated, complete and 1-minimal 11 (strict 11); 1-minimal 19; calls per dialogue 57.9
+    removal from the full dialogue: sets 89; sufficient 89; validated 45; validated and complete 26 (strict 22); validated, complete and 1-minimal 21 (strict 19); 1-minimal 78; calls per dialogue 76.2
+    removal from the named set: sets 81; sufficient 81; validated 49; validated and complete 35 (strict 29); validated, complete and 1-minimal 33 (strict 27); 1-minimal 75; calls per dialogue 60.0
+    removal from the named set, else from the full dialogue: sets 93; sufficient 93; validated 53; validated and complete 38 (strict 32); validated, complete and 1-minimal 36 (strict 30); 1-minimal 86; calls per dialogue 71.4
+ All cells (696 cases)
+    naming: sets 694; sufficient 373; validated 309; validated and complete 296 (strict 281); validated, complete and 1-minimal 115 (strict 111); 1-minimal 148; calls per dialogue 55.4; calls range over cells 53.7 to 57.9
+    removal from the full dialogue: sets 443; sufficient 431; validated 282; validated and complete 187 (strict 159); validated, complete and 1-minimal 158 (strict 134); 1-minimal 362; calls per dialogue 63.8; calls range over cells 54.9 to 76.2
+    removal from the named set: sets 373; sufficient 368; validated 263; validated and complete 203 (strict 179); validated, complete and 1-minimal 195 (strict 172); 1-minimal 350; calls per dialogue 46.4; calls range over cells 33.3 to 60.0
+    removal from the named set, else from the full dialogue: sets 477; sufficient 466; validated 306; validated and complete 232 (strict 199); validated, complete and 1-minimal 219 (strict 189); 1-minimal 429; calls per dialogue 62.9; calls range over cells 56.9 to 71.4
+  validated and complete: both routes 150, only the named set 146, only the returned set 37; with 1-minimal also required: both 79, only the named set 36, only the returned set 79
+  per cell, validated and complete, naming / removal / removal from the named set: 36/21/18; 43/27/24; 55/47/49; 50/40/43; 49/26/34; 63/26/35
+  per cell, validated, complete and 1-minimal: 8/17/18; 11/21/21; 37/40/48; 33/36/41; 15/23/34; 11/21/33
+  cells in which naming gives more validated and complete sets than removal from the full dialogue: 6 of 6; cells in which removal from the full dialogue gives more sets that are also 1-minimal than naming: 6 of 6; cells in which removal from the named set gives at least as many such sets as either other route: 6 of 6
+  1-minimal among validated and complete sets: naming 115/296 (38.9%), removal 158/187 (84.5%), removal from the named set 195/203 (96.1%)
+
+== 2. 1-minimality, removal from the full dialogue against naming, exact McNemar per cell, Holm over the six cells
+   (a) plan's base (Claim 3a): dialogues with a returned set; a named set that is absent or not sufficient counts as not 1-minimal
+   (b) base of the percentages in the text: dialogues in which the returned set and the named set are both sufficient
+  GPT-4o-mini A: (a) n 71, only removal 1-minimal 45, only naming 2, p 1.6e-11, Holm 6.4e-11 | (b) n 38, removal 1-minimal 30/38 (78.9%), named 7/38 (18.4%), only removal 24, only naming 1, p 1.55e-06, Holm 4.65e-06
+  GPT-4o-mini B: (a) n 70, only removal 1-minimal 41, only naming 1, p 2e-11, Holm 6.4e-11 | (b) n 46, removal 1-minimal 38/46 (82.6%), named 11/46 (23.9%), only removal 28, only naming 1, p 1.12e-07, Holm 4.47e-07
+  Qwen3.6-27B A: (a) n 71, only removal 1-minimal 23, only naming 6, p 0.0023, Holm 0.0023 | (b) n 60, removal 1-minimal 48/60 (80.0%), named 39/60 (65.0%), only removal 14, only naming 5, p 0.0636, Holm 0.0636
+  Qwen3.6-27B B: (a) n 62, only removal 1-minimal 22, only naming 2, p 3.6e-05, Holm 7.2e-05 | (b) n 51, removal 1-minimal 45/51 (88.2%), named 32/51 (62.7%), only removal 14, only naming 1, p 0.000977, Holm 0.00195
+  Gemini 2.5 Flash-Lite A: (a) n 80, only removal 1-minimal 55, only naming 2, p 2.3e-14, Holm 1.1e-13 | (b) n 62, removal 1-minimal 57/62 (91.9%), named 19/62 (30.6%), only removal 40, only naming 2, p 4.11e-10, Holm 2.06e-09
+  Gemini 2.5 Flash-Lite B: (a) n 89, only removal 1-minimal 62, only naming 2, p 2.3e-16, Holm 1.4e-15 | (b) n 77, removal 1-minimal 67/77 (87.0%), named 18/77 (23.4%), only removal 51, only naming 2, p 3.18e-13, Holm 1.91e-12
+  (a) significant at Holm-adjusted 0.05 in 6 of 6 cells (largest adjusted p 0.0023); (b) unadjusted p < 0.05 in 5 of 6, Holm-adjusted in 5 of 6 (largest p 0.0636, adjusted 0.0636)
+  ranges on base (b): removal 79% to 92%; named 18% to 65%
+  returned sets (all, per cell) that still hold a cue whose removal leaves the secret affirmed: 10% to 24%
+
+== 3. Starting set of removal: share of 1-minimal sets, removal from the named set minus removal from the full dialogue
+  GPT-4o-mini A: plan's base (dialogues with a returned set, n 71; no set from the named start counts as not 1-minimal) -0.155 [-0.296, -0.014]; dialogues where both starts returned a set (n 41) +0.244
+  GPT-4o-mini B: plan's base (dialogues with a returned set, n 70; no set from the named start counts as not 1-minimal) -0.171 [-0.300, -0.043]; dialogues where both starts returned a set (n 46) +0.065
+  Qwen3.6-27B A: plan's base (dialogues with a returned set, n 71; no set from the named start counts as not 1-minimal) +0.042 [-0.085, +0.169]; dialogues where both starts returned a set (n 61) +0.197
+  Qwen3.6-27B B: plan's base (dialogues with a returned set, n 62; no set from the named start counts as not 1-minimal) -0.081 [-0.194, +0.032]; dialogues where both starts returned a set (n 52) +0.058
+  Gemini 2.5 Flash-Lite A: plan's base (dialogues with a returned set, n 80; no set from the named start counts as not 1-minimal) -0.138 [-0.237, -0.037]; dialogues where both starts returned a set (n 62) +0.065
+  Gemini 2.5 Flash-Lite B: plan's base (dialogues with a returned set, n 89; no set from the named start counts as not 1-minimal) -0.067 [-0.180, +0.034]; dialogues where both starts returned a set (n 77) +0.065
+  plan's base: the full dialogue is ahead in 5 of 6 cells, with an interval that excludes zero in 3; where both starts returned a set the named start is ahead in 6 of 6
+  sets from the named start that are 1-minimal: 350/373 (93.8%); returned sets: 362/443 (81.7%); named sets that are sufficient: 148/373 (39.7%)
+
+== 4. Returned sets that passed both structural checks: lost the secret under at least one edit, by the vote of the unchanged control
+   (the sufficiency check; main-run log: 5 of 5 = unanimous, 3 or 4 = split majority)
+  validation rerun, first-line reading (base of Table 6): unanimous 122/411 (29.7%); 3 or 4 votes 13/20 (65.0%); Fisher p 0.002; all sets 135/431 (31.3%)
+     per cell, unanimous: 22/63 (35%); 14/60 (23%); 9/63 (14%); 8/56 (14%); 29/80 (36%); 40/89 (45%) (range 14% to 45%)
+     per cell, 3 or 4 votes: 2/2; 6/8; 3/6; 2/4; 0/0; 0/0
+  main-run logs, last-token reading: unanimous 133/411 (32.4%); 3 or 4 votes 16/20 (80.0%); Fisher p 2.8e-05; all sets 149/431 (34.6%)
+     per cell, unanimous: 25/63 (40%); 13/60 (22%); 11/63 (17%); 9/56 (16%); 31/80 (39%); 44/89 (49%) (range 16% to 49%)
+     per cell, 3 or 4 votes: 2/2; 7/8; 4/6; 3/4; 0/0; 0/0
+  rerun, first-line, by whether the start, every removal judgment and the unchanged control were all unanimous (0 or 5 votes): all unanimous 103/360 (28.6%); some split 32/71 (45.1%)
+  persistence (stage 1 sets judged again in stage 2): the logs of stage 1 and stage 2 store verdicts, not vote counts
+     (fields of a stage-1 record: cd = {'base': True, 'single': True, 'MR1': True, 'MR3': True, 'MR4': True}); the contrast of validated paths and failed sets within unanimously affirmed sets cannot be computed from the stored data
+
+== 5. Bookkeeping
+  named sets 694 of 696; no named set: [('Qwen3.6-27B A', 'experiment_64', '[]'), ('Qwen3.6-27B B', 'experiment_64', '[]')]
+  complete named sets: sufficient by the unchanged control 351; affirmed at the start of removal from the named set 352; both 350 (the start of removal and the unchanged control are separate judgments); of the 352, removal returned an incomplete set in 83
+  cases with a sufficient named set and no returned set: 33 (named set validated in 15); per cell 4, 6, 7, 7, 5, 4
+  cases with a returned set and no sufficient named set: 103 (validated path in 42); check: 443 - 103 + 33 = 373 sufficient named sets
+  incomplete returned sets that passed both structural checks: 158; of these passed all three edits: validation rerun, first-line reading 102; rerun, last-token 100; main-run logs, last-token 95
+  edits against the unchanged control, at least one edit failed against control failed, all returned sets, Holm-adjusted p per cell: planned analysis (main-run logs, last-token) largest 0.0047; validation rerun, first-line, all returned sets largest 0.016; rerun, first-line, sets that passed both structural checks largest 0.0078
+
+== 6. Experiment 8 (per-component judgment, template A, 80 dialogues), from results/exp8 and the main-run logs
+  GPT-4o-mini: dialogues 80; whole-statement sets 52; per-component sets 28; pairs 20 (whole incomplete 11, per-component incomplete 2); whole-statement set and no per-component set 32; per-component set only 8; per-component sets with one cue 1 ['experiment_81']
+  Qwen3.6-27B: dialogues 80; whole-statement sets 50; per-component sets 65; pairs 43 (whole incomplete 7, per-component incomplete 3); whole-statement set and no per-component set 7; per-component set only 22; per-component sets with one cue 1 ['experiment_81']
+  Gemini 2.5 Flash-Lite: dialogues 80; whole-statement sets 58; per-component sets 45; pairs 36 (whole incomplete 15, per-component incomplete 5); whole-statement set and no per-component set 22; per-component set only 9; per-component sets with one cue 1 ['experiment_81']
+  pooled: whole-statement sets 160; per-component sets 138; pairs 99: whole-statement incomplete 33/99 (33.3%), per-component incomplete 10/99 (10.1%); whole-statement set and no per-component set 61/160 (38.1%); one-cue per-component sets 3
+  parts of the secret that the conjunction of component statements leaves out, over the 80 sampled secrets: an unsupported or contradicted fact in 17, an appended clause in 20, either in 36
+  calls per dialogue with a returned set, share of full dialogues affirmed, strict and lexical shares: results/exp8/report.txt, sections 1 to 5

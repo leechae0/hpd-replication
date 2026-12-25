@@ -8,14 +8,18 @@
 > Multi-Agent Large Language Model Dialogues.* Manuscript under submission.
 >
 > An earlier version of the manuscript was submitted to PeerJ Computer Science; the tags
-> `v1.0-peerj` and `v1.1-peerj` belong to it. Section numbers below follow the current manuscript (December 2026).
+> `v1.0-peerj` and `v1.1-peerj` belong to it. Section numbers below follow the earlier manuscript.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.23315182 (concept DOI, resolves to the latest
 version; the first release, v1.0-peerj, is https://doi.org/10.5281/zenodo.23315183).
-Release v1.2 adds the minimality re-check, the self-report baseline, the path-guided
-hiding analysis and the English-instruction run (`code/exp4_recheck.py`, `code/exp5_english.py`,
+Release v2.0 adds the unified run of December 2026 with its controls and analyses
+(`code/exp7_*.py` to `code/exp10_*.py`, `results/exp7/` to `results/exp10/`, `docs/PROTOCOL_UNIFIED_RUN.md`,
+`docs/REPLICATION_UNIFIED_RUN.md`), and the earlier minimality re-check, self-report baseline,
+path-guided hiding analysis and English-instruction run (`code/exp4_recheck.py`, `code/exp5_english.py`,
 `results/exp4/`, `results/exp5/`).
 Mirror: https://github.com/leechae0/hpd-replication.
+
+> The submitted manuscript (December 2026) reports the unified run in its main text and in a supplementary file (Sections S1 and S2). For that run, its analyses and the mapping from scripts to the reported numbers, see `docs/REPLICATION_UNIFIED_RUN.md`. That guide begins with a table that maps its section and table numbers to those of the submitted manuscript. The section numbers cited below in this README (Section S1 and so on) belong to the earlier manuscript.
 
 ## Description
 

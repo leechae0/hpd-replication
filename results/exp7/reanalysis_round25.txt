@@ -1,0 +1,52 @@
+exp7_round25 (after review round 25). Stored logs, last-token reading; 696 cases.
+
+== no coverage criterion
+  validated and complete: naming 309/696 (44.4%); removal alone 282/696 (40.5%); removal from the named set, else full 306/696 (44.0%); naming if validated, else removal 367/696 (52.7%)
+    per cell: naming 40 45 56 51 52 65; removal alone 38 48 54 48 49 45; removal from the named set, else full 41 48 59 55 50 53; naming if validated, else removal 50 60 66 58 62 71
+    naming if validated, else removal minus: naming +58 (+43 to +74); removal alone +85 (+67 to +104); removal from the named set, else full +61 (+44 to +79)
+  validated, complete and 1-minimal: naming 117/696 (16.8%); removal alone 236/696 (33.9%); removal from the named set, else full 287/696 (41.2%); naming if validated, else removal 161/696 (23.1%)
+    per cell: naming 9 11 37 34 15 11; removal alone 30 35 45 43 44 39; removal from the named set, else full 38 38 58 53 49 51; naming if validated, else removal 17 20 44 41 24 15
+    removal from the named set, else full minus: naming +170 (+137 to +204); removal alone +51 (+33 to +70); naming if validated, else removal +126 (+96 to +157)
+
+== record-value match, no LLM coding (T0)
+  validated and complete: naming 288/696 (41.4%); removal alone 230/696 (33.0%); removal from the named set, else full 257/696 (36.9%); naming if validated, else removal 337/696 (48.4%)
+    per cell: naming 36 41 53 48 48 62; removal alone 24 36 48 42 39 41; removal from the named set, else full 29 37 55 50 40 46; naming if validated, else removal 43 55 61 53 57 68
+    naming if validated, else removal minus: naming +49 (+35 to +64); removal alone +107 (+85 to +130); removal from the named set, else full +80 (+60 to +101)
+  validated, complete and 1-minimal: naming 114/696 (16.4%); removal alone 195/696 (28.0%); removal from the named set, else full 243/696 (34.9%); naming if validated, else removal 150/696 (21.6%)
+    per cell: naming 9 11 36 33 14 11; removal alone 20 27 40 37 36 35; removal from the named set, else full 26 30 55 48 40 44; naming if validated, else removal 14 19 41 38 23 15
+    removal from the named set, else full minus: naming +129 (+100 to +159); removal alone +48 (+30 to +67); naming if validated, else removal +93 (+68 to +119)
+
+== lexical (T1)
+  validated and complete: naming 298/696 (42.8%); removal alone 219/696 (31.5%); removal from the named set, else full 251/696 (36.1%); naming if validated, else removal 345/696 (49.6%)
+    per cell: naming 37 43 55 50 49 64; removal alone 24 32 47 42 38 36; removal from the named set, else full 27 35 55 49 41 44; naming if validated, else removal 44 53 64 56 59 69
+    naming if validated, else removal minus: naming +47 (+34 to +61); removal alone +126 (+100 to +153); removal from the named set, else full +94 (+70 to +120)
+  validated, complete and 1-minimal: naming 116/696 (16.7%); removal alone 185/696 (26.6%); removal from the named set, else full 236/696 (33.9%); naming if validated, else removal 150/696 (21.6%)
+    per cell: naming 9 11 37 33 15 11; removal alone 20 24 40 37 34 30; removal from the named set, else full 25 28 54 47 40 42; naming if validated, else removal 14 16 43 39 24 14
+    removal from the named set, else full minus: naming +120 (+92 to +150); removal alone +51 (+35 to +68); naming if validated, else removal +86 (+62 to +112)
+
+== primary (T2)
+  validated and complete: naming 296/696 (42.5%); removal alone 187/696 (26.9%); removal from the named set, else full 232/696 (33.3%); naming if validated, else removal 333/696 (47.8%)
+    per cell: naming 36 43 55 50 49 63; removal alone 21 27 47 40 26 26; removal from the named set, else full 24 30 55 48 37 38; naming if validated, else removal 42 49 64 55 55 68
+    naming if validated, else removal minus: naming +37 (+25 to +51); removal alone +146 (+118 to +176); removal from the named set, else full +101 (+75 to +129)
+  validated, complete and 1-minimal: naming 115/696 (16.5%); removal alone 158/696 (22.7%); removal from the named set, else full 219/696 (31.5%); naming if validated, else removal 142/696 (20.4%)
+    per cell: naming 8 11 37 33 15 11; removal alone 17 21 40 36 23 21; removal from the named set, else full 22 24 54 46 37 36; naming if validated, else removal 12 14 43 38 21 14
+    removal from the named set, else full minus: naming +104 (+78 to +132); removal alone +61 (+44 to +79); naming if validated, else removal +77 (+54 to +101)
+
+== strict (T3)
+  validated and complete: naming 281/696 (40.4%); removal alone 159/696 (22.8%); removal from the named set, else full 199/696 (28.6%); naming if validated, else removal 308/696 (44.3%)
+    per cell: naming 31 36 53 50 49 62; removal alone 14 17 45 39 22 22; removal from the named set, else full 17 21 51 48 30 32; naming if validated, else removal 33 38 62 55 54 66
+    naming if validated, else removal minus: naming +27 (+18 to +37); removal alone +149 (+120 to +179); removal from the named set, else full +109 (+82 to +138)
+  validated, complete and 1-minimal: naming 111/696 (15.9%); removal alone 134/696 (19.3%); removal from the named set, else full 189/696 (27.2%); naming if validated, else removal 131/696 (18.8%)
+    per cell: naming 7 10 35 33 15 11; removal alone 11 12 38 35 19 19; removal from the named set, else full 16 17 50 46 30 30; naming if validated, else removal 8 10 41 38 20 14
+    removal from the named set, else full minus: naming +78 (+53 to +105); removal alone +55 (+37 to +74); naming if validated, else removal +58 (+36 to +82)
+
+== Table 8: validated and 1-minimal, whatever the coverage (column added to tab_routesall.tex)
+  rows of Table 8: [117, 236, 252, 287, 161]
+  fourth row with a fallback also where its set is not validated: validated, 1-minimal, complete, both: [336, 303, 247, 225]
+
+== 1-minimal shares if a leave-one-out judgment with two YES votes of five counted as affirmed (bound for false denials)
+  returned: as printed 72%, 73%, 80%, 85%, 90%, 88%; bound 70%, 64%, 79%, 84%, 90%, 88%
+  named: as printed 9%, 13%, 39%, 33%, 18%, 16%; bound 9%, 13%, 39%, 33%, 18%, 16%
+
+== Similarity of returned sets: one observer under two templates minus two observers under one template
+  mean within observer 0.824, between observers 0.694; difference 0.130 (0.098 to 0.162), bootstrap over scenarios

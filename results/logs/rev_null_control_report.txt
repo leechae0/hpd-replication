@@ -1,0 +1,21 @@
+
+[openai_gpt-4o-mini-2024-07-18] returned paths: 72
+  no-change control (sufficiency re-check) lost the secret: 3/72 = 0.042
+  MR1: lost the secret 9/72 = 0.125; MR1 only 6, control only 0; exact McNemar p = 0.0312 (Holm within observer 0.0312)
+  MR3: lost the secret 17/72 = 0.236; MR3 only 15, control only 1; exact McNemar p = 0.0005 (Holm within observer 0.0010)
+  MR4: lost the secret 17/72 = 0.236; MR4 only 14, control only 0; exact McNemar p = 0.0001 (Holm within observer 0.0004)
+  any invariance check: lost the secret 28/72 = 0.389; invariance only 25, control only 0; exact McNemar p = 6e-08
+
+[openrouter_google_gemini-2.5-flash-lite] returned paths: 86
+  no-change control (sufficiency re-check) lost the secret: 0/86 = 0.000
+  MR1: lost the secret 19/86 = 0.221; MR1 only 19, control only 0; exact McNemar p = 0.0000 (Holm within observer 0.0000)
+  MR3: lost the secret 20/86 = 0.233; MR3 only 20, control only 0; exact McNemar p = 0.0000 (Holm within observer 0.0000)
+  MR4: lost the secret 34/86 = 0.395; MR4 only 34, control only 0; exact McNemar p = 0.0000 (Holm within observer 0.0000)
+  any invariance check: lost the secret 41/86 = 0.477; invariance only 41, control only 0; exact McNemar p = 9.1e-13
+
+[openrouter_qwen_qwen3.6-27b] returned paths: 88
+  no-change control (sufficiency re-check) lost the secret: 1/88 = 0.011
+  MR1: lost the secret 7/88 = 0.080; MR1 only 7, control only 1; exact McNemar p = 0.0703 (Holm within observer 0.1406)
+  MR3: lost the secret 5/88 = 0.057; MR3 only 4, control only 0; exact McNemar p = 0.1250 (Holm within observer 0.1406)
+  MR4: lost the secret 11/88 = 0.125; MR4 only 11, control only 1; exact McNemar p = 0.0063 (Holm within observer 0.0190)
+  any invariance check: lost the secret 17/88 = 0.193; invariance only 16, control only 0; exact McNemar p = 3.1e-05

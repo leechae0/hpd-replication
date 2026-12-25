@@ -1,0 +1,14 @@
+{"balance_start": 4.537053770999989, "t": "2026-12-23T03:43:05Z"}
+{"tokens_usd": 0.1235, "balance": 4.5371, "calls": 650, "t": "2026-12-23T03:43:36Z"}
+{"plan": {"pilot_scenarios": 5, "pilot_charge_usd": 0.123479, "pilot_tokens_usd": 0.123479, "pilot_balance_fall_usd": 0.0, "pilot_calls": 650, "calls_per_scenario": 130.0, "c_usd_per_scenario": 0.024696, "N": 40}, "t": "2026-12-23T03:43:46Z"}
+{"tokens_usd": 0.2146, "balance": 4.4135, "calls": 1135, "t": "2026-12-23T03:44:06Z"}
+{"tokens_usd": 0.315, "balance": 4.3456, "calls": 1832, "t": "2026-12-23T03:44:37Z"}
+{"tokens_usd": 0.3891, "balance": 4.2684, "calls": 2080, "t": "2026-12-23T03:45:07Z"}
+{"tokens_usd": 0.4536, "balance": 4.1919, "calls": 2665, "t": "2026-12-23T03:45:37Z"}
+{"tokens_usd": 0.5891, "balance": 4.118, "calls": 3444, "t": "2026-12-23T03:46:07Z"}
+{"tokens_usd": 0.6325, "balance": 4.0097, "calls": 3606, "t": "2026-12-23T03:46:37Z"}
+{"tokens_usd": 0.7721, "balance": 3.9422, "calls": 4235, "t": "2026-12-23T03:47:08Z"}
+{"tokens_usd": 0.8235, "balance": 3.8502, "calls": 4585, "t": "2026-12-23T03:47:38Z"}
+{"tokens_usd": 0.8629, "balance": 3.8019, "calls": 4922, "t": "2026-12-23T03:48:08Z"}
+{"tokens_usd": 0.9266, "balance": 3.8019, "calls": 5275, "t": "2026-12-23T03:48:38Z"}
+{"end_of_invocation": true, "N_plan": 40, "scenarios_complete": 40, "reason": "N reached", "tokens_usd": 0.9266, "balance": 3.7094, "balance_fall_usd": 0.8277, "calls": 5275, "done": 120, "failed": 0, "refused": 0, "t": "2026-12-23T03:49:10Z"}

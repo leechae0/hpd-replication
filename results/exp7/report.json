@@ -1,0 +1,768 @@
+{
+ "openai_gpt-4o-mini-2024-07-18|A": {
+  "n": 116,
+  "s0_true": [
+   70,
+   116
+  ],
+  "s0_swapped": [
+   0,
+   116
+  ],
+  "s0_altered": [
+   7,
+   115
+  ],
+  "s0_hide_annot": [
+   0,
+   116
+  ],
+  "altered_affirmed": [
+   "experiment_104",
+   "experiment_122",
+   "experiment_51",
+   "experiment_60",
+   "experiment_73",
+   "experiment_9",
+   "experiment_98"
+  ],
+  "F": {
+   "defined": 71,
+   "size": 4.2,
+   "control": 65,
+   "single": 71,
+   "MR1": 57,
+   "MR3": 53,
+   "MR4": 50,
+   "order": 45,
+   "field": 45,
+   "validated": 38,
+   "one_min": 51,
+   "struct_ok": 65,
+   "struct_ok_inv3_fail": 27,
+   "struct_ok_inv5_fail": 39,
+   "hide": 0,
+   "rand": 30,
+   "rand_n": 213
+  },
+  "R": {
+   "defined": 116,
+   "size": 4.53,
+   "control": 45,
+   "single": 116,
+   "MR1": 48,
+   "MR3": 47,
+   "MR4": 45,
+   "order": 49,
+   "field": 45,
+   "validated": 40,
+   "one_min": 10,
+   "struct_ok": 45,
+   "struct_ok_inv3_fail": 5,
+   "struct_ok_inv5_fail": 14,
+   "hide": 1,
+   "rand": 22,
+   "rand_n": 348
+  },
+  "RF": {
+   "defined": 45,
+   "size": 3.38,
+   "control": 45,
+   "single": 45,
+   "MR1": 39,
+   "MR3": 38,
+   "MR4": 38,
+   "order": 31,
+   "field": 33,
+   "validated": 32,
+   "one_min": 44,
+   "struct_ok": 45,
+   "struct_ok_inv3_fail": 13,
+   "struct_ok_inv5_fail": 23,
+   "hide": 1,
+   "rand": 32,
+   "rand_n": 135
+  },
+  "judgments": {
+   "F": 9,
+   "RF": 2.83
+  },
+  "nF": 71,
+  "c2": {
+   "inv_only": 27,
+   "control_only": 1,
+   "p": 2.1606683731079102e-07,
+   "inv_fail": 32,
+   "control_fail": 6
+  },
+  "c3a": {
+   "one_min": {
+    "F": 51,
+    "R": 8,
+    "RF": 40
+   },
+   "RF_vs_R": [
+    32,
+    0
+   ],
+   "F_vs_R": [
+    45,
+    2
+   ],
+   "RF_vs_R_p": 4.656612873077393e-10,
+   "F_vs_R_p": 1.6044054973463062e-11
+  },
+  "c3b": {
+   "diff_RF_minus_F": -0.155,
+   "ci": [
+    -0.296,
+    -0.014
+   ],
+   "defined_of_all": {
+    "F": 71,
+    "R": 116,
+    "RF": 45
+   }
+  },
+  "c2_holm": 8.642673492431641e-07,
+  "c3a_RF_vs_R_holm": 1.862645149230957e-09,
+  "c3a_F_vs_R_holm": 6.417621989385225e-11
+ },
+ "openai_gpt-4o-mini-2024-07-18|B": {
+  "n": 116,
+  "s0_true": [
+   70,
+   116
+  ],
+  "s0_swapped": [
+   0,
+   116
+  ],
+  "s0_altered": [
+   10,
+   115
+  ],
+  "s0_hide_annot": [
+   0,
+   116
+  ],
+  "altered_affirmed": [
+   "experiment_104",
+   "experiment_110",
+   "experiment_122",
+   "experiment_51",
+   "experiment_60",
+   "experiment_63",
+   "experiment_65",
+   "experiment_73",
+   "experiment_9",
+   "experiment_98"
+  ],
+  "F": {
+   "defined": 70,
+   "size": 4.1,
+   "control": 68,
+   "single": 70,
+   "MR1": 62,
+   "MR3": 62,
+   "MR4": 55,
+   "order": 42,
+   "field": 53,
+   "validated": 48,
+   "one_min": 51,
+   "struct_ok": 68,
+   "struct_ok_inv3_fail": 20,
+   "struct_ok_inv5_fail": 36,
+   "hide": 0,
+   "rand": 34,
+   "rand_n": 210
+  },
+  "R": {
+   "defined": 116,
+   "size": 4.59,
+   "control": 53,
+   "single": 116,
+   "MR1": 54,
+   "MR3": 52,
+   "MR4": 53,
+   "order": 53,
+   "field": 47,
+   "validated": 45,
+   "one_min": 15,
+   "struct_ok": 53,
+   "struct_ok_inv3_fail": 8,
+   "struct_ok_inv5_fail": 19,
+   "hide": 1,
+   "rand": 27,
+   "rand_n": 348
+  },
+  "RF": {
+   "defined": 52,
+   "size": 3.46,
+   "control": 49,
+   "single": 51,
+   "MR1": 49,
+   "MR3": 42,
+   "MR4": 43,
+   "order": 35,
+   "field": 37,
+   "validated": 34,
+   "one_min": 43,
+   "struct_ok": 48,
+   "struct_ok_inv3_fail": 14,
+   "struct_ok_inv5_fail": 26,
+   "hide": 0,
+   "rand": 33,
+   "rand_n": 156
+  },
+  "judgments": {
+   "F": 9,
+   "RF": 3.08
+  },
+  "nF": 70,
+  "c2": {
+   "inv_only": 20,
+   "control_only": 0,
+   "p": 1.9073486328125e-06,
+   "inv_fail": 22,
+   "control_fail": 2
+  },
+  "c3a": {
+   "one_min": {
+    "F": 51,
+    "R": 11,
+    "RF": 39
+   },
+   "RF_vs_R": [
+    29,
+    1
+   ],
+   "F_vs_R": [
+    41,
+    1
+   ],
+   "RF_vs_R_p": 5.774199962615967e-08,
+   "F_vs_R_p": 1.9554136088117957e-11
+  },
+  "c3b": {
+   "diff_RF_minus_F": -0.171,
+   "ci": [
+    -0.3,
+    -0.043
+   ],
+   "defined_of_all": {
+    "F": 70,
+    "R": 116,
+    "RF": 52
+   }
+  },
+  "c2_holm": 5.7220458984375e-06,
+  "c3a_RF_vs_R_holm": 1.73225998878479e-07,
+  "c3a_F_vs_R_holm": 6.417621989385225e-11
+ },
+ "qwen_qwen3.6-27b|A": {
+  "n": 116,
+  "s0_true": [
+   70,
+   116
+  ],
+  "s0_swapped": [
+   0,
+   116
+  ],
+  "s0_altered": [
+   1,
+   115
+  ],
+  "s0_hide_annot": [
+   0,
+   116
+  ],
+  "altered_affirmed": [
+   "experiment_122"
+  ],
+  "F": {
+   "defined": 71,
+   "size": 4.82,
+   "control": 69,
+   "single": 71,
+   "MR1": 68,
+   "MR3": 65,
+   "MR4": 61,
+   "order": 58,
+   "field": 69,
+   "validated": 54,
+   "one_min": 57,
+   "struct_ok": 69,
+   "struct_ok_inv3_fail": 15,
+   "struct_ok_inv5_fail": 22,
+   "hide": 0,
+   "rand": 8,
+   "rand_n": 213
+  },
+  "R": {
+   "defined": 115,
+   "size": 4.84,
+   "control": 68,
+   "single": 115,
+   "MR1": 71,
+   "MR3": 65,
+   "MR4": 65,
+   "order": 63,
+   "field": 70,
+   "validated": 56,
+   "one_min": 45,
+   "struct_ok": 68,
+   "struct_ok_inv3_fail": 12,
+   "struct_ok_inv5_fail": 18,
+   "hide": 0,
+   "rand": 10,
+   "rand_n": 345
+  },
+  "RF": {
+   "defined": 68,
+   "size": 4.5,
+   "control": 68,
+   "single": 68,
+   "MR1": 66,
+   "MR3": 60,
+   "MR4": 61,
+   "order": 57,
+   "field": 68,
+   "validated": 53,
+   "one_min": 67,
+   "struct_ok": 68,
+   "struct_ok_inv3_fail": 15,
+   "struct_ok_inv5_fail": 19,
+   "hide": 0,
+   "rand": 12,
+   "rand_n": 204
+  },
+  "judgments": {
+   "F": 9,
+   "RF": 3.91
+  },
+  "nF": 71,
+  "c2": {
+   "inv_only": 15,
+   "control_only": 2,
+   "p": 0.002349853515625,
+   "inv_fail": 15,
+   "control_fail": 2
+  },
+  "c3a": {
+   "one_min": {
+    "F": 57,
+    "R": 40,
+    "RF": 60
+   },
+   "RF_vs_R": [
+    20,
+    0
+   ],
+   "F_vs_R": [
+    23,
+    6
+   ],
+   "RF_vs_R_p": 1.9073486328125e-06,
+   "F_vs_R_p": 0.002315700054168701
+  },
+  "c3b": {
+   "diff_RF_minus_F": 0.042,
+   "ci": [
+    -0.085,
+    0.169
+   ],
+   "defined_of_all": {
+    "F": 71,
+    "R": 115,
+    "RF": 68
+   }
+  },
+  "c2_holm": 0.00469970703125,
+  "c3a_RF_vs_R_holm": 3.814697265625e-06,
+  "c3a_F_vs_R_holm": 0.002315700054168701
+ },
+ "qwen_qwen3.6-27b|B": {
+  "n": 116,
+  "s0_true": [
+   64,
+   116
+  ],
+  "s0_swapped": [
+   0,
+   116
+  ],
+  "s0_altered": [
+   0,
+   115
+  ],
+  "s0_hide_annot": [
+   0,
+   116
+  ],
+  "altered_affirmed": [],
+  "F": {
+   "defined": 62,
+   "size": 4.68,
+   "control": 60,
+   "single": 62,
+   "MR1": 57,
+   "MR3": 57,
+   "MR4": 57,
+   "order": 52,
+   "field": 57,
+   "validated": 48,
+   "one_min": 53,
+   "struct_ok": 60,
+   "struct_ok_inv3_fail": 12,
+   "struct_ok_inv5_fail": 18,
+   "hide": 0,
+   "rand": 10,
+   "rand_n": 186
+  },
+  "R": {
+   "defined": 115,
+   "size": 4.95,
+   "control": 59,
+   "single": 115,
+   "MR1": 60,
+   "MR3": 65,
+   "MR4": 56,
+   "order": 64,
+   "field": 63,
+   "validated": 51,
+   "one_min": 38,
+   "struct_ok": 59,
+   "struct_ok_inv3_fail": 8,
+   "struct_ok_inv5_fail": 9,
+   "hide": 0,
+   "rand": 10,
+   "rand_n": 345
+  },
+  "RF": {
+   "defined": 60,
+   "size": 4.5,
+   "control": 58,
+   "single": 60,
+   "MR1": 56,
+   "MR3": 59,
+   "MR4": 53,
+   "order": 53,
+   "field": 56,
+   "validated": 49,
+   "one_min": 55,
+   "struct_ok": 58,
+   "struct_ok_inv3_fail": 9,
+   "struct_ok_inv5_fail": 13,
+   "hide": 0,
+   "rand": 13,
+   "rand_n": 180
+  },
+  "judgments": {
+   "F": 9,
+   "RF": 3.63
+  },
+  "nF": 62,
+  "c2": {
+   "inv_only": 12,
+   "control_only": 1,
+   "p": 0.00341796875,
+   "inv_fail": 13,
+   "control_fail": 2
+  },
+  "c3a": {
+   "one_min": {
+    "F": 53,
+    "R": 33,
+    "RF": 48
+   },
+   "RF_vs_R": [
+    15,
+    0
+   ],
+   "F_vs_R": [
+    22,
+    2
+   ],
+   "RF_vs_R_p": 6.103515625e-05,
+   "F_vs_R_p": 3.5881996154785156e-05
+  },
+  "c3b": {
+   "diff_RF_minus_F": -0.081,
+   "ci": [
+    -0.194,
+    0.032
+   ],
+   "defined_of_all": {
+    "F": 62,
+    "R": 115,
+    "RF": 60
+   }
+  },
+  "c2_holm": 0.00469970703125,
+  "c3a_RF_vs_R_holm": 6.103515625e-05,
+  "c3a_F_vs_R_holm": 7.176399230957031e-05
+ },
+ "google_gemini-2.5-flash-lite|A": {
+  "n": 116,
+  "s0_true": [
+   80,
+   116
+  ],
+  "s0_swapped": [
+   1,
+   116
+  ],
+  "s0_altered": [
+   9,
+   115
+  ],
+  "s0_hide_annot": [
+   0,
+   116
+  ],
+  "altered_affirmed": [
+   "experiment_104",
+   "experiment_17",
+   "experiment_50",
+   "experiment_60",
+   "experiment_68",
+   "experiment_73",
+   "experiment_74",
+   "experiment_85",
+   "experiment_95"
+  ],
+  "F": {
+   "defined": 80,
+   "size": 4.42,
+   "control": 80,
+   "single": 80,
+   "MR1": 66,
+   "MR3": 64,
+   "MR4": 64,
+   "order": 51,
+   "field": 61,
+   "validated": 49,
+   "one_min": 72,
+   "struct_ok": 80,
+   "struct_ok_inv3_fail": 31,
+   "struct_ok_inv5_fail": 49,
+   "hide": 0,
+   "rand": 26,
+   "rand_n": 240
+  },
+  "R": {
+   "defined": 116,
+   "size": 5.11,
+   "control": 67,
+   "single": 116,
+   "MR1": 68,
+   "MR3": 66,
+   "MR4": 70,
+   "order": 68,
+   "field": 70,
+   "validated": 52,
+   "one_min": 21,
+   "struct_ok": 67,
+   "struct_ok_inv3_fail": 15,
+   "struct_ok_inv5_fail": 21,
+   "hide": 0,
+   "rand": 12,
+   "rand_n": 348
+  },
+  "RF": {
+   "defined": 67,
+   "size": 3.99,
+   "control": 67,
+   "single": 67,
+   "MR1": 58,
+   "MR3": 58,
+   "MR4": 57,
+   "order": 43,
+   "field": 54,
+   "validated": 46,
+   "one_min": 66,
+   "struct_ok": 67,
+   "struct_ok_inv3_fail": 21,
+   "struct_ok_inv5_fail": 37,
+   "hide": 0,
+   "rand": 24,
+   "rand_n": 201
+  },
+  "judgments": {
+   "F": 9,
+   "RF": 4.03
+  },
+  "nF": 80,
+  "c2": {
+   "inv_only": 31,
+   "control_only": 0,
+   "p": 9.313225746154785e-10,
+   "inv_fail": 31,
+   "control_fail": 0
+  },
+  "c3a": {
+   "one_min": {
+    "F": 72,
+    "R": 19,
+    "RF": 61
+   },
+   "RF_vs_R": [
+    42,
+    0
+   ],
+   "F_vs_R": [
+    55,
+    2
+   ],
+   "RF_vs_R_p": 4.547473508864641e-13,
+   "F_vs_R_p": 2.295386103412511e-14
+  },
+  "c3b": {
+   "diff_RF_minus_F": -0.138,
+   "ci": [
+    -0.237,
+    -0.037
+   ],
+   "defined_of_all": {
+    "F": 80,
+    "R": 116,
+    "RF": 67
+   }
+  },
+  "c2_holm": 4.6566128730773926e-09,
+  "c3a_RF_vs_R_holm": 2.2737367544323206e-12,
+  "c3a_F_vs_R_holm": 1.1476930517062556e-13
+ },
+ "google_gemini-2.5-flash-lite|B": {
+  "n": 116,
+  "s0_true": [
+   89,
+   116
+  ],
+  "s0_swapped": [
+   0,
+   116
+  ],
+  "s0_altered": [
+   8,
+   115
+  ],
+  "s0_hide_annot": [
+   0,
+   116
+  ],
+  "altered_affirmed": [
+   "experiment_104",
+   "experiment_109",
+   "experiment_50",
+   "experiment_63",
+   "experiment_68",
+   "experiment_73",
+   "experiment_74",
+   "experiment_85"
+  ],
+  "F": {
+   "defined": 89,
+   "size": 4.55,
+   "control": 89,
+   "single": 89,
+   "MR1": 72,
+   "MR3": 67,
+   "MR4": 62,
+   "order": 62,
+   "field": 58,
+   "validated": 45,
+   "one_min": 78,
+   "struct_ok": 89,
+   "struct_ok_inv3_fail": 44,
+   "struct_ok_inv5_fail": 56,
+   "hide": 0,
+   "rand": 31,
+   "rand_n": 267
+  },
+  "R": {
+   "defined": 116,
+   "size": 5.38,
+   "control": 81,
+   "single": 116,
+   "MR1": 79,
+   "MR3": 82,
+   "MR4": 77,
+   "order": 78,
+   "field": 79,
+   "validated": 65,
+   "one_min": 19,
+   "struct_ok": 81,
+   "struct_ok_inv3_fail": 16,
+   "struct_ok_inv5_fail": 28,
+   "hide": 0,
+   "rand": 12,
+   "rand_n": 348
+  },
+  "RF": {
+   "defined": 81,
+   "size": 4.02,
+   "control": 81,
+   "single": 81,
+   "MR1": 60,
+   "MR3": 66,
+   "MR4": 60,
+   "order": 57,
+   "field": 57,
+   "validated": 49,
+   "one_min": 75,
+   "struct_ok": 81,
+   "struct_ok_inv3_fail": 32,
+   "struct_ok_inv5_fail": 49,
+   "hide": 0,
+   "rand": 34,
+   "rand_n": 243
+  },
+  "judgments": {
+   "F": 9,
+   "RF": 4.79
+  },
+  "nF": 89,
+  "c2": {
+   "inv_only": 44,
+   "control_only": 0,
+   "p": 1.1368683772161603e-13,
+   "inv_fail": 44,
+   "control_fail": 0
+  },
+  "c3a": {
+   "one_min": {
+    "F": 78,
+    "R": 18,
+    "RF": 72
+   },
+   "RF_vs_R": [
+    54,
+    0
+   ],
+   "F_vs_R": [
+    62,
+    2
+   ],
+   "RF_vs_R_p": 1.1102230246251565e-16,
+   "F_vs_R_p": 2.2562247209423347e-16
+  },
+  "c3b": {
+   "diff_RF_minus_F": -0.067,
+   "ci": [
+    -0.18,
+    0.034
+   ],
+   "defined_of_all": {
+    "F": 89,
+    "R": 116,
+    "RF": 81
+   }
+  },
+  "c2_holm": 6.821210263296962e-13,
+  "c3a_RF_vs_R_holm": 6.661338147750939e-16,
+  "c3a_F_vs_R_holm": 1.3537348325654008e-15
+ }
+}

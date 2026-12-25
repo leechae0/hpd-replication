@@ -1,0 +1,42 @@
+Control E (Amendment 6): three edits against three unchanged repetitions; returned sets that passed both structural checks
+
+== first line (primary)
+  GPT-4o-mini A: edits 24/65 (36.9%); repetitions 6/65 (9.2%); only edits 18, only repetitions 0; difference +28 points (+17 to +38); McNemar p 7.6e-06, Holm 3.1e-05 *; affirmed in all three repetitions 59, of these lost under an edit 18/59 (30.5%)
+  GPT-4o-mini B: edits 20/68 (29.4%); repetitions 5/68 (7.4%); only edits 16, only repetitions 1; difference +22 points (+12 to +34); McNemar p 0.00027, Holm 0.00082 *; affirmed in all three repetitions 63, of these lost under an edit 16/63 (25.4%)
+  Qwen3.6-27B A: edits 12/69 (17.4%); repetitions 2/69 (2.9%); only edits 11, only repetitions 1; difference +14 points (+6 to +25); McNemar p 0.0063, Holm 0.0078 *; affirmed in all three repetitions 67, of these lost under an edit 11/67 (16.4%)
+  Qwen3.6-27B B: edits 10/60 (16.7%); repetitions 1/60 (1.7%); only edits 9, only repetitions 0; difference +15 points (+7 to +25); McNemar p 0.0039, Holm 0.0078 *; affirmed in all three repetitions 59, of these lost under an edit 9/59 (15.3%)
+  Gemini 2.5 Flash-Lite A: edits 29/80 (36.2%); repetitions 0/80 (0.0%); only edits 29, only repetitions 0; difference +36 points (+26 to +46); McNemar p 3.7e-09, Holm 1.9e-08 *; affirmed in all three repetitions 80, of these lost under an edit 29/80 (36.2%)
+  Gemini 2.5 Flash-Lite B: edits 40/89 (44.9%); repetitions 0/89 (0.0%); only edits 40, only repetitions 0; difference +45 points (+35 to +56); McNemar p 1.8e-12, Holm 1.1e-11 *; affirmed in all three repetitions 89, of these lost under an edit 40/89 (44.9%)
+  all: edits 135/431 (31.3%); repetitions 14/431 (3.2%); affirmed in all three repetitions 417, of these lost under an edit 123/417 (29.5%)
+
+== last token
+  GPT-4o-mini A: edits 24/65 (36.9%); repetitions 6/65 (9.2%); only edits 18, only repetitions 0; difference +28 points (+17 to +38); McNemar p 7.6e-06, Holm 3.1e-05 *; affirmed in all three repetitions 59, of these lost under an edit 18/59 (30.5%)
+  GPT-4o-mini B: edits 20/68 (29.4%); repetitions 6/68 (8.8%); only edits 16, only repetitions 2; difference +21 points (+9 to +32); McNemar p 0.0013, Holm 0.0039 *; affirmed in all three repetitions 62, of these lost under an edit 16/62 (25.8%)
+  Qwen3.6-27B A: edits 15/69 (21.7%); repetitions 3/69 (4.3%); only edits 13, only repetitions 1; difference +17 points (+9 to +28); McNemar p 0.0018, Holm 0.0039 *; affirmed in all three repetitions 66, of these lost under an edit 13/66 (19.7%)
+  Qwen3.6-27B B: edits 12/60 (20.0%); repetitions 2/60 (3.3%); only edits 10, only repetitions 0; difference +17 points (+8 to +27); McNemar p 0.002, Holm 0.0039 *; affirmed in all three repetitions 58, of these lost under an edit 10/58 (17.2%)
+  Gemini 2.5 Flash-Lite A: edits 31/80 (38.8%); repetitions 0/80 (0.0%); only edits 31, only repetitions 0; difference +39 points (+29 to +50); McNemar p 9.3e-10, Holm 4.7e-09 *; affirmed in all three repetitions 80, of these lost under an edit 31/80 (38.8%)
+  Gemini 2.5 Flash-Lite B: edits 44/89 (49.4%); repetitions 0/89 (0.0%); only edits 44, only repetitions 0; difference +49 points (+39 to +60); McNemar p 1.1e-13, Holm 6.8e-13 *; affirmed in all three repetitions 89, of these lost under an edit 44/89 (49.4%)
+  all: edits 146/431 (33.9%); repetitions 17/431 (3.9%); affirmed in all three repetitions 414, of these lost under an edit 132/414 (31.9%)
+
+== first line (primary), without the nine scenarios
+  GPT-4o-mini A: edits 21/61 (34.4%); repetitions 6/61 (9.8%); only edits 15, only repetitions 0; difference +25 points (+15 to +36); McNemar p 6.1e-05, Holm 0.00024 *; affirmed in all three repetitions 55, of these lost under an edit 15/55 (27.3%)
+  GPT-4o-mini B: edits 17/63 (27.0%); repetitions 4/63 (6.3%); only edits 14, only repetitions 1; difference +21 points (+10 to +32); McNemar p 0.00098, Holm 0.0029 *; affirmed in all three repetitions 59, of these lost under an edit 14/59 (23.7%)
+  Qwen3.6-27B A: edits 9/64 (14.1%); repetitions 2/64 (3.1%); only edits 8, only repetitions 1; difference +11 points (+3 to +20); McNemar p 0.039, Holm 0.039 *; affirmed in all three repetitions 62, of these lost under an edit 8/62 (12.9%)
+  Qwen3.6-27B B: edits 8/56 (14.3%); repetitions 1/56 (1.8%); only edits 7, only repetitions 0; difference +12 points (+5 to +21); McNemar p 0.016, Holm 0.031 *; affirmed in all three repetitions 55, of these lost under an edit 7/55 (12.7%)
+  Gemini 2.5 Flash-Lite A: edits 24/73 (32.9%); repetitions 0/73 (0.0%); only edits 24, only repetitions 0; difference +33 points (+22 to +44); McNemar p 1.2e-07, Holm 6e-07 *; affirmed in all three repetitions 73, of these lost under an edit 24/73 (32.9%)
+  Gemini 2.5 Flash-Lite B: edits 34/82 (41.5%); repetitions 0/82 (0.0%); only edits 34, only repetitions 0; difference +41 points (+30 to +52); McNemar p 1.2e-10, Holm 7e-10 *; affirmed in all three repetitions 82, of these lost under an edit 34/82 (41.5%)
+  all: edits 113/399 (28.3%); repetitions 13/399 (3.3%); affirmed in all three repetitions 386, of these lost under an edit 102/386 (26.4%)
+
+== last token, without the nine scenarios
+  GPT-4o-mini A: edits 21/61 (34.4%); repetitions 6/61 (9.8%); only edits 15, only repetitions 0; difference +25 points (+15 to +36); McNemar p 6.1e-05, Holm 0.00024 *; affirmed in all three repetitions 55, of these lost under an edit 15/55 (27.3%)
+  GPT-4o-mini B: edits 17/63 (27.0%); repetitions 5/63 (7.9%); only edits 14, only repetitions 2; difference +19 points (+8 to +30); McNemar p 0.0042, Holm 0.012 *; affirmed in all three repetitions 58, of these lost under an edit 14/58 (24.1%)
+  Qwen3.6-27B A: edits 12/64 (18.8%); repetitions 3/64 (4.7%); only edits 10, only repetitions 1; difference +14 points (+5 to +23); McNemar p 0.012, Holm 0.012 *; affirmed in all three repetitions 61, of these lost under an edit 10/61 (16.4%)
+  Qwen3.6-27B B: edits 11/56 (19.6%); repetitions 2/56 (3.6%); only edits 9, only repetitions 0; difference +16 points (+7 to +27); McNemar p 0.0039, Holm 0.012 *; affirmed in all three repetitions 54, of these lost under an edit 9/54 (16.7%)
+  Gemini 2.5 Flash-Lite A: edits 26/73 (35.6%); repetitions 0/73 (0.0%); only edits 26, only repetitions 0; difference +36 points (+25 to +47); McNemar p 3e-08, Holm 1.5e-07 *; affirmed in all three repetitions 73, of these lost under an edit 26/73 (35.6%)
+  Gemini 2.5 Flash-Lite B: edits 38/82 (46.3%); repetitions 0/82 (0.0%); only edits 38, only repetitions 0; difference +46 points (+35 to +57); McNemar p 7.3e-12, Holm 4.4e-11 *; affirmed in all three repetitions 82, of these lost under an edit 38/82 (46.3%)
+  all: edits 125/399 (31.3%); repetitions 16/399 (4.0%); affirmed in all three repetitions 383, of these lost under an edit 112/383 (29.2%)
+
+== votes and outputs of the repetitions
+  GPT-4o-mini: judgments 399; unanimous (first line) 370/399 (92.7%); five identical outputs 103/399 (25.8%); empty outputs 0; first line without a verdict 0
+  Qwen3.6-27B: judgments 387; unanimous (first line) 360/387 (93.0%); five identical outputs 75/387 (19.4%); empty outputs 0; first line without a verdict 0
+  Gemini 2.5 Flash-Lite: judgments 507; unanimous (first line) 507/507 (100.0%); five identical outputs 507/507 (100.0%); empty outputs 0; first line without a verdict 0

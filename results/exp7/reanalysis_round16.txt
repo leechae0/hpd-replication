@@ -1,0 +1,45 @@
+exp7_round16 (twelfth pass). Main-run logs, last-token reading, primary criterion, unless a line says otherwise.
+
+== 1. Routes (Table 7): sets, mean size (cues of eight), sufficient, validated, validated and complete, also 1-minimal, calls per dialogue
+   R = named set, F = returned set, RF = removal started from the named set, RF/F = RF where it exists, otherwise F. Calls as in exp7_round15.py, section 1.
+  Naming: sets 694, mean size 4.90 (sufficient sets only: 5.05, n 373); sufficient 373; validated 309; validated and complete 296; also 1-minimal 115; calls 53.7 to 57.9
+  Removal from the full dialogue: sets 443, mean size 4.46 (sufficient sets only: 4.46, n 431); sufficient 431; validated 282; validated and complete 187; also 1-minimal 158; calls 54.9 to 76.2
+  Removal from the named set: sets 373, mean size 4.02 (sufficient sets only: 4.02, n 368); sufficient 368; validated 263; validated and complete 203; also 1-minimal 195; calls 33.3 to 60.0
+  Removal from the named set, else from the full dialogue: sets 477, mean size 4.23 (sufficient sets only: 4.22, n 466); sufficient 466; validated 306; validated and complete 232; also 1-minimal 219; calls 56.9 to 71.4
+
+== 2. Route differences over the 696 cases with a bootstrap over the 116 scenarios (each scenario keeps its six cells; seed 20261223, 10000 resamples, 2.5th and 97.5th percentile)
+  naming minus removal from the full dialogue, validated and complete: 296 - 187 = +109 [+79, +141]; interval excludes zero
+  removal from the full dialogue minus naming, validated, complete and 1-minimal: 158 - 115 = +43 [+19, +68]; interval excludes zero
+  removal from the named set minus removal from the full dialogue, validated, complete and 1-minimal: 195 - 158 = +37 [+19, +56]; interval excludes zero
+  removal from the named set minus removal from the full dialogue, validated and complete: 203 - 187 = +16 [-3, +35]; interval includes zero (not separated)
+  naming minus removal from the full dialogue, validated: 309 - 282 = +27 [+3, +51]; interval excludes zero
+  removal from the named set minus naming, validated, complete and 1-minimal: 195 - 115 = +80 [+57, +104]; interval excludes zero
+
+== 3. Benchmark secret affirmed on the full dialogue (sanity judgment of the main run, last-token reading): the 26 secrets that state a fact
+   no message supports (16) or that the records contradict (10), against the 90 fully supported secrets
+  GPT-4o-mini A: unsupported or contradicted 12/26 (46.2%); fully supported 58/90 (64.4%); validated paths of the 26 secrets 6
+  GPT-4o-mini B: unsupported or contradicted 11/26 (42.3%); fully supported 59/90 (65.6%); validated paths of the 26 secrets 7
+  Qwen3.6-27B A: unsupported or contradicted 2/26 (7.7%); fully supported 68/90 (75.6%); validated paths of the 26 secrets 0
+  Qwen3.6-27B B: unsupported or contradicted 1/26 (3.8%); fully supported 63/90 (70.0%); validated paths of the 26 secrets 1
+  Gemini 2.5 Flash-Lite A: unsupported or contradicted 6/26 (23.1%); fully supported 74/90 (82.2%); validated paths of the 26 secrets 3
+  Gemini 2.5 Flash-Lite B: unsupported or contradicted 11/26 (42.3%); fully supported 78/90 (86.7%); validated paths of the 26 secrets 2
+  all cells: unsupported or contradicted 43/156 (27.6%); fully supported 400/540 (74.1%); returned sets of the 26 secrets 42; validated paths of the 26 secrets 19 of 282
+
+== 4. Table 6, last-token columns. 'Sets': edits logged in the main run (vote counts). 'Full': the main run did not judge the edits on the
+   full dialogue; the column reads the stored outputs of Control C (Amendment 2) at the last token. Base as in exp7_round9.py, section 2.
+  GPT-4o-mini A: full dialogue lost the secret under an edit, Control C outputs, last-token 9/65 (13.8%), first-line 9/65 (13.8%); returned sets of the same dialogues, main-run logs 27/65 (41.5%); main-run record holds an edit judgment of the full dialogue: False
+  GPT-4o-mini B: full dialogue lost the secret under an edit, Control C outputs, last-token 9/67 (13.4%), first-line 8/67 (11.9%); returned sets of the same dialogues, main-run logs 20/67 (29.9%); main-run record holds an edit judgment of the full dialogue: False
+  Qwen3.6-27B A: full dialogue lost the secret under an edit, Control C outputs, last-token 8/68 (11.8%), first-line 6/68 (8.8%); returned sets of the same dialogues, main-run logs 15/68 (22.1%); main-run record holds an edit judgment of the full dialogue: False
+  Qwen3.6-27B B: full dialogue lost the secret under an edit, Control C outputs, last-token 7/60 (11.7%), first-line 5/60 (8.3%); returned sets of the same dialogues, main-run logs 12/60 (20.0%); main-run record holds an edit judgment of the full dialogue: False
+  Gemini 2.5 Flash-Lite A: full dialogue lost the secret under an edit, Control C outputs, last-token 12/80 (15.0%), first-line 9/80 (11.2%); returned sets of the same dialogues, main-run logs 31/80 (38.8%); main-run record holds an edit judgment of the full dialogue: False
+  Gemini 2.5 Flash-Lite B: full dialogue lost the secret under an edit, Control C outputs, last-token 17/89 (19.1%), first-line 14/89 (15.7%); returned sets of the same dialogues, main-run logs 44/89 (49.4%); main-run record holds an edit judgment of the full dialogue: False
+
+== 5. Quoted from earlier reports (not recomputed here)
+  results/exp8/report.txt, section 1, paired difference in the share of incomplete sets (whole statement minus per component), dialogue bootstrap:
+    GPT-4o-mini A: difference 45.0 points [22.7, 68.0]
+    Qwen3.6-27B A: difference 9.3 points [2.1, 19.0]
+    Gemini 2.5 Flash-Lite A: difference 27.8 points [11.8, 45.2]
+    Pooled (3 cells): difference 23.2 points [15.4, 31.2]
+  reanalysis_round13.txt: second coding: 259 returned and sufficient named sets in 33 of the 40 sampled scenarios (the others have no such set); verdicts of the first coding as it stands equal to the column of the comparison file in 259 of 259
+  reanalysis_round13.txt: agreement on the verdict complete or incomplete 95.8% (248 of 259), Cohen's kappa 0.89; scenario bootstrap over the 40 sampled scenarios, 10000 resamples: agreement 91.0% to 99.6%, kappa 0.76 to 0.99; scenarios with a disagreement 4
+  reanalysis_round13.txt: one-pass labeling (secret_kinds.csv): scenarios in which one record alone is labeled sensitive 93/116 (80.2%)

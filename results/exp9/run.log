@@ -1,0 +1,10 @@
+balance 4.537 (start of experiment 4.537); charge so far 0.000 USD (tokens 0.000); seed 20261223
+plan: {'pilot_scenarios': 5, 'pilot_charge_usd': 0.123479, 'pilot_tokens_usd': 0.123479, 'pilot_balance_fall_usd': 0.0, 'pilot_calls': 650, 'calls_per_scenario': 130.0, 'c_usd_per_scenario': 0.024696, 'N': 40}
+  scenarios 10/40  charge 0.215 USD (tokens 0.215, balance 4.414)  calls 1135  {'done': 30, 'failed': 0, 'refused': 0}
+  scenarios 15/40  charge 0.389 USD (tokens 0.389, balance 4.192)  calls 2080  {'done': 45, 'failed': 0, 'refused': 0}
+  scenarios 20/40  charge 0.454 USD (tokens 0.454, balance 4.131)  calls 2665  {'done': 60, 'failed': 0, 'refused': 0}
+  scenarios 25/40  charge 0.590 USD (tokens 0.590, balance 4.041)  calls 3445  {'done': 75, 'failed': 0, 'refused': 0}
+  scenarios 30/40  charge 0.772 USD (tokens 0.772, balance 3.850)  calls 4235  {'done': 90, 'failed': 0, 'refused': 0}
+  scenarios 35/40  charge 0.823 USD (tokens 0.823, balance 3.850)  calls 4585  {'done': 105, 'failed': 0, 'refused': 0}
+  scenarios 40/40  charge 0.927 USD (tokens 0.927, balance 3.709)  calls 5275  {'done': 120, 'failed': 0, 'refused': 0}
+finished: N reached; scenarios complete 40 of plan 40; {'done': 120, 'failed': 0, 'refused': 0}; charge 0.927 USD (tokens 0.927, balance fall 0.828, balance 3.709); calls 5275

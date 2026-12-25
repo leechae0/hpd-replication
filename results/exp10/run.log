@@ -1,0 +1,13 @@
+openai/gpt-4o-mini-2024-07-18 A 65 sets 195 judgments
+  calls 975 charge 0.041 {'OpenAI': 975}
+openai/gpt-4o-mini-2024-07-18 B 68 sets 204 judgments
+  calls 1020 charge 0.129 {'OpenAI': 1020}
+qwen/qwen3.6-27b A 69 sets 207 judgments
+  calls 1035 charge 0.334 {'Reka': 766, 'Chutes': 97, 'DeepInfra': 110, 'SiliconFlow': 54, 'Alibaba': 8}
+qwen/qwen3.6-27b B 60 sets 180 judgments
+  calls 900 charge 0.685 {'Reka': 668, 'DeepInfra': 101, 'SiliconFlow': 36, 'Chutes': 88, 'Alibaba': 7}
+google/gemini-2.5-flash-lite A 80 sets 240 judgments
+  calls 1200 charge 0.782 {'Google AI Studio': 1200}
+google/gemini-2.5-flash-lite B 89 sets 267 judgments
+  calls 1335 charge 0.928 {'Google AI Studio': 1335}
+done 0.9513259400000038

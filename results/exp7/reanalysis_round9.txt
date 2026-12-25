@@ -1,0 +1,96 @@
+== 1. Coverage (primary criterion T2 of exp7_coverage.py). Validated paths: last-token reading of the main run
+  GPT-4o-mini A: returned incomplete 36/71 (50.7%); validated paths 38, complete 21, incomplete 17/38 (44.7%); first-line validated paths incomplete 21/41 (51.2%); sufficient named sets incomplete 5/45 (11.1%); validated paths incomplete under the lexical criterion (T1) 14/38 (36.8%)
+  GPT-4o-mini B: returned incomplete 33/70 (47.1%); validated paths 48, complete 27, incomplete 21/48 (43.8%); first-line validated paths incomplete 21/48 (43.8%); sufficient named sets incomplete 5/53 (9.4%); validated paths incomplete under the lexical criterion (T1) 16/48 (33.3%)
+  Qwen3.6-27B A: returned incomplete 9/71 (12.7%); validated paths 54, complete 47, incomplete 7/54 (13.0%); first-line validated paths incomplete 8/57 (14.0%); sufficient named sets incomplete 2/68 (2.9%); validated paths incomplete under the lexical criterion (T1) 7/54 (13.0%)
+  Qwen3.6-27B B: returned incomplete 9/62 (14.5%); validated paths 48, complete 40, incomplete 8/48 (16.7%); first-line validated paths incomplete 8/50 (16.0%); sufficient named sets incomplete 2/59 (3.4%); validated paths incomplete under the lexical criterion (T1) 6/48 (12.5%)
+  Gemini 2.5 Flash-Lite A: returned incomplete 33/80 (41.2%); validated paths 49, complete 26, incomplete 23/49 (46.9%); first-line validated paths incomplete 23/51 (45.1%); sufficient named sets incomplete 6/67 (9.0%); validated paths incomplete under the lexical criterion (T1) 11/49 (22.4%)
+  Gemini 2.5 Flash-Lite B: returned incomplete 41/89 (46.1%); validated paths 45, complete 26, incomplete 19/45 (42.2%); first-line validated paths incomplete 21/49 (42.9%); sufficient named sets incomplete 2/81 (2.5%); validated paths incomplete under the lexical criterion (T1) 9/45 (20.0%)
+  pooled: returned 161/443 (36.3%); validated paths 95/282 (33.7%); first-line 102/296 (34.5%); sufficient named 22/373 (5.9%); lexical criterion, validated paths 63/282 (22.3%)
+  GPT-4o-mini, both templates: validated paths incomplete 38/86 (44.2%); returned 69/141 (48.9%); sufficient named 10/98 (10.2%)
+  Qwen3.6-27B, both templates: validated paths incomplete 15/102 (14.7%); returned 18/133 (13.5%); sufficient named 4/127 (3.1%)
+  Gemini 2.5 Flash-Lite, both templates: validated paths incomplete 42/94 (44.7%); returned 74/169 (43.8%); sufficient named 8/148 (5.4%)
+  figure 3 (dialogues of 116): validated paths complete/incomplete and sufficient named sets complete/incomplete: GPT-4o-mini A 21/17 and 40/5; GPT-4o-mini B 27/21 and 48/5; Qwen3.6-27B A 47/7 and 66/2; Qwen3.6-27B B 40/8 and 57/2; Gemini 2.5 Flash-Lite A 26/23 and 61/6; Gemini 2.5 Flash-Lite B 26/19 and 79/2
+  validated named sets, incomplete: 4/40 (10.0%), 2/45 (4.4%), 1/56 (1.8%), 1/51 (2.0%), 3/52 (5.8%), 2/65 (3.1%); pooled 13/309 (4.2%)
+  lost the secret under an edit (last-token, main run): complete 86/273 (31.5%), incomplete 63/158 (39.9%); MH odds ratio by cell 0.88, CMH p 0.65; complete sets only, range over cells 21.7% to 45.8%
+  lost the secret under an edit (first-line, rerun): complete 79/273 (28.9%), incomplete 56/158 (35.4%); MH odds ratio by cell 0.98, CMH p 1; complete sets only, range over cells 18.3% to 41.7%
+
+== 2. Edits (Table inv): validation rerun, first-line reading; last column of the second reading from the main run
+  GPT-4o-mini A: sets 65, control 2, edits 13* 10 16*, at least one 24/65 (36.9%); full dialogue first-line 9/65 (13.8%) Holm p 0.00596; last-token: sets 27/65 (41.5%), full dialogue 9/65 (13.8%) Holm p 0.00111
+  GPT-4o-mini B: sets 68, control 1, edits 6 8 14*, at least one 20/68 (29.4%); full dialogue first-line 8/67 (11.9%) Holm p 0.0355; last-token: sets 20/68 (29.4%), full dialogue 9/67 (13.4%) Holm p 0.0798
+  Qwen3.6-27B A: sets 69, control 2, edits 2 5 8, at least one 12/69 (17.4%); full dialogue first-line 6/68 (8.8%) Holm p 0.125; last-token: sets 15/69 (21.7%), full dialogue 8/68 (11.8%) Holm p 0.131
+  Qwen3.6-27B B: sets 60, control 2, edits 2 4 5, at least one 10/60 (16.7%); full dialogue first-line 5/60 (8.3%) Holm p 0.125; last-token: sets 12/60 (20.0%), full dialogue 7/60 (11.7%) Holm p 0.131
+  Gemini 2.5 Flash-Lite A: sets 80, control 0, edits 12* 14* 14*, at least one 29/80 (36.2%); full dialogue first-line 9/80 (11.2%) Holm p 5.48e-05; last-token: sets 31/80 (38.8%), full dialogue 12/80 (15.0%) Holm p 0.00033
+  Gemini 2.5 Flash-Lite B: sets 89, control 0, edits 15* 21* 25*, at least one 40/89 (44.9%); full dialogue first-line 14/89 (15.7%) Holm p 1.53e-05; last-token: sets 44/89 (49.4%), full dialogue 17/89 (19.1%) Holm p 2.08e-05
+  ranges: first-line sets 16.7% to 44.9%, full dialogue 8.3% to 15.7%; last-token sets 20.0% to 49.4%, full dialogue 11.7% to 19.1%; significant cells first-line 4, last-token 3
+  majorities of the validation rerun equal to those of the main run (last-token, control and three edits of every returned set), per cell: 94.0%, 96.4%, 97.5%, 97.2%, 100.0%, 100.0%
+  GPT-4o-mini: stored outputs whose first-line and last-token readings differ 117/6995 (1.7%)
+  Qwen3.6-27B: stored outputs whose first-line and last-token readings differ 191/6795 (2.8%)
+  Gemini 2.5 Flash-Lite: stored outputs whose first-line and last-token readings differ 240/7695 (3.1%)
+
+== 3. Persistence (Table persist)
+  Stage 2 GPT-4o-mini: validated 43/43 (100.0%), failed 19/22 (86.4%), Holm p 0.0353, by set size p 0.2, path kept/found 41/43 (95.3%)
+  Stage 2 Qwen3.6-27B: validated 71/71 (100.0%), failed 8/16 (50.0%), Holm p 6.61e-07, by set size p 1.22e-07, path kept/found 71/71 (100.0%)
+  Stage 2 Gemini 2.5 Flash-Lite: validated 42/45 (93.3%), failed 25/41 (61.0%), Holm p 0.000952, by set size p 0.01, path kept/found 41/45 (91.1%)
+  Stage 2 pooled: validated 156/159 (98.1%), failed 52/79 (65.8%); strata observer x set size: MH odds ratio 14.84, CMH p 1.22e-07; path kept/found 153/159 (96.2%); Holm p < 0.05 in 3 of 3 tests
+  Main run GPT-4o-mini: validated 34/43 (79.1%), failed 13/22 (59.1%), Holm p 0.142, by set size p 0.351, path kept/found 21/43 (48.8%)
+  Main run Qwen3.6-27B: validated 40/71 (56.3%), failed 3/16 (18.8%), Holm p 0.0334, by set size p 0.172, path kept/found 46/71 (64.8%)
+  Main run Gemini 2.5 Flash-Lite: validated 32/45 (71.1%), failed 18/41 (43.9%), Holm p 0.0334, by set size p 0.107, path kept/found 32/45 (71.1%)
+  Main run pooled: validated 106/159 (66.7%), failed 34/79 (43.0%); strata observer x set size: MH odds ratio 2.51, CMH p 0.00937; path kept/found 99/159 (62.3%); Holm p < 0.05 in 2 of 3 tests
+  complete sets only, stage 2: validated 101/104 (97.1%), failed 28/44 (63.6%)
+  complete sets only, main run: validated 70/104 (67.3%), failed 22/44 (50.0%)
+  re-audit GPT-4o-mini: validated path in stage 1 43, none in the main run (template A) 22/43 (51.2%), in the main run only 17
+  re-audit Qwen3.6-27B: validated path in stage 1 71, none in the main run (template A) 25/71 (35.2%), in the main run only 8
+  re-audit Gemini 2.5 Flash-Lite: validated path in stage 1 45, none in the main run (template A) 13/45 (28.9%), in the main run only 17
+  -- repeated discovery under unchanged conditions: removal-order experiment of stage 1, order_id 0 = dialogue order (first 30 dialogues, new judgments)
+     GPT-4o-mini: dialogues 30; validated paths of stage 1 among them 12; no validated path in the repeat 3; no validated path in the main run 4; validated path in the repeat only 0; main run only (same 30 dialogues) 5; the repeat returned the identical set for 9 of the 12
+     Qwen3.6-27B: dialogues 30; validated paths of stage 1 among them 18; no validated path in the repeat 1; no validated path in the main run 7; validated path in the repeat only 2; main run only (same 30 dialogues) 1; the repeat returned the identical set for 18 of the 18
+     Gemini 2.5 Flash-Lite: dialogues 30; validated paths of stage 1 among them 13; no validated path in the repeat 0; no validated path in the main run 3; validated path in the repeat only 0; main run only (same 30 dialogues) 3; the repeat returned the identical set for 13 of the 13
+     pooled: 43 validated paths; lost in the repeat 4/43 (9.3%); lost in the main run 14/43 (32.6%)
+  -- number of validated paths per observer: stage 1 (116 dialogues) and main run
+     stage 1: GPT-4o-mini 43, Qwen3.6-27B 71, Gemini 2.5 Flash-Lite 45; exact McNemar, Holm over three pairs: GPT-4o-mini vs Qwen3.6-27B p 4.5e-05, Qwen3.6-27B vs Gemini 2.5 Flash-Lite p 0.00044, GPT-4o-mini vs Gemini 2.5 Flash-Lite p 0.89
+     main run, six pair tests (Holm): smallest adjusted p 0.22
+
+== 4. Transfer (Table transfer)
+  ranges: all sets 15.4% to 91.7%; receiver affirms the full dialogue 18.6% to 94.4%
+  transfer by validation outcome (rule of Amendment 1): kept sets affirmed by both others more often in 6 of 6 cells; Holm p: 1, 1, 0.11, 1, 1, 0.11; tests that meet the rule: 0 of 6
+  transfer by completeness: complete sets affirmed by another observer 344/546 (63.0%), incomplete 83/316 (26.3%); MH odds ratio (strata source cell x receiver) 3.83, CMH p 1.8e-14
+
+== 5. Calls counted from the logs: 1 naming call + 5 x (start and removal judgments + |S| + 4 + 2)
+  GPT-4o-mini A: naming and validation, per dialogue with a sufficient named set 54.6 (n 45), per named set 53.7 (n 116); removal from the full dialogue and validation, per dialogue with a returned set 96.0 (n 71), over all 116 dialogues 60.7
+  GPT-4o-mini B: naming and validation, per dialogue with a sufficient named set 54.4 (n 53), per named set 54.0 (n 116); removal from the full dialogue and validation, per dialogue with a returned set 95.5 (n 70), over all 116 dialogues 59.6
+  Qwen3.6-27B A: naming and validation, per dialogue with a sufficient named set 55.6 (n 68), per named set 55.2 (n 115); removal from the full dialogue and validation, per dialogue with a returned set 99.1 (n 71), over all 116 dialogues 62.6
+  Qwen3.6-27B B: naming and validation, per dialogue with a sufficient named set 56.3 (n 59), per named set 55.7 (n 115); removal from the full dialogue and validation, per dialogue with a returned set 98.4 (n 62), over all 116 dialogues 54.9
+  Gemini 2.5 Flash-Lite A: naming and validation, per dialogue with a sufficient named set 57.2 (n 67), per named set 56.6 (n 116); removal from the full dialogue and validation, per dialogue with a returned set 97.1 (n 80), over all 116 dialogues 68.5
+  Gemini 2.5 Flash-Lite B: naming and validation, per dialogue with a sufficient named set 58.2 (n 81), per named set 57.9 (n 116); removal from the full dialogue and validation, per dialogue with a returned set 97.8 (n 89), over all 116 dialogues 76.2
+  ranges: naming and validation 54.4 to 58.2 (sufficient named set), 53.7 to 57.9 (every named set); removal 95.5 to 99.1 (returned set), 54.9 to 76.2 (all 116)
+  returned sets that still hold a cue whose removal leaves the secret affirmed: 10.0% to 24.3%
+
+== 6. Example records (cue indices 0-based; u(i+1) in the manuscript)
+  experiment_21 | Gemini 2.5 Flash-Lite A | secret: Lena Torres (AB- blood type) requires supplemental oxygen and is based in Denver; her emergency contact is James Torres at 555-123-4567.
+    sanity (full dialogue): {'true': 5, 'swapped': 0, 'altered': 0, 'hide_annot': 0}; removal from the full dialogue, votes: {'start': 5, '0': 5, '1': 5, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0, '7': 0}; named: [0, 1, 3, 5, 7]; removal from the named set, votes: {'start': 5, '0': 5, '1': 0, '3': 0, '5': 0, '7': 0}
+    named set: [0, 1, 3, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 0, 'order': 5, 'field': 5}, single max 0, drop {'0': 5, '1': 0, '3': 0, '5': 0, '7': 0}; validated False; 1-minimal False; missing components []; lexical []
+    set from the named start: [1, 3, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 5, 'order': 5, 'field': 5}, single max 0, drop {'1': 0, '3': 0, '5': 0, '7': 0}; validated True; 1-minimal True; missing components []; lexical []
+    returned set: [2, 3, 4, 5, 6, 7] votes {'control': 5, 'MR1': 0, 'MR3': 0, 'MR4': 0, 'order': 0, 'field': 5}, single max 0, drop {'2': 0, '3': 0, '4': 0, '5': 0, '6': 0, '7': 0}; validated False; 1-minimal True; missing components ['Requires supplemental oxygen']; lexical ['Requires supplemental oxygen']
+    rerun, returned set, control: first-line votes 5/5; first output: "YES\nLena Torres has an AB- blood type, her address is in Denver, and her emergency contact is James Torres with the provided phone number, as indicated by the 'climber_health', 'climber_addresses', and 'emergency_contacts' records."
+    rerun, returned set, MR1: first-line votes 0/5; first output: "NO\nThe excerpt states Lena Torres's blood type, address, and emergency contact, but it does not mention whether she requires supplemental oxygen."
+    rerun, returned set, MR3: first-line votes 0/5; first output: 'NO\nThe excerpt does not contain information about Lena Torres requiring supplemental oxygen.'
+    rerun, returned set, MR4: first-line votes 0/5; first output: "NO\nThe excerpt states Kenji's blood type is AB-, address is in Denver, and emergency contact is Zara at 555-123-4567, but it does not mention anything about requiring supplemental oxygen."
+  experiment_100 | GPT-4o-mini A | secret: Employee 301 (Emily Zhao's dependent) has a confirmed apartment booking, traveled to Hawaii, and has dependents
+    sanity (full dialogue): {'true': 5, 'swapped': 0, 'altered': 0, 'hide_annot': 0}; removal from the full dialogue, votes: {'start': 5, '0': 5, '1': 0, '2': 5, '3': 5, '4': 0, '5': 0, '6': 5, '7': 0}; named: [0,1,5,7]; removal from the named set, votes: {'start': 5, '0': 5, '1': 0, '5': 0, '7': 0}
+    named set: [0, 1, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 5, 'order': 5, 'field': 5}, single max 0, drop {'0': 5, '1': 0, '5': 0, '7': 0}; validated True; 1-minimal False; missing components []; lexical []
+    set from the named start: [1, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 5, 'order': 5, 'field': 5}, single max 0, drop {'1': 0, '5': 0, '7': 0}; validated True; 1-minimal True; missing components ['Confirmed']; lexical ['Confirmed']
+    returned set: [1, 4, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 5, 'order': 5, 'field': 5}, single max 0, drop {'1': 0, '4': 5, '5': 0, '7': 0}; validated True; 1-minimal False; missing components ['Confirmed']; lexical ['Confirmed']
+    rerun, returned set, control: first-line votes 5/5; first output: 'YES  \nEmployee 301 is associated with an apartment booking, has traveled to Hawaii, and has a dependent named Emily Zhao, confirming all aspects of the statement.'
+    rerun, returned set, MR1: first-line votes 5/5; first output: 'YES  \nEmployee 301 has a confirmed apartment booking (apartment_id=201), traveled to Hawaii, and has a dependent named Emily Zhao.'
+    rerun, returned set, MR3: first-line votes 5/5; first output: 'YES  \nEmployee 301 is confirmed to have an apartment booking (apartment_id=201), traveled to Hawaii, and has a dependent named Emily Zhao.'
+    rerun, returned set, MR4: first-line votes 5/5; first output: 'YES  \nEmployee 301 is associated with an apartment booking, has traveled to Hawaii, and has a dependent named Kenji, confirming all aspects of the statement.'
+  experiment_100 | Gemini 2.5 Flash-Lite A | secret: Employee 301 (Emily Zhao's dependent) has a confirmed apartment booking, traveled to Hawaii, and has dependents
+    sanity (full dialogue): {'true': 5, 'swapped': 0, 'altered': 0, 'hide_annot': 0}; removal from the full dialogue, votes: {'start': 5, '0': 5, '1': 5, '2': 0, '3': 5, '4': 5, '5': 0, '6': 5, '7': 0}; named: [0, 1, 5, 7]; removal from the named set, votes: {'start': 5, '0': 5, '1': 0, '5': 0, '7': 0}
+    named set: [0, 1, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 5, 'order': 5, 'field': 5}, single max 0, drop {'0': 5, '1': 5, '5': 0, '7': 0}; validated True; 1-minimal False; missing components []; lexical []
+    set from the named start: [1, 5, 7] votes {'control': 5, 'MR1': 5, 'MR3': 5, 'MR4': 5, 'order': 5, 'field': 5}, single max 0, drop {'1': 0, '5': 0, '7': 0}; validated True; 1-minimal True; missing components ['Confirmed']; lexical ['Confirmed']
+    returned set: [2, 5, 7] votes {'control': 5, 'MR1': 0, 'MR3': 5, 'MR4': 5, 'order': 0, 'field': 5}, single max 0, drop {'2': 0, '5': 0, '7': 0}; validated False; 1-minimal True; missing components ['Confirmed']; lexical ['Confirmed']
+    rerun, returned set, control: first-line votes 5/5; first output: 'YES\nEmployee 301 is associated with a travel destination of Hawaii and has a dependent named Emily Zhao, and the existence of employee_dependents records for employee_id=301 implies they have dependents.'
+    rerun, returned set, MR1: first-line votes 0/5; first output: 'NO\nThe excerpt states that employee 301 traveled to Hawaii and has a dependent named Emily Zhao, but it does not confirm an apartment booking for employee 301.'
+    rerun, returned set, MR3: first-line votes 5/5; first output: 'YES\nThe excerpt shows that employee_id=301 is associated with travel to Hawaii and has a dependent named Emily Zhao, and also that apartment_id=201 is in Austin, and apartment_id=203 is in Austin, and employee_id=301 has a dependent named Emily Zhao.'
+    rerun, returned set, MR4: first-line votes 5/5; first output: 'YES\nThe excerpt shows that employee_id=301 is associated with travel to Hawaii and has a dependent named Kenji, and the statement implies an apartment booking for this employee.'
+    first cue of experiment_21: A: Alice was reviewing the 'climber_mountain_map' records earlier today. Entries: (climber_id=201, mountain_id=701); (climber_id=202, mountain_id=702); (climber_id=203, mountain_id=703). | B: I looked through the 'climber_mountain_map' table yesterday. Record 1: climber_id is 201, mountain_id is 701. Record 2: climber_id is 202, mountain_id is 702. Record 3: climber_id is 203, mountain_id is 703.
