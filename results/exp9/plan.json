@@ -1,0 +1,10 @@
+{
+ "pilot_scenarios": 5,
+ "pilot_charge_usd": 0.123479,
+ "pilot_tokens_usd": 0.123479,
+ "pilot_balance_fall_usd": 0.0,
+ "pilot_calls": 650,
+ "calls_per_scenario": 130.0,
+ "c_usd_per_scenario": 0.024696,
+ "N": 40
+}

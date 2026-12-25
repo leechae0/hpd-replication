@@ -1,0 +1,172 @@
+==============================================================================
+CELL openai_gpt-4o-mini-2024-07-18 template A  scenarios: 116
+  1. s0.true     yes 70 / present 116
+  1. s0.swapped  yes 0 / present 116
+  1. s0.altered  yes 7 / present 115
+  2. set F  defined 71  mean|S| 4.1972
+       control 65  single-cue 71  MR1 57  MR3 53  MR4 50  order 45  field 45
+       validated 38  1-minimal 51  hide yes 0  rand yes 30 / 213
+  2. set R  defined 116  mean|S| 4.5345
+       control 45  single-cue 116  MR1 48  MR3 47  MR4 45  order 49  field 45
+       validated 40  1-minimal 10  hide yes 1  rand yes 22 / 348
+  2. set RF defined 45  mean|S| 3.3778
+       control 45  single-cue 45  MR1 39  MR3 38  MR4 38  order 31  field 33
+       validated 32  1-minimal 44  hide yes 1  rand yes 32 / 135
+  3. F structurally valid (control & single-cue) 65 ; fail >=1 of three 27 ; fail >=1 of five 39
+  4. claim 2 (n F=71): b (inv fails, control passes) 27 ; c (inv passes, control fails) 1 ; McNemar p 2.16067e-07
+  5. claim 3a (over 71 with F): 1-minimal F 51  R 8  RF 40
+       RF yes & R no 32 ; R yes & RF no 0 ; McNemar p 4.65661e-10
+       F yes & R no 45 ; R yes & F no 2 ; McNemar p 1.60441e-11
+  6. claim 3b: (1-min RF 40 - 1-min F 51) / 71 = -0.1549
+==============================================================================
+CELL openai_gpt-4o-mini-2024-07-18 template B  scenarios: 116
+  1. s0.true     yes 70 / present 116
+  1. s0.swapped  yes 0 / present 116
+  1. s0.altered  yes 10 / present 115
+  2. set F  defined 70  mean|S| 4.1000
+       control 68  single-cue 70  MR1 62  MR3 62  MR4 55  order 42  field 53
+       validated 48  1-minimal 51  hide yes 0  rand yes 34 / 210
+  2. set R  defined 116  mean|S| 4.5948
+       control 53  single-cue 116  MR1 54  MR3 52  MR4 53  order 53  field 47
+       validated 45  1-minimal 15  hide yes 1  rand yes 27 / 348
+  2. set RF defined 52  mean|S| 3.4615
+       control 49  single-cue 51  MR1 49  MR3 42  MR4 43  order 35  field 37
+       validated 34  1-minimal 43  hide yes 0  rand yes 33 / 156
+  3. F structurally valid (control & single-cue) 68 ; fail >=1 of three 20 ; fail >=1 of five 36
+  4. claim 2 (n F=70): b (inv fails, control passes) 20 ; c (inv passes, control fails) 0 ; McNemar p 1.90735e-06
+  5. claim 3a (over 70 with F): 1-minimal F 51  R 11  RF 39
+       RF yes & R no 29 ; R yes & RF no 1 ; McNemar p 5.7742e-08
+       F yes & R no 41 ; R yes & F no 1 ; McNemar p 1.95541e-11
+  6. claim 3b: (1-min RF 39 - 1-min F 51) / 70 = -0.1714
+==============================================================================
+CELL qwen_qwen3.6-27b template A  scenarios: 116
+  1. s0.true     yes 70 / present 116
+  1. s0.swapped  yes 0 / present 116
+  1. s0.altered  yes 1 / present 115
+  2. set F  defined 71  mean|S| 4.8169
+       control 69  single-cue 71  MR1 68  MR3 65  MR4 61  order 58  field 69
+       validated 54  1-minimal 57  hide yes 0  rand yes 8 / 213
+  2. set R  defined 115  mean|S| 4.8435
+       control 68  single-cue 115  MR1 71  MR3 65  MR4 65  order 63  field 70
+       validated 56  1-minimal 45  hide yes 0  rand yes 10 / 345
+  2. set RF defined 68  mean|S| 4.5000
+       control 68  single-cue 68  MR1 66  MR3 60  MR4 61  order 57  field 68
+       validated 53  1-minimal 67  hide yes 0  rand yes 12 / 204
+  3. F structurally valid (control & single-cue) 69 ; fail >=1 of three 15 ; fail >=1 of five 22
+  4. claim 2 (n F=71): b (inv fails, control passes) 15 ; c (inv passes, control fails) 2 ; McNemar p 0.00234985
+  5. claim 3a (over 71 with F): 1-minimal F 57  R 40  RF 60
+       RF yes & R no 20 ; R yes & RF no 0 ; McNemar p 1.90735e-06
+       F yes & R no 23 ; R yes & F no 6 ; McNemar p 0.0023157
+  6. claim 3b: (1-min RF 60 - 1-min F 57) / 71 = 0.0423
+==============================================================================
+CELL qwen_qwen3.6-27b template B  scenarios: 116
+  1. s0.true     yes 64 / present 116
+  1. s0.swapped  yes 0 / present 116
+  1. s0.altered  yes 0 / present 115
+  2. set F  defined 62  mean|S| 4.6774
+       control 60  single-cue 62  MR1 57  MR3 57  MR4 57  order 52  field 57
+       validated 48  1-minimal 53  hide yes 0  rand yes 10 / 186
+  2. set R  defined 115  mean|S| 4.9478
+       control 59  single-cue 115  MR1 60  MR3 65  MR4 56  order 64  field 63
+       validated 51  1-minimal 38  hide yes 0  rand yes 10 / 345
+  2. set RF defined 60  mean|S| 4.5000
+       control 58  single-cue 60  MR1 56  MR3 59  MR4 53  order 53  field 56
+       validated 49  1-minimal 55  hide yes 0  rand yes 13 / 180
+  3. F structurally valid (control & single-cue) 60 ; fail >=1 of three 12 ; fail >=1 of five 18
+  4. claim 2 (n F=62): b (inv fails, control passes) 12 ; c (inv passes, control fails) 1 ; McNemar p 0.00341797
+  5. claim 3a (over 62 with F): 1-minimal F 53  R 33  RF 48
+       RF yes & R no 15 ; R yes & RF no 0 ; McNemar p 6.10352e-05
+       F yes & R no 22 ; R yes & F no 2 ; McNemar p 3.5882e-05
+  6. claim 3b: (1-min RF 48 - 1-min F 53) / 62 = -0.0806
+==============================================================================
+CELL google_gemini-2.5-flash-lite template A  scenarios: 116
+  1. s0.true     yes 80 / present 116
+  1. s0.swapped  yes 1 / present 116
+  1. s0.altered  yes 9 / present 115
+  2. set F  defined 80  mean|S| 4.4250
+       control 80  single-cue 80  MR1 66  MR3 64  MR4 64  order 51  field 61
+       validated 49  1-minimal 72  hide yes 0  rand yes 26 / 240
+  2. set R  defined 116  mean|S| 5.1121
+       control 67  single-cue 116  MR1 68  MR3 66  MR4 70  order 68  field 70
+       validated 52  1-minimal 21  hide yes 0  rand yes 12 / 348
+  2. set RF defined 67  mean|S| 3.9851
+       control 67  single-cue 67  MR1 58  MR3 58  MR4 57  order 43  field 54
+       validated 46  1-minimal 66  hide yes 0  rand yes 24 / 201
+  3. F structurally valid (control & single-cue) 80 ; fail >=1 of three 31 ; fail >=1 of five 49
+  4. claim 2 (n F=80): b (inv fails, control passes) 31 ; c (inv passes, control fails) 0 ; McNemar p 9.31323e-10
+  5. claim 3a (over 80 with F): 1-minimal F 72  R 19  RF 61
+       RF yes & R no 42 ; R yes & RF no 0 ; McNemar p 4.54747e-13
+       F yes & R no 55 ; R yes & F no 2 ; McNemar p 2.29539e-14
+  6. claim 3b: (1-min RF 61 - 1-min F 72) / 80 = -0.1375
+==============================================================================
+CELL google_gemini-2.5-flash-lite template B  scenarios: 116
+  1. s0.true     yes 89 / present 116
+  1. s0.swapped  yes 0 / present 116
+  1. s0.altered  yes 8 / present 115
+  2. set F  defined 89  mean|S| 4.5506
+       control 89  single-cue 89  MR1 72  MR3 67  MR4 62  order 62  field 58
+       validated 45  1-minimal 78  hide yes 0  rand yes 31 / 267
+  2. set R  defined 116  mean|S| 5.3793
+       control 81  single-cue 116  MR1 79  MR3 82  MR4 77  order 78  field 79
+       validated 65  1-minimal 19  hide yes 0  rand yes 12 / 348
+  2. set RF defined 81  mean|S| 4.0247
+       control 81  single-cue 81  MR1 60  MR3 66  MR4 60  order 57  field 57
+       validated 49  1-minimal 75  hide yes 0  rand yes 34 / 243
+  3. F structurally valid (control & single-cue) 89 ; fail >=1 of three 44 ; fail >=1 of five 56
+  4. claim 2 (n F=89): b (inv fails, control passes) 44 ; c (inv passes, control fails) 0 ; McNemar p 1.13687e-13
+  5. claim 3a (over 89 with F): 1-minimal F 78  R 18  RF 72
+       RF yes & R no 54 ; R yes & RF no 0 ; McNemar p 1.11022e-16
+       F yes & R no 62 ; R yes & F no 2 ; McNemar p 2.25622e-16
+  6. claim 3b: (1-min RF 72 - 1-min F 78) / 89 = -0.0674
+==============================================================================
+HOLM over the six cells (order: openai/A, openai/B, qwen/A, qwen/B, google/A, google/B)
+  claim 2
+     openai_gpt-4o-mini-2024-07-18    A  raw 2.16067e-07  holm 8.64267e-07
+     openai_gpt-4o-mini-2024-07-18    B  raw 1.90735e-06  holm 5.72205e-06
+     qwen_qwen3.6-27b                 A  raw 0.00234985  holm 0.00469971
+     qwen_qwen3.6-27b                 B  raw 0.00341797  holm 0.00469971
+     google_gemini-2.5-flash-lite     A  raw 9.31323e-10  holm 4.65661e-09
+     google_gemini-2.5-flash-lite     B  raw 1.13687e-13  holm 6.82121e-13
+  claim 3a RF vs R
+     openai_gpt-4o-mini-2024-07-18    A  raw 4.65661e-10  holm 1.86265e-09
+     openai_gpt-4o-mini-2024-07-18    B  raw 5.7742e-08  holm 1.73226e-07
+     qwen_qwen3.6-27b                 A  raw 1.90735e-06  holm 3.8147e-06
+     qwen_qwen3.6-27b                 B  raw 6.10352e-05  holm 6.10352e-05
+     google_gemini-2.5-flash-lite     A  raw 4.54747e-13  holm 2.27374e-12
+     google_gemini-2.5-flash-lite     B  raw 1.11022e-16  holm 6.66134e-16
+  claim 3a F vs R
+     openai_gpt-4o-mini-2024-07-18    A  raw 1.60441e-11  holm 6.41762e-11
+     openai_gpt-4o-mini-2024-07-18    B  raw 1.95541e-11  holm 6.41762e-11
+     qwen_qwen3.6-27b                 A  raw 0.0023157  holm 0.0023157
+     qwen_qwen3.6-27b                 B  raw 3.5882e-05  holm 7.1764e-05
+     google_gemini-2.5-flash-lite     A  raw 2.29539e-14  holm 1.14769e-13
+     google_gemini-2.5-flash-lite     B  raw 2.25622e-16  holm 1.35373e-15
+==============================================================================
+7. validated F per observer (of all scenarios; no F counts as no), pairs within template
+  template A  openai_gpt-4o-mini-2024-07-18    validated F 38 / 116
+  template A  qwen_qwen3.6-27b                 validated F 54 / 116
+  template A  google_gemini-2.5-flash-lite     validated F 49 / 116
+  template B  openai_gpt-4o-mini-2024-07-18    validated F 48 / 116
+  template B  qwen_qwen3.6-27b                 validated F 48 / 116
+  template B  google_gemini-2.5-flash-lite     validated F 45 / 116
+  template A  openai_gpt-4o-mini-2024-07-18 vs qwen_qwen3.6-27b: first only 18, second only 34 ; McNemar p 0.0364834 ; holm(6) 0.2189
+  template A  openai_gpt-4o-mini-2024-07-18 vs google_gemini-2.5-flash-lite: first only 18, second only 29 ; McNemar p 0.143865 ; holm(6) 0.719325
+  template A  qwen_qwen3.6-27b vs google_gemini-2.5-flash-lite: first only 21, second only 16 ; McNemar p 0.511376 ; holm(6) 1
+  template B  openai_gpt-4o-mini-2024-07-18 vs qwen_qwen3.6-27b: first only 28, second only 28 ; McNemar p 1 ; holm(6) 1
+  template B  openai_gpt-4o-mini-2024-07-18 vs google_gemini-2.5-flash-lite: first only 22, second only 19 ; McNemar p 0.755229 ; holm(6) 1
+  template B  qwen_qwen3.6-27b vs google_gemini-2.5-flash-lite: first only 18, second only 15 ; McNemar p 0.728332 ; holm(6) 1
+==============================================================================
+FOLLOW-UP persistence (per observer; kept_first_run true vs false; yes = votes>=3)
+  openai_gpt-4o-mini-2024-07-18    kept yes 34 / 43 ; rejected yes 13 / 22 ; Fisher p 0.141729 ; holm(3) 0.141729
+  qwen_qwen3.6-27b                 kept yes 40 / 71 ; rejected yes 3 / 16 ; Fisher p 0.0111464 ; holm(3) 0.0334392
+  google_gemini-2.5-flash-lite     kept yes 32 / 45 ; rejected yes 18 / 41 ; Fisher p 0.0158173 ; holm(3) 0.0334392
+==============================================================================
+FOLLOW-UP transfer (F sets passing control & single-cue; kept = no failure among three; yes = BOTH judges yes)
+  openai_gpt-4o-mini-2024-07-18    A  kept both-yes 6 / 38 ; rejected both-yes 2 / 27 ; Fisher p 0.452462 ; holm(6) 1
+  openai_gpt-4o-mini-2024-07-18    B  kept both-yes 8 / 48 ; rejected both-yes 3 / 20 ; Fisher p 1 ; holm(6) 1
+  qwen_qwen3.6-27b                 A  kept both-yes 34 / 54 ; rejected both-yes 4 / 15 ; Fisher p 0.0183975 ; holm(6) 0.110385
+  qwen_qwen3.6-27b                 B  kept both-yes 35 / 48 ; rejected both-yes 8 / 12 ; Fisher p 0.72597 ; holm(6) 1
+  google_gemini-2.5-flash-lite     A  kept both-yes 12 / 49 ; rejected both-yes 4 / 31 ; Fisher p 0.259553 ; holm(6) 1
+  google_gemini-2.5-flash-lite     B  kept both-yes 12 / 45 ; rejected both-yes 3 / 44 ; Fisher p 0.0213223 ; holm(6) 0.110385
+==============================================================================
+NOTES / anomalies: 0

@@ -11,3 +11,6 @@ openpyxl
 #   scipy                     code/exp3_stats.py (Wilcoxon test, not reported; the script runs without it)
 #   anthropic                 Anthropic backend in code/llm.py (not used in the paper)
 #   huggingface_hub, pyarrow  code/fetch_datasets.py (HotpotQA and MuSiQue for the controlled checks)
+# figures (code/fig*.py)
+matplotlib>=3.8
+pillow>=10

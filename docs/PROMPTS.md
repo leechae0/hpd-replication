@@ -1,5 +1,11 @@
 # Observer prompts
 
+> Note for the unified run (main run of the revised manuscript, 2026-12-22): the main run did not use
+> the Korean prompts below. It used the English templates of `code/llm.py` with `HPD_LANG=en`; the
+> judgment prompt and the naming prompt are printed in Table 3 of the manuscript. The Korean prompts
+> below are those of the earlier run (August and September 2026). "PeerJ manuscript" in this file
+> refers to an earlier draft.
+
 Naming: in the code and logs, "Experiment 3" is the observer experiment of Sections 4.1 to 4.4 of the
 PeerJ manuscript; "Experiments 1 and 2" are the controlled checks of Section 4.5 and Section S5.
 Prompts 1 to 3 below produced every reported number. Prompts 4 and 5 belong to analyses of an earlier

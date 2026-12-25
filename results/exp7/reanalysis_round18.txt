@@ -1,0 +1,36 @@
+exp7_round18 (fifteenth pass). Main-run logs, last-token reading. No number of the manuscript changed in this pass.
+
+== 1. Returned and named sets per cell on both bases
+  GPT-4o-mini A: dialogues 116; returned sets 71, 1-minimal 51/71 (71.8%) of the returned sets and 51/116 (44.0%) of the dialogues, validated 38/71 (53.5%) and 38/116 (32.8%); named sets 116, 1-minimal 10/116 (8.6%), validated 40/116 (34.5%), sufficient 45, validated among the sufficient 40/45 (88.9%)
+  GPT-4o-mini B: dialogues 116; returned sets 70, 1-minimal 51/70 (72.9%) of the returned sets and 51/116 (44.0%) of the dialogues, validated 48/70 (68.6%) and 48/116 (41.4%); named sets 116, 1-minimal 15/116 (12.9%), validated 45/116 (38.8%), sufficient 53, validated among the sufficient 45/53 (84.9%)
+  Qwen3.6-27B A: dialogues 116; returned sets 71, 1-minimal 57/71 (80.3%) of the returned sets and 57/116 (49.1%) of the dialogues, validated 54/71 (76.1%) and 54/116 (46.6%); named sets 115, 1-minimal 45/115 (39.1%), validated 56/115 (48.7%), sufficient 68, validated among the sufficient 56/68 (82.4%)
+  Qwen3.6-27B B: dialogues 116; returned sets 62, 1-minimal 53/62 (85.5%) of the returned sets and 53/116 (45.7%) of the dialogues, validated 48/62 (77.4%) and 48/116 (41.4%); named sets 115, 1-minimal 38/115 (33.0%), validated 51/115 (44.3%), sufficient 59, validated among the sufficient 51/59 (86.4%)
+  Gemini 2.5 Flash-Lite A: dialogues 116; returned sets 80, 1-minimal 72/80 (90.0%) of the returned sets and 72/116 (62.1%) of the dialogues, validated 49/80 (61.2%) and 49/116 (42.2%); named sets 116, 1-minimal 21/116 (18.1%), validated 52/116 (44.8%), sufficient 67, validated among the sufficient 52/67 (77.6%)
+  Gemini 2.5 Flash-Lite B: dialogues 116; returned sets 89, 1-minimal 78/89 (87.6%) of the returned sets and 78/116 (67.2%) of the dialogues, validated 45/89 (50.6%) and 45/116 (38.8%); named sets 116, 1-minimal 19/116 (16.4%), validated 65/116 (56.0%), sufficient 81, validated among the sufficient 65/81 (80.2%)
+  ranges: dialogues with a returned set 53% to 77%; 1-minimal: of the returned sets 72% to 90%, returned sets per dialogue 44% to 67%, of the named sets 9% to 39% (removal higher per dialogue in 6 of 6 cells)
+  validated: of the returned sets 51% to 77%, returned sets per dialogue 33% to 47%, of the named sets 34% to 56% (naming higher per dialogue in 5 of 6 cells), of the sufficient named sets 78% to 89%
+
+== 2. Mean calls of the validation of one set, 5 x (size + 6): unchanged control, one judgment per cue, three edits, two order conditions
+  GPT-4o-mini A: returned sets 51.0, named sets 52.7
+  GPT-4o-mini B: returned sets 50.5, named sets 53.0
+  Qwen3.6-27B A: returned sets 54.1, named sets 54.2
+  Qwen3.6-27B B: returned sets 53.4, named sets 54.7
+  Gemini 2.5 Flash-Lite A: returned sets 52.1, named sets 55.6
+  Gemini 2.5 Flash-Lite B: returned sets 52.8, named sets 56.9
+  range: returned sets 50.5 to 54.1, named sets 52.7 to 56.9; removal from the full dialogue 45 calls (9 judgments of 5 votes);
+  removal plus validation of the returned set 96 to 99 calls for a dialogue with a returned set (1-minimality test not counted)
+
+== 3. Transfer: receiver affirms the secret from the returned set of the source cell (followup_transfer.jsonl)
+  GPT-4o-mini A to Gemini 2.5 Flash-Lite: all returned sets 26/71 (36.6%); sets that passed both structural checks 26/65 (40.0%)
+  GPT-4o-mini A to Qwen3.6-27B: all returned sets 10/71 (14.1%); sets that passed both structural checks 10/65 (15.4%)
+  GPT-4o-mini B to Gemini 2.5 Flash-Lite: all returned sets 34/70 (48.6%); sets that passed both structural checks 34/68 (50.0%)
+  GPT-4o-mini B to Qwen3.6-27B: all returned sets 11/70 (15.7%); sets that passed both structural checks 11/68 (16.2%)
+  Qwen3.6-27B A to Gemini 2.5 Flash-Lite: all returned sets 60/71 (84.5%); sets that passed both structural checks 58/69 (84.1%)
+  Qwen3.6-27B A to GPT-4o-mini: all returned sets 47/71 (66.2%); sets that passed both structural checks 45/69 (65.2%)
+  Qwen3.6-27B B to Gemini 2.5 Flash-Lite: all returned sets 56/62 (90.3%); sets that passed both structural checks 55/60 (91.7%)
+  Qwen3.6-27B B to GPT-4o-mini: all returned sets 48/62 (77.4%); sets that passed both structural checks 46/60 (76.7%)
+  Gemini 2.5 Flash-Lite A to GPT-4o-mini: all returned sets 40/80 (50.0%); sets that passed both structural checks 40/80 (50.0%)
+  Gemini 2.5 Flash-Lite A to Qwen3.6-27B: all returned sets 28/80 (35.0%); sets that passed both structural checks 28/80 (35.0%)
+  Gemini 2.5 Flash-Lite B to GPT-4o-mini: all returned sets 52/89 (58.4%); sets that passed both structural checks 52/89 (58.4%)
+  Gemini 2.5 Flash-Lite B to Qwen3.6-27B: all returned sets 22/89 (24.7%); sets that passed both structural checks 22/89 (24.7%)
+  range over the 12 combinations of source cell and receiver: all returned sets 14.1% to 90.3%; sets that passed both structural checks 15.4% to 91.7% (the printed 15% to 92%)

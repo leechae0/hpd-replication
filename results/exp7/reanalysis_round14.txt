@@ -1,0 +1,37 @@
+exp7_round14: what each output yields per dialogue (main-run logs, last-token reading; F = returned set, R = named set, RF = removal from the named set)
+
+== 1 to 3. Per cell and pooled
+  GPT-4o-mini A: cases 116; returned sets 71; sufficient named sets 45; validated paths 38 (complete 21, strict 14); validated named sets 40 (complete 36, strict 31)
+      validated by both routes 28; only the path validated 10 (complete 6); only the named set validated 12 (complete 11); a validated set by either route 50/116 (43.1%), a complete validated set by either route 42/116 (36.2%)
+      fallback (returned set exists, named set not sufficient or absent): 30/71 (42.3%) of the returned sets; of these validated 9/30 (30.0%), validated and complete 6/30 (20.0%) (strict 2/30 (6.7%)), complete whether or not validated 15/30 (50.0%), 1-minimal 21/30 (70.0%)
+      removal from a sufficient named set: sets 45, validated 32/45 (71.1%), validated and complete 18/45 (40.0%), 1-minimal 44/45 (97.8%)
+  GPT-4o-mini B: cases 116; returned sets 70; sufficient named sets 53; validated paths 48 (complete 27, strict 17); validated named sets 45 (complete 43, strict 36)
+      validated by both routes 33; only the path validated 15 (complete 6); only the named set validated 12 (complete 12); a validated set by either route 60/116 (51.7%), a complete validated set by either route 49/116 (42.2%)
+      fallback (returned set exists, named set not sufficient or absent): 23/70 (32.9%) of the returned sets; of these validated 13/23 (56.5%), validated and complete 5/23 (21.7%) (strict 2/23 (8.7%)), complete whether or not validated 12/23 (52.2%), 1-minimal 13/23 (56.5%)
+      removal from a sufficient named set: sets 52, validated 34/52 (65.4%), validated and complete 24/52 (46.2%), 1-minimal 43/52 (82.7%)
+  Qwen3.6-27B A: cases 116; returned sets 71; sufficient named sets 68; validated paths 54 (complete 47, strict 45); validated named sets 56 (complete 55, strict 53)
+      validated by both routes 44; only the path validated 10 (complete 9); only the named set validated 12 (complete 11); a validated set by either route 66/116 (56.9%), a complete validated set by either route 64/116 (55.2%)
+      fallback (returned set exists, named set not sufficient or absent): 10/71 (14.1%) of the returned sets; of these validated 6/10 (60.0%), validated and complete 6/10 (60.0%) (strict 6/10 (60.0%)), complete whether or not validated 10/10 (100.0%), 1-minimal 9/10 (90.0%)
+      removal from a sufficient named set: sets 68, validated 53/68 (77.9%), validated and complete 49/68 (72.1%), 1-minimal 67/68 (98.5%)
+  Qwen3.6-27B B: cases 116; returned sets 62; sufficient named sets 59; validated paths 48 (complete 40, strict 39); validated named sets 51 (complete 50, strict 50)
+      validated by both routes 41; only the path validated 7 (complete 5); only the named set validated 10 (complete 9); a validated set by either route 58/116 (50.0%), a complete validated set by either route 55/116 (47.4%)
+      fallback (returned set exists, named set not sufficient or absent): 10/62 (16.1%) of the returned sets; of these validated 6/10 (60.0%), validated and complete 5/10 (50.0%) (strict 5/10 (50.0%)), complete whether or not validated 8/10 (80.0%), 1-minimal 8/10 (80.0%)
+      removal from a sufficient named set: sets 60, validated 49/60 (81.7%), validated and complete 43/60 (71.7%), 1-minimal 55/60 (91.7%)
+  Gemini 2.5 Flash-Lite A: cases 116; returned sets 80; sufficient named sets 67; validated paths 49 (complete 26, strict 22); validated named sets 52 (complete 49, strict 49)
+      validated by both routes 39; only the path validated 10 (complete 6); only the named set validated 13 (complete 12); a validated set by either route 62/116 (53.4%), a complete validated set by either route 55/116 (47.4%)
+      fallback (returned set exists, named set not sufficient or absent): 18/80 (22.5%) of the returned sets; of these validated 4/18 (22.2%), validated and complete 3/18 (16.7%) (strict 2/18 (11.1%)), complete whether or not validated 16/18 (88.9%), 1-minimal 15/18 (83.3%)
+      removal from a sufficient named set: sets 67, validated 46/67 (68.7%), validated and complete 34/67 (50.7%), 1-minimal 66/67 (98.5%)
+  Gemini 2.5 Flash-Lite B: cases 116; returned sets 89; sufficient named sets 81; validated paths 45 (complete 26, strict 22); validated named sets 65 (complete 63, strict 62)
+      validated by both routes 39; only the path validated 6 (complete 5); only the named set validated 26 (complete 26); a validated set by either route 71/116 (61.2%), a complete validated set by either route 68/116 (58.6%)
+      fallback (returned set exists, named set not sufficient or absent): 12/89 (13.5%) of the returned sets; of these validated 4/12 (33.3%), validated and complete 3/12 (25.0%) (strict 3/12 (25.0%)), complete whether or not validated 9/12 (75.0%), 1-minimal 11/12 (91.7%)
+      removal from a sufficient named set: sets 81, validated 49/81 (60.5%), validated and complete 35/81 (43.2%), 1-minimal 75/81 (92.6%)
+  All cells: cases 696; returned sets 443; sufficient named sets 373; validated paths 282 (complete 187, strict 159); validated named sets 309 (complete 296, strict 281)
+      validated by both routes 224; only the path validated 58 (complete 37); only the named set validated 85 (complete 81); a validated set by either route 367/696 (52.7%), a complete validated set by either route 333/696 (47.8%)
+      fallback (returned set exists, named set not sufficient or absent): 103/443 (23.3%) of the returned sets; of these validated 42/103 (40.8%), validated and complete 28/103 (27.2%) (strict 20/103 (19.4%)), complete whether or not validated 70/103 (68.0%), 1-minimal 77/103 (74.8%)
+      removal from a sufficient named set: sets 373, validated 263/373 (70.5%), validated and complete 203/373 (54.4%), 1-minimal 350/373 (93.8%)
+
+== Ranges over the six cells
+  fallback share of the returned sets: 13% to 42%
+  fallback cases validated: 22% to 60% ; validated and complete: 17% to 60%
+  share validated: sufficient named sets 78% to 89% ; returned sets 51% to 77%
+  pooled: validated named sets of the sufficient named sets 309/373 (82.8%); validated paths of the returned sets 282/443 (63.7%); incomplete among validated paths with a non-sufficient named set 14/42 (33.3%)

@@ -1,0 +1,80 @@
+{"sid": "experiment_50", "prompt": "minimal", "raw": "[1,3]", "tok": [566, 5], "prov": "OpenAI"}
+{"sid": "experiment_99", "prompt": "minimal", "raw": "[0,2,3,7]", "tok": [597, 9], "prov": "OpenAI"}
+{"sid": "experiment_70", "prompt": "minimal", "raw": "[1,5,3]", "tok": [596, 7], "prov": "OpenAI"}
+{"sid": "experiment_107", "prompt": "minimal", "raw": "[1, 3, 4, 5, 0]", "tok": [594, 15], "prov": "OpenAI"}
+{"sid": "experiment_56", "prompt": "minimal", "raw": "[0,3,5]", "tok": [616, 7], "prov": "OpenAI"}
+{"sid": "experiment_50", "prompt": "original", "raw": "[1,3]", "tok": [536, 5], "prov": "OpenAI"}
+{"sid": "experiment_99", "prompt": "original", "raw": "[0,2,3,1,7]", "tok": [567, 11], "prov": "OpenAI"}
+{"sid": "experiment_70", "prompt": "original", "raw": "[1,5,3]", "tok": [566, 7], "prov": "OpenAI"}
+{"sid": "experiment_56", "prompt": "original", "raw": "[0,3,5]", "tok": [586, 7], "prov": "OpenAI"}
+{"sid": "experiment_107", "prompt": "original", "raw": "[0,1,3,4,5]", "tok": [564, 11], "prov": "OpenAI"}
+{"sid": "experiment_57", "prompt": "minimal", "raw": "[0,1,3,5,7]", "tok": [669, 11], "prov": "OpenAI"}
+{"sid": "experiment_110", "prompt": "minimal", "raw": "[1,3]", "tok": [629, 5], "prov": "OpenAI"}
+{"sid": "experiment_111", "prompt": "minimal", "raw": "[1,2,4,5,7]", "tok": [595, 11], "prov": "OpenAI"}
+{"sid": "experiment_84", "prompt": "minimal", "raw": "[2,3,4,7]", "tok": [624, 9], "prov": "OpenAI"}
+{"sid": "experiment_78", "prompt": "minimal", "raw": "[1,3,7]", "tok": [625, 7], "prov": "OpenAI"}
+{"sid": "experiment_110", "prompt": "original", "raw": "[1,3]", "tok": [599, 5], "prov": "OpenAI"}
+{"sid": "experiment_111", "prompt": "original", "raw": "[1,2,4,5,7]", "tok": [565, 11], "prov": "OpenAI"}
+{"sid": "experiment_57", "prompt": "original", "raw": "[1,3,5,4,0]", "tok": [639, 11], "prov": "OpenAI"}
+{"sid": "experiment_84", "prompt": "original", "raw": "[2,3,4,7]", "tok": [594, 9], "prov": "OpenAI"}
+{"sid": "experiment_78", "prompt": "original", "raw": "[1,3,7]", "tok": [595, 7], "prov": "OpenAI"}
+{"sid": "experiment_113", "prompt": "minimal", "raw": "[1, 4, 6]", "tok": [636, 9], "prov": "OpenAI"}
+{"sid": "experiment_21", "prompt": "minimal", "raw": "[1,3,5,7]", "tok": [732, 9], "prov": "OpenAI"}
+{"sid": "experiment_68", "prompt": "minimal", "raw": "[0,1,2,3,6,7]", "tok": [573, 13], "prov": "OpenAI"}
+{"sid": "experiment_98", "prompt": "minimal", "raw": "[3,4,7]", "tok": [566, 7], "prov": "OpenAI"}
+{"sid": "experiment_12", "prompt": "minimal", "raw": "[1,3,2]", "tok": [580, 7], "prov": "OpenAI"}
+{"sid": "experiment_113", "prompt": "original", "raw": "[1,4,6]", "tok": [606, 7], "prov": "OpenAI"}
+{"sid": "experiment_21", "prompt": "original", "raw": "[1,3,5,7]", "tok": [702, 9], "prov": "OpenAI"}
+{"sid": "experiment_12", "prompt": "original", "raw": "[1,3,2]", "tok": [550, 7], "prov": "OpenAI"}
+{"sid": "experiment_68", "prompt": "original", "raw": "[0,1,2,3,6,7]", "tok": [543, 13], "prov": "OpenAI"}
+{"sid": "experiment_98", "prompt": "original", "raw": "[1, 3, 4, 7]", "tok": [536, 12], "prov": "OpenAI"}
+{"sid": "experiment_51", "prompt": "minimal", "raw": "[1,3,5,6]", "tok": [589, 9], "prov": "OpenAI"}
+{"sid": "experiment_29", "prompt": "minimal", "raw": "[0,1,3,5,7]", "tok": [578, 11], "prov": "OpenAI"}
+{"sid": "experiment_75", "prompt": "minimal", "raw": "[1,3,5,7]", "tok": [591, 9], "prov": "OpenAI"}
+{"sid": "experiment_102", "prompt": "minimal", "raw": "[1,4,3]", "tok": [638, 7], "prov": "OpenAI"}
+{"sid": "experiment_51", "prompt": "original", "raw": "[1,3,5,6]", "tok": [559, 9], "prov": "OpenAI"}
+{"sid": "experiment_104", "prompt": "minimal", "raw": "[0,1,3,4,6,7]", "tok": [645, 13], "prov": "OpenAI"}
+{"sid": "experiment_75", "prompt": "original", "raw": "[1,3,5,7]", "tok": [561, 9], "prov": "OpenAI"}
+{"sid": "experiment_29", "prompt": "original", "raw": "[0,1,3,5,7]", "tok": [548, 11], "prov": "OpenAI"}
+{"sid": "experiment_104", "prompt": "original", "raw": "[0,1,3,4,6,7]", "tok": [615, 13], "prov": "OpenAI"}
+{"sid": "experiment_102", "prompt": "original", "raw": "[1,4,3]", "tok": [608, 7], "prov": "OpenAI"}
+{"sid": "experiment_92", "prompt": "minimal", "raw": "[1,3,4,5,6]", "tok": [599, 11], "prov": "OpenAI"}
+{"sid": "experiment_108", "prompt": "minimal", "raw": "[1,3,0]", "tok": [612, 7], "prov": "OpenAI"}
+{"sid": "experiment_67", "prompt": "minimal", "raw": "[0,1,2,4,5,3]", "tok": [597, 13], "prov": "OpenAI"}
+{"sid": "experiment_80", "prompt": "minimal", "raw": "[0, 3, 5, 6, 7]", "tok": [576, 15], "prov": "OpenAI"}
+{"sid": "experiment_24", "prompt": "minimal", "raw": "[1,3,4,5,7]", "tok": [736, 11], "prov": "OpenAI"}
+{"sid": "experiment_108", "prompt": "original", "raw": "[1,5,0,2,3]", "tok": [582, 11], "prov": "OpenAI"}
+{"sid": "experiment_92", "prompt": "original", "raw": "[1,3,4,5,6]", "tok": [569, 11], "prov": "OpenAI"}
+{"sid": "experiment_67", "prompt": "original", "raw": "[0,1,2,3,4,5]", "tok": [567, 13], "prov": "OpenAI"}
+{"sid": "experiment_24", "prompt": "original", "raw": "[1,3,4,5,7]", "tok": [706, 11], "prov": "OpenAI"}
+{"sid": "experiment_80", "prompt": "original", "raw": "[0,3,5,6,7]", "tok": [546, 11], "prov": "OpenAI"}
+{"sid": "experiment_49", "prompt": "minimal", "raw": "[0,1,3,4,5,6,7]", "tok": [626, 15], "prov": "OpenAI"}
+{"sid": "experiment_52", "prompt": "minimal", "raw": "[1,3,2]", "tok": [645, 7], "prov": "OpenAI"}
+{"sid": "experiment_93", "prompt": "minimal", "raw": "[0,1,4,3,6,7]", "tok": [619, 13], "prov": "OpenAI"}
+{"sid": "experiment_103", "prompt": "minimal", "raw": "[0,2,4,5,6,7]", "tok": [642, 13], "prov": "OpenAI"}
+{"sid": "experiment_54", "prompt": "minimal", "raw": "[0,1,2,5,6,7]", "tok": [651, 13], "prov": "OpenAI"}
+{"sid": "experiment_52", "prompt": "original", "raw": "[1,2,3]", "tok": [615, 7], "prov": "OpenAI"}
+{"sid": "experiment_93", "prompt": "original", "raw": "[0,1,4,3,6,7]", "tok": [589, 13], "prov": "OpenAI"}
+{"sid": "experiment_49", "prompt": "original", "raw": "[0,1,3,4,5,6,7]", "tok": [596, 15], "prov": "OpenAI"}
+{"sid": "experiment_103", "prompt": "original", "raw": "[0,2,4,5,6,7]", "tok": [612, 13], "prov": "OpenAI"}
+{"sid": "experiment_54", "prompt": "original", "raw": "[0,1,2,3,5,6,7]", "tok": [621, 15], "prov": "OpenAI"}
+{"sid": "experiment_120", "prompt": "minimal", "raw": "[1,3,5,7]", "tok": [633, 9], "prov": "OpenAI"}
+{"sid": "experiment_66", "prompt": "minimal", "raw": "[0, 4, 5, 6, 7]", "tok": [633, 15], "prov": "OpenAI"}
+{"sid": "experiment_76", "prompt": "minimal", "raw": "[1,2,3,5,4,7]", "tok": [598, 13], "prov": "OpenAI"}
+{"sid": "experiment_81", "prompt": "minimal", "raw": "[1,3,7]", "tok": [576, 7], "prov": "OpenAI"}
+{"sid": "experiment_23", "prompt": "minimal", "raw": "[0,1,2,5]", "tok": [591, 9], "prov": "OpenAI"}
+{"sid": "experiment_81", "prompt": "original", "raw": "[1,3,7]", "tok": [546, 7], "prov": "OpenAI"}
+{"sid": "experiment_120", "prompt": "original", "raw": "[1,3,5,7]", "tok": [603, 9], "prov": "OpenAI"}
+{"sid": "experiment_76", "prompt": "original", "raw": "[1,2,3,5,4,7]", "tok": [568, 13], "prov": "OpenAI"}
+{"sid": "experiment_23", "prompt": "original", "raw": "[0,1,2,5]", "tok": [561, 9], "prov": "OpenAI"}
+{"sid": "experiment_66", "prompt": "original", "raw": "```json\n[0, 4, 5, 6, 7]\n```", "tok": [603, 19], "prov": "OpenAI"}
+{"sid": "experiment_40", "prompt": "minimal", "raw": "[1,3,5,7]", "tok": [577, 9], "prov": "OpenAI"}
+{"sid": "experiment_18", "prompt": "minimal", "raw": "[0,1,2,4,6,3]", "tok": [566, 13], "prov": "OpenAI"}
+{"sid": "experiment_73", "prompt": "minimal", "raw": "[0, 2, 3, 4, 6]", "tok": [570, 15], "prov": "OpenAI"}
+{"sid": "experiment_101", "prompt": "minimal", "raw": "[0,1,2,5,7]", "tok": [584, 11], "prov": "OpenAI"}
+{"sid": "experiment_40", "prompt": "original", "raw": "[1,3,5,7]", "tok": [547, 9], "prov": "OpenAI"}
+{"sid": "experiment_18", "prompt": "original", "raw": "[0,1,2,4,6,3]", "tok": [536, 13], "prov": "OpenAI"}
+{"sid": "experiment_73", "prompt": "original", "raw": "[0, 2, 1, 4, 6]", "tok": [540, 15], "prov": "OpenAI"}
+{"sid": "experiment_101", "prompt": "original", "raw": "[0,1,2,5,7]", "tok": [554, 11], "prov": "OpenAI"}
+{"sid": "experiment_25", "prompt": "minimal", "raw": "[1,3,5]", "tok": [622, 7], "prov": "OpenAI"}
+{"sid": "experiment_25", "prompt": "original", "raw": "[1,3,5]", "tok": [592, 7], "prov": "OpenAI"}

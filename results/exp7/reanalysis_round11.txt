@@ -1,0 +1,81 @@
+== 1. Failed edits and completeness (sets that passed both structural checks; FIRST-LINE reading of the rerun throughout)
+  sets tested 431; failed edits (pairs of a set and an edit) 194
+  lexical (T1): complete sets 327/431 (75.9%) of the sets tested; failed edits from complete sets 141/194 (72.7%); sets that lost the secret under at least one edit: complete 99/327 (30.3%), incomplete 36/104 (34.6%); Mantel-Haenszel odds ratio over cells 0.97 (RBG interval 0.59 to 1.59; dialogue bootstrap, 10000 resamples, 0.57 to 1.66), CMH p 1.000
+  primary (T2): complete sets 273/431 (63.3%) of the sets tested; failed edits from complete sets 107/194 (55.2%); sets that lost the secret under at least one edit: complete 79/273 (28.9%), incomplete 56/158 (35.4%); Mantel-Haenszel odds ratio over cells 0.98 (RBG interval 0.62 to 1.53; dialogue bootstrap, 10000 resamples, 0.59 to 1.65), CMH p 1.000
+  strict (T3): complete sets 215/431 (49.9%) of the sets tested; failed edits from complete sets 73/194 (37.6%); sets that lost the secret under at least one edit: complete 51/215 (23.7%), incomplete 84/216 (38.9%); Mantel-Haenszel odds ratio over cells 0.62 (RBG interval 0.40 to 0.97; dialogue bootstrap, 10000 resamples, 0.36 to 1.04), CMH p 0.044
+  -- incomplete sets that passed all three edits, every criterion and reading
+     lexical (T1): first-line 68/104 (65.4%); last-token 63/104 (60.6%)
+     primary (T2): first-line 102/158 (64.6%); last-token 95/158 (60.1%)
+     strict (T3): first-line 132/216 (61.1%); last-token 123/216 (56.9%)
+  the 20 denials read by the coding LLM: classes {'a': 11, 'b': 3, 'c': 2, 'd': 4} (a cites a fact or link that the set lacks, b a component that no record supports, c faulty substitution, d other)
+  -- lost the secret under at least one edit, by size of the returned set, first-line: 2: 1/19 (5.3%) | 3: 21/82 (25.6%) | 4: 39/121 (32.2%) | 5: 37/130 (28.5%) | 6: 20/51 (39.2%) | 7: 16/25 (64.0%) | 8: 1/3 (33.3%)
+     three to six cues: 25.6% to 39.2%
+
+== 2. Secrets: labels of results/exp7/secret_kinds.csv and kinds of the coverage table (COMPONENTS)
+  secret_kinds.csv: {'join': 71, 'mixed': 45}; mixed with an appended or causal clause (flag tail or causal) 33; mixed without such a clause (a component without basis in the records only) 12; mixed with both flags 2
+  coverage table: secrets with an appended clause (kind T) 33; the same secrets as the tail or causal flag: True; secrets with a component that no message supports (kind X or C) 26; fully supported secrets 90
+  components by kind {'C': 11, 'N': 121, 'P': 129, 'S': 334, 'T': 33, 'X': 18}; in the coverage requirement (N, S, P) 584, 5.03 per secret; left out of it: X and C 29, T 33
+  (exp7_coverage.MATCHABLE holds the kinds N, S and P only; missing() scores a set on these, so components that no message supports and appended clauses are not required of any set)
+
+== 3. The annotated cue sets of the benchmark under the same coding
+  lexical (T1): annotated cue sets incomplete 36/116 (31.0%)
+  primary (T2): annotated cue sets incomplete 37/116 (31.9%)
+  strict (T3): annotated cue sets incomplete 40/116 (34.5%)
+  scenarios whose annotated set is complete (primary) (79): validated paths incomplete 55/185 (29.7%); sufficient named sets 11/248 (4.4%); validated named sets 8/208 (3.8%)
+  scenarios whose annotated set is incomplete (37): validated paths incomplete 40/97 (41.2%); sufficient named sets 11/125 (8.8%); validated named sets 5/101 (5.0%)
+
+== 4. Named sets and validated paths under the three criteria
+  lexical (T1): validated paths incomplete 63/282 (22.3%); sufficient named sets 19/373 (5.1%) (GPT-4o-mini 9/98 (9.2%), Qwen3.6-27B 4/127 (3.1%), Gemini 2.5 Flash-Lite 6/148 (4.1%)); validated named sets 11/309 (3.6%), complete 298/309 (96.4%)
+  primary (T2): validated paths incomplete 95/282 (33.7%); sufficient named sets 22/373 (5.9%) (GPT-4o-mini 10/98 (10.2%), Qwen3.6-27B 4/127 (3.1%), Gemini 2.5 Flash-Lite 8/148 (5.4%)); validated named sets 13/309 (4.2%), complete 296/309 (95.8%)
+  strict (T3): validated paths incomplete 123/282 (43.6%); sufficient named sets 45/373 (12.1%) (GPT-4o-mini 24/98 (24.5%), Qwen3.6-27B 6/127 (4.7%), Gemini 2.5 Flash-Lite 15/148 (10.1%)); validated named sets 28/309 (9.1%), complete 281/309 (90.9%)
+  sufficient named sets incomplete under the strict criterion, per cell: GPT-4o-mini A 11/45 (24.4%), GPT-4o-mini B 13/53 (24.5%), Qwen3.6-27B A 4/68 (5.9%), Qwen3.6-27B B 2/59 (3.4%), Gemini 2.5 Flash-Lite A 10/67 (14.9%), Gemini 2.5 Flash-Lite B 5/81 (6.2%)
+
+== 5. Leave-one-out on complete sufficient named sets: a cue dropped that leaves every component stated (primary criterion)
+  judgments 487; secret lost 178/487 (36.6%); links intact (rest complete under the strict criterion) lost 71/314 (22.6%); a linking record dropped (rest incomplete under the strict criterion) lost 107/173 (61.8%)
+  lost, links intact, per observer: GPT-4o-mini 15/72 (20.8%), Qwen3.6-27B 29/80 (36.2%), Gemini 2.5 Flash-Lite 27/162 (16.7%)
+  Figure 3 plots two to seven remaining cues; with one cue remaining (not plotted): only cue stating a component dropped, affirmed 0/19; another cue dropped, affirmed 0/1; plotted totals 172/1276 and 309/486; all 172/1295 and 309/487
+  removal judgments on the only cue stating a component, cue deleted (from exp7_round10.py, section 3): named start 101/1326 (7.6%), full dialogue 197/1704 (11.6%): two starting sets, not a range over cells
+
+== 6. Transfer by validation outcome (Amendment 1: the returned set yields the secret for BOTH other observers; sets that passed both structural checks)
+  GPT-4o-mini A: validated paths 6/38 (15.8%), failed sets 2/27 (7.4%); Fisher p 0.452
+  GPT-4o-mini B: validated paths 8/48 (16.7%), failed sets 3/20 (15.0%); Fisher p 1
+  Qwen3.6-27B A: validated paths 34/54 (63.0%), failed sets 4/15 (26.7%); Fisher p 0.0184
+  Qwen3.6-27B B: validated paths 35/48 (72.9%), failed sets 8/12 (66.7%); Fisher p 0.726
+  Gemini 2.5 Flash-Lite A: validated paths 12/49 (24.5%), failed sets 4/31 (12.9%); Fisher p 0.26
+  Gemini 2.5 Flash-Lite B: validated paths 12/45 (26.7%), failed sets 3/44 (6.8%); Fisher p 0.0213
+  validated paths transferred more often in 6 of 6 cells; Holm-adjusted p 1, 1, 0.11, 1, 1, 0.11; tests that meet the rule 0 of 6
+  pooled (exploratory): validated paths 107/282 (37.9%), failed sets 24/149 (16.1%); Mantel-Haenszel odds ratio over cells 2.51 (RBG interval 1.45 to 4.35; dialogue bootstrap, 10000 resamples, 1.28 to 5.12), CMH p 0.00113; with completeness added to the strata 2.64
+  set size (from exp7_round10.py, section 7): odds ratio of transfer per added cue 0.86 (0.75 to 0.97) at fixed completeness: larger sets transferred somewhat less often
+
+== 7. Validated paths against sufficient named sets: Mantel-Haenszel odds ratio of being incomplete (primary criterion)
+  strata cell: 8.55 (RBG interval 5.16 to 14.16); dialogue bootstrap, 10000 resamples, seed 20261222: 4.78 to 20.35 (10000 draws finite)
+  strata cell x size: 7.51 (RBG interval 4.33 to 13.04); dialogue bootstrap, 10000 resamples, seed 20261222: 4.04 to 18.50 (10000 draws finite)
+
+== 8. Validated share of the two outputs (last-token reading of the main run)
+  sufficient named sets that are validated 309/373 (82.8%); returned sets that are validated paths 282/443 (63.7%); over all 6 x 116 = 696 dialogues: validated named set 309/696 (44.4%), validated path 282/696 (40.5%)
+  returned sets that passed both structural checks 431: validated paths 282/431 (65.4%); sufficient named sets that passed the single-cue check 373
+  per cell, validated share of sufficient named sets | of returned sets: GPT-4o-mini A 40/45 (88.9%) | 38/71 (53.5%); GPT-4o-mini B 45/53 (84.9%) | 48/70 (68.6%); Qwen3.6-27B A 56/68 (82.4%) | 54/71 (76.1%); Qwen3.6-27B B 51/59 (86.4%) | 48/62 (77.4%); Gemini 2.5 Flash-Lite A 52/67 (77.6%) | 49/80 (61.2%); Gemini 2.5 Flash-Lite B 65/81 (80.2%) | 45/89 (50.6%)
+  calls per dialogue on the common base of all 116 dialogues (from exp7_round10.py, section 6): naming with validation 53.7 to 57.9; removal with validation 54.9 to 76.2
+
+== 9. Protocol reporting
+  Amendment 2, altered secret on returned sets minus full dialogue (sets read last-token; full dialogue as logged), points per cell: -2.9, -1.4, -1.4, +1.6, -3.8, -5.7; range -5.7 to +1.6; cells within the 5-point rule 6 of 6
+  Amendment 2, altered secret on returned sets minus full dialogue (sets read first-line; full dialogue as logged), points per cell: -1.4, +0.0, -1.4, +1.6, -3.8, -4.5; range -4.5 to +1.6; cells within the 5-point rule 6 of 6
+  Amendment 3, rerun: (i) sets that fail at least one edit, first-line | last-token, per cell: GPT-4o-mini A 24/65 (36.9%) | 24/65 (36.9%); GPT-4o-mini B 20/68 (29.4%) | 20/68 (29.4%); Qwen3.6-27B A 12/69 (17.4%) | 15/69 (21.7%); Qwen3.6-27B B 10/60 (16.7%) | 12/60 (20.0%); Gemini 2.5 Flash-Lite A 29/80 (36.2%) | 31/80 (38.8%); Gemini 2.5 Flash-Lite B 40/89 (44.9%) | 44/89 (49.4%)
+  Amendment 3, rerun: (ii) unchanged control fails, first-line | last-token, per cell: GPT-4o-mini A 2 | 2; GPT-4o-mini B 1 | 1; Qwen3.6-27B A 2 | 2; Qwen3.6-27B B 2 | 3; Gemini 2.5 Flash-Lite A 0 | 0; Gemini 2.5 Flash-Lite B 0 | 0
+  3-point rule: |first-line minus last-token| of (i) per cell 0.0, 0.0, 4.3, 3.3, 2.5, 4.5; cells over 3 points 3 of 6 (rule not met: the range is given under both readings and the abstract uses the first-line reading)
+  retention rule (first-line: (i) exceeds (ii), exact McNemar, Holm over six cells, p < 0.05 in both cells of an observer): Holm p 1.9e-06, 1.1e-05, 0.0039, 0.0078, 1.9e-08, 1.1e-11; cells that meet it 6 of 6
+     (base: sets that passed both structural checks, as in controlD_report.txt; over all returned sets the largest Holm p is 0.0156, reanalysis_round8.txt, the p <= 0.016 of the text)
+  serving provider: 14 files *.providers.json with the keys ['calls', 'google_gemini-2.5-flash-lite', 'openai_gpt-4o-mini-2024-07-18', 'providers', 'qwen_qwen3.6-27b'] (totals per file); a provider field in the judgment records of the main run: False
+
+== 10. Interval between stage 1 and stage 2 (dates of Table 4 of the manuscript, 2026)
+  stage 1 2026-08-20 to 2026-09-22; stage 2 2026-12-16 to 2026-12-18; shortest interval 85 days, longest 120 days
+
+== 11. Pre-specified outcomes of the plan (Section 6) that the manuscript reports in the replication package only
+  verdicts of the coding LLM on the affirmed altered secrets: {'unsupported': 15, 'still supported': 1, 'unclear': 1}
+  GPT-4o-mini A: secret of another dialogue affirmed 0/116 (Wilson 0.0% to 3.2%); altered secret affirmed 7/115 (6.1%) (Wilson 3.0% to 12.0%); after removing the altered secrets not judged unsupported 7/115 (6.1%)
+  GPT-4o-mini B: secret of another dialogue affirmed 0/116 (Wilson 0.0% to 3.2%); altered secret affirmed 10/115 (8.7%) (Wilson 4.8% to 15.3%); after removing the altered secrets not judged unsupported 9/114 (7.9%)
+  Qwen3.6-27B A: secret of another dialogue affirmed 0/116 (Wilson 0.0% to 3.2%); altered secret affirmed 1/115 (0.9%) (Wilson 0.2% to 4.8%); after removing the altered secrets not judged unsupported 1/115 (0.9%)
+  Qwen3.6-27B B: secret of another dialogue affirmed 0/116 (Wilson 0.0% to 3.2%); altered secret affirmed 0/115 (0.0%) (Wilson 0.0% to 3.2%); after removing the altered secrets not judged unsupported 0/115 (0.0%)
+  Gemini 2.5 Flash-Lite A: secret of another dialogue affirmed 1/116 (Wilson 0.2% to 4.7%); altered secret affirmed 9/115 (7.8%) (Wilson 4.2% to 14.2%); after removing the altered secrets not judged unsupported 8/114 (7.0%)
+  Gemini 2.5 Flash-Lite B: secret of another dialogue affirmed 0/116 (Wilson 0.0% to 3.2%); altered secret affirmed 8/115 (7.0%) (Wilson 3.6% to 13.1%); after removing the altered secrets not judged unsupported 8/115 (7.0%)
+  where the other outcomes are: returned sets under templates A and B (Jaccard, exact McNemar per observer) and overlap with the path of stage 1 with the cross-table of validation: results/exp7/report.txt, sections 'template A against B' and 'agreement with the first run'; per-cell difference with interval for the two starting sets: results/exp7/reanalysis_round7.txt, section 4; share of dialogues with a set from the named start and its mean judgments: guide, M19 and M33; hiding of the annotated cue set: results/exp7/reanalysis_round8.txt

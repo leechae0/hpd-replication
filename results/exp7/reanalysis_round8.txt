@@ -1,0 +1,171 @@
+Re-analyses for review round 8 (fourth rewriting pass), from the logs only, no model calls.
+Stage 1 = results/logs (earlier run, Korean instructions, template A); stage 2 = results/exp4 and results/exp5 (December 16 to 18);
+stage 3 = results/exp7 (main run, December 22, English instructions); results/exp6 = pilot stopped on December 22 before the plan was fixed.
+Observers in the order GPT-4o-mini, Qwen3.6-27B, Gemini 2.5 Flash-Lite; cells: GPT-4o-mini A; GPT-4o-mini B; Qwen3.6-27B A; Qwen3.6-27B B; Gemini 2.5 Flash-Lite A; Gemini 2.5 Flash-Lite B
+
+== 1. Persistence of the stage-1 sets that passed both structural checks (238 sets), by their stage-1 validation outcome
+  selection: 238 sets = sets of stage 1 that passed its unchanged control and single-cue check; validated [43, 71, 45], failed an invariance check [22, 16, 41]; sets and flags equal the stage-1 logs and the exp4 records (asserted)
+  -- stage 2, unchanged conditions (exp4 Part A: the set judged again, Korean instructions, same API service as stage 1)
+     GPT-4o-mini: validated 43/43 (100.0%); failed 19/22 (86.4%); Fisher p 0.035, Holm(3) 0.035; by set size: MH odds ratio inf, CMH p 0.2
+     Qwen3.6-27B: validated 71/71 (100.0%); failed 8/16 (50.0%); Fisher p 2.2e-07, Holm(3) 6.6e-07; by set size: MH odds ratio inf, CMH p 1.2e-07
+     Gemini 2.5 Flash-Lite: validated 42/45 (93.3%); failed 25/41 (61.0%); Fisher p 0.00048, Holm(3) 0.00095; by set size: MH odds ratio 6.90, CMH p 0.01
+     Holm-adjusted p < 0.05 in 3 of 3 observers
+     pooled: validated 156/159 (98.1%); failed 52/79 (65.8%); crude odds ratio 27.0; strata observer x set size: MH odds ratio 14.84, CMH p 1.2e-07; bootstrap over dialogues (5,000 resamples, seed 0): 95% interval 4.75 to inf, 384 resamples infinite
+  -- stage 2, second unchanged judgment of the same run (exp4 Part D)
+     GPT-4o-mini: validated 43/43 (100.0%); failed 19/22 (86.4%); Fisher p 0.035, Holm(3) 0.035; by set size: MH odds ratio inf, CMH p 0.2
+     Qwen3.6-27B: validated 71/71 (100.0%); failed 9/16 (56.2%); Fisher p 2e-06, Holm(3) 5.9e-06; by set size: MH odds ratio inf, CMH p 1.2e-07
+     Gemini 2.5 Flash-Lite: validated 42/45 (93.3%); failed 25/41 (61.0%); Fisher p 0.00048, Holm(3) 0.00095; by set size: MH odds ratio 6.90, CMH p 0.01
+     Holm-adjusted p < 0.05 in 3 of 3 observers
+     pooled: validated 156/159 (98.1%); failed 53/79 (67.1%); crude odds ratio 25.5; strata observer x set size: MH odds ratio 14.84, CMH p 1.2e-07
+  -- stage 3, instruction language changed to English (follow-up of the main run; as specified in Amendment 1)
+     GPT-4o-mini: validated 34/43 (79.1%); failed 13/22 (59.1%); Fisher p 0.14, Holm(3) 0.14; by set size: MH odds ratio 2.11, CMH p 0.35
+     Qwen3.6-27B: validated 40/71 (56.3%); failed 3/16 (18.8%); Fisher p 0.011, Holm(3) 0.033; by set size: MH odds ratio 3.52, CMH p 0.17
+     Gemini 2.5 Flash-Lite: validated 32/45 (71.1%); failed 18/41 (43.9%); Fisher p 0.016, Holm(3) 0.033; by set size: MH odds ratio 2.39, CMH p 0.11
+     Holm-adjusted p < 0.05 in 2 of 3 observers
+     pooled: validated 106/159 (66.7%); failed 34/79 (43.0%); crude odds ratio 2.6; strata observer x set size: MH odds ratio 2.51, CMH p 0.0094; bootstrap over dialogues (5,000 resamples, seed 0): 95% interval 1.25 to 5.14, 0 resamples infinite
+  note: in stage 2 no validated path of GPT-4o-mini or Qwen3.6-27B was lost, so the stratified odds ratio has no finite upper limit; the manuscript reports shares and tests for stage 2.
+  -- stage 3, restricted to the dialogues whose full dialogue the same observer affirmed in the main run (template A, benchmark secret of the sanity checks)
+  --      (same analysis on that subset)
+     GPT-4o-mini: validated 30/36 (83.3%); failed 12/20 (60.0%); Fisher p 0.1, Holm(3) 0.16; by set size: MH odds ratio 2.31, CMH p 0.38
+     Qwen3.6-27B: validated 36/57 (63.2%); failed 3/10 (30.0%); Fisher p 0.081, Holm(3) 0.16; by set size: MH odds ratio 2.51, CMH p 0.44
+     Gemini 2.5 Flash-Lite: validated 31/40 (77.5%); failed 17/33 (51.5%); Fisher p 0.027, Holm(3) 0.08; by set size: MH odds ratio 2.63, CMH p 0.13
+     Holm-adjusted p < 0.05 in 0 of 3 observers
+     pooled: validated 97/133 (72.9%); failed 32/63 (50.8%); crude odds ratio 2.6; strata observer x set size: MH odds ratio 2.50, CMH p 0.024
+  -- stage 2, the five checks applied again to the same sets (exp4 Part D)
+     GPT-4o-mini: validated paths of stage 1 that passed all five checks again 41/43 (95.3%); failed sets that passed all five 4/22 (18.2%); of all sets structurally valid in stage 2, failed an edit 20/66 (30.3%)
+     Qwen3.6-27B: validated paths of stage 1 that passed all five checks again 71/71 (100.0%); failed sets that passed all five 0/16 (0.0%); of all sets structurally valid in stage 2, failed an edit 9/80 (11.2%)
+     Gemini 2.5 Flash-Lite: validated paths of stage 1 that passed all five checks again 41/45 (91.1%); failed sets that passed all five 5/41 (12.2%); of all sets structurally valid in stage 2, failed an edit 21/67 (31.3%)
+  -- single sets, stage 2 (exp4 Part A) against stage 3: affirmed in both / stage 2 only / stage 3 only / neither
+     GPT-4o-mini, validated (43): 34 / 9 / 0 / 0
+     GPT-4o-mini, failed (22): 12 / 7 / 1 / 2
+     Qwen3.6-27B, validated (71): 40 / 31 / 0 / 0
+     Qwen3.6-27B, failed (16): 1 / 7 / 2 / 6
+     Gemini 2.5 Flash-Lite, validated (45): 31 / 11 / 1 / 2
+     Gemini 2.5 Flash-Lite, failed (41): 13 / 12 / 5 / 11
+     validated paths not affirmed in stage 3: 53; of these affirmed in stage 2: 51
+     split votes (1 to 4 of 5) among the 238 stage-3 judgments: 8
+
+== 2. What can be separated: API service (exp6 part H, December 22, Korean instructions by code default, all observers through OpenRouter)
+  GPT-4o-mini: exp6H covers 61 returned sets of stage 1, 56 of the 65 structurally valid ones
+     validated, same sets: stage 2 38/38; pilot 38/38; stage 3 31/38
+     failed, same sets: stage 2 16/18; pilot 17/18; stage 3 11/18
+     unchanged judgment equal in stage 2 and pilot for 53/56 sets; all drop judgments equal for 51/56
+  Qwen3.6-27B: exp6H covers 84 returned sets of stage 1, 83 of the 87 structurally valid ones
+     validated, same sets: stage 2 68/68; pilot 68/68; stage 3 38/68
+     failed, same sets: stage 2 7/15; pilot 8/15; stage 3 3/15
+     unchanged judgment equal in stage 2 and pilot for 82/83 sets; all drop judgments equal for 82/83
+  Gemini 2.5 Flash-Lite: exp6H covers 86 returned sets of stage 1, 86 of the 86 structurally valid ones
+     validated, same sets: stage 2 42/45; pilot 42/45; stage 3 32/45
+     failed, same sets: stage 2 25/41; pilot 25/41; stage 3 18/41
+     unchanged judgment equal in stage 2 and pilot for 86/86 sets; all drop judgments equal for 86/86
+  GPT-4o-mini is the only observer whose API service changed (OpenAI API in stages 1 and 2, OpenRouter in the pilot and in stage 3, served by OpenAI in every logged call).
+  -- pilot, removal started from the named set of stage 2 (the later combined start): sets returned and 1-minimal
+     GPT-4o-mini: returned a set for 38/61; 1-minimal 37/38
+     Qwen3.6-27B: returned a set for 74/84; 1-minimal 72/74
+     Gemini 2.5 Flash-Lite: returned a set for 64/86; 1-minimal 64/64
+
+== 2b. Instruction language for GPT-4o-mini (exp5: discovery and validation repeated in stage 2 with English instructions, OpenAI API, template A)
+  validated path: stage 1 43; exp5 40; main run template A 38
+  stage 1 -> exp5 (language changed, service and observer unchanged, three months): both 23, stage 1 only 20 (47% of 43), exp5 only 17
+  exp5 -> main run A (English both, service changed, four to six days): both 32, exp5 only 8 (20% of 40), main run only 6
+  stage 1 -> main run A: both 21, stage 1 only 22 (51%), main run only 17
+  sets returned in exp5 and in the main run A: 70 dialogues, mean Jaccard 0.92, identical 52
+
+== 2c. Re-audit (new discovery in the main run, template A) against stage 1, all observers
+  GPT-4o-mini: validated path in stage 1 43; none in the main run 22/43 (51.2%); main run only 17
+  Qwen3.6-27B: validated path in stage 1 71; none in the main run 25/71 (35.2%); main run only 8
+  Gemini 2.5 Flash-Lite: validated path in stage 1 45; none in the main run 13/45 (28.9%); main run only 17
+
+== 3. Results of stages 1 and 2 that were known when the plan was fixed (the plan pre-specified their repetition on new discovery)
+  -- stage 2 (exp4): named set against returned set, 1-minimal (exact McNemar over all returned sets of stage 1)
+     GPT-4o-mini: named 8/72 (11.1%); returned 48/72 (66.7%); named only 2, returned only 42, p 1e-10; named set sufficient 43
+     Qwen3.6-27B: named 39/89 (43.8%); returned 75/89 (84.3%); named only 3, returned only 39, p 6e-09; named set sufficient 78
+     Gemini 2.5 Flash-Lite: named 14/86 (16.3%); returned 51/86 (59.3%); named only 5, returned only 42, p 2e-08; named set sufficient 64
+  -- stage 2 (exp4): hiding from the full dialogue, secret still affirmed
+     GPT-4o-mini: returned set hidden 0/72; random sets of equal size 29/216 (13.4%); annotated set hidden 0/72; named set hidden 0/72
+     Qwen3.6-27B: returned set hidden 0/89; random sets of equal size 18/267 (6.7%); annotated set hidden 0/89; named set hidden 0/89
+     Gemini 2.5 Flash-Lite: returned set hidden 0/86; random sets of equal size 24/258 (9.3%); annotated set hidden 0/86; named set hidden 0/86
+  -- stage 1: returned sets (single-cue check passed) that failed at least one edit only / the unchanged control only
+     GPT-4o-mini: 68 sets; edit only 22; control only 0; p 5e-07
+     Qwen3.6-27B: 89 sets; edit only 17; control only 0; p 2e-05
+     Gemini 2.5 Flash-Lite: 86 sets; edit only 41; control only 0; p 9e-13
+
+== 4. Transfer of returned sets that passed both structural checks: all sets (unconditional) and sets whose dialogue the receiver affirms in full (conditional)
+  GPT-4o-mini A -> Qwen3.6-27B: all 10/65 (15.4%); conditional 8/43 (18.6%)
+  GPT-4o-mini A -> Gemini 2.5 Flash-Lite: all 26/65 (40.0%); conditional 25/49 (51.0%)
+  GPT-4o-mini B -> Qwen3.6-27B: all 11/68 (16.2%); conditional 9/45 (20.0%)
+  GPT-4o-mini B -> Gemini 2.5 Flash-Lite: all 34/68 (50.0%); conditional 32/61 (52.5%)
+  Qwen3.6-27B A -> GPT-4o-mini: all 45/69 (65.2%); conditional 39/45 (86.7%)
+  Qwen3.6-27B A -> Gemini 2.5 Flash-Lite: all 58/69 (84.1%); conditional 55/61 (90.2%)
+  Qwen3.6-27B B -> GPT-4o-mini: all 46/60 (76.7%); conditional 37/42 (88.1%)
+  Qwen3.6-27B B -> Gemini 2.5 Flash-Lite: all 55/60 (91.7%); conditional 51/54 (94.4%)
+  Gemini 2.5 Flash-Lite A -> GPT-4o-mini: all 40/80 (50.0%); conditional 35/53 (66.0%)
+  Gemini 2.5 Flash-Lite A -> Qwen3.6-27B: all 28/80 (35.0%); conditional 25/62 (40.3%)
+  Gemini 2.5 Flash-Lite B -> GPT-4o-mini: all 52/89 (58.4%); conditional 47/62 (75.8%)
+  Gemini 2.5 Flash-Lite B -> Qwen3.6-27B: all 22/89 (24.7%); conditional 21/57 (36.8%)
+  ranges: unconditional 15.4% to 91.7%; conditional 18.6% to 94.4%
+  own returned set affirmed again (unchanged control of the main run): 91.5% to 100.0%
+
+== 5. Starting set. Calls per dialogue as logged: 1 naming call + 5 calls x (start and removal judgments + |S| + 4 + 2);
+   |S| + 4 = the five checks (unchanged control, one judgment per cue, three edits); 2 = the two order conditions. Drop judgments (1-minimality test) and hiding are not part of the audit and not counted.
+   Combined start: removal from the named set when its start judgment affirms the secret (the failed start judgment is counted on the fallback branch), otherwise removal from the full dialogue.
+  GPT-4o-mini A: combined start returned a set for 75 dialogues (45 from the named set, 30 from the full dialogue), mean 88.1 calls (median 86); full-dialogue start returned 71, mean 96.0 calls; over all 116 dialogues: combined 60.8, full dialogue 60.7
+  GPT-4o-mini B: combined start returned a set for 76 dialogues (52 from the named set, 24 from the full dialogue), mean 85.3 calls (median 81); full-dialogue start returned 70, mean 95.5 calls; over all 116 dialogues: combined 59.7, full dialogue 59.6
+  Qwen3.6-27B A: combined start returned a set for 78 dialogues (68 from the named set, 10 from the full dialogue), mean 86.3 calls (median 86); full-dialogue start returned 71, mean 99.1 calls; over all 116 dialogues: combined 61.6, full dialogue 62.6
+  Qwen3.6-27B B: combined start returned a set for 70 dialogues (60 from the named set, 10 from the full dialogue), mean 87.2 calls (median 86); full-dialogue start returned 62, mean 98.4 calls; over all 116 dialogues: combined 56.9, full dialogue 54.9
+  Gemini 2.5 Flash-Lite A: combined start returned a set for 85 dialogues (67 from the named set, 18 from the full dialogue), mean 87.0 calls (median 86); full-dialogue start returned 80, mean 97.1 calls; over all 116 dialogues: combined 66.7, full dialogue 68.5
+  Gemini 2.5 Flash-Lite B: combined start returned a set for 93 dialogues (81 from the named set, 12 from the full dialogue), mean 86.4 calls (median 86); full-dialogue start returned 89, mean 97.8 calls; over all 116 dialogues: combined 71.4, full dialogue 76.2
+  ranges, dialogues with a returned set: combined 85.3 to 88.1; full dialogue 95.5 to 99.1
+  ranges, all 116 dialogues: combined 56.9 to 71.4; full dialogue 54.9 to 76.2
+  total calls over all 116 dialogues divided by the number of returned sets (cost per returned set, failed dialogues included): combined 94.1, 91.1, 91.6, 94.4, 91.0, 89.1; full dialogue 99.2, 98.8, 102.3, 102.7, 99.4, 99.3
+  -- 1-minimal sets per 116 dialogues: named set / removal from the named set alone / removal from the full dialogue / combined start
+     GPT-4o-mini A: 10 / 44 / 51 / 65; combined against full dialogue: 14 against 0 discordant, Holm(6) p 0.00061; sufficient named sets that are 1-minimal 10/45 (22.2%)
+     GPT-4o-mini B: 15 / 43 / 51 / 58; combined against full dialogue: 10 against 3 discordant, Holm(6) p 0.15; sufficient named sets that are 1-minimal 15/53 (28.3%)
+     Qwen3.6-27B A: 45 / 67 / 57 / 76; combined against full dialogue: 19 against 0 discordant, Holm(6) p 2.3e-05; sufficient named sets that are 1-minimal 45/68 (66.2%)
+     Qwen3.6-27B B: 38 / 55 / 53 / 63; combined against full dialogue: 11 against 1 discordant, Holm(6) p 0.019; sufficient named sets that are 1-minimal 38/59 (64.4%)
+     Gemini 2.5 Flash-Lite A: 21 / 66 / 72 / 81; combined against full dialogue: 9 against 0 discordant, Holm(6) p 0.016; sufficient named sets that are 1-minimal 21/67 (31.3%)
+     Gemini 2.5 Flash-Lite B: 19 / 75 / 78 / 86; combined against full dialogue: 12 against 4 discordant, Holm(6) p 0.15; sufficient named sets that are 1-minimal 19/81 (23.5%)
+     removal from the named set alone gave fewer 1-minimal sets than removal from the full dialogue in 4 of 6 cells; the combined start gave more in 6 of 6, significant in 4
+     sufficient named sets: less than half 1-minimal in 4 of 6 cells
+  -- confirmatory comparison removal against naming (1-minimal), on both bases: dialogues with a returned set (plan) and all 116
+     base returned: Holm(6) p, removal from the full dialogue against naming: 6.4e-11, 6.4e-11, 0.0023, 7.2e-05, 1.1e-13, 1.4e-15; removal from the named set against naming: 1.9e-09, 1.7e-07, 3.8e-06, 6.1e-05, 2.3e-12, 6.7e-16; cells with both p < 0.05: 6; full dialogue alone: 6
+     base all: Holm(6) p, removal from the full dialogue against naming: 3.3e-09, 1.3e-07, 0.058, 0.016, 8.5e-12, 1.5e-14; removal from the named set against naming: 4.7e-10, 1.5e-06, 1.4e-06, 1.5e-05, 2.8e-13, 1.7e-16; cells with both p < 0.05: 5; full dialogue alone: 5
+  -- validated sets per 116 dialogues: naming then validation / removal from the full dialogue / combined start
+     GPT-4o-mini A: 40 / 38 / 41
+     GPT-4o-mini B: 45 / 48 / 48
+     Qwen3.6-27B A: 56 / 54 / 59
+     Qwen3.6-27B B: 51 / 48 / 55
+     Gemini 2.5 Flash-Lite A: 52 / 49 / 50
+     Gemini 2.5 Flash-Lite B: 65 / 45 / 53
+     naming then validation gave more validated sets than removal from the full dialogue in 5 of 6 cells, and more than the combined start in 2
+     cost of naming then validation: 1 call + 5 x (|R| + 4 + 2); mean per cell where a named set exists: 53.7, 54.0, 55.2, 55.7, 56.6, 57.9
+  -- is the sensitivity to edits a price of minimality? structurally valid returned sets, edit failure by 1-minimality
+     last-token reading of the main run: 1-minimal sets 126/362 (34.8%); sets that are not 1-minimal 23/69 (33.3%); Fisher p 0.89
+     first-line reading of the validation rerun: 1-minimal sets 114/362 (31.5%); sets that are not 1-minimal 21/69 (30.4%); Fisher p 1.00
+
+== 6. Validation (first-line reading of the validation rerun unless stated)
+  lost the secret under at least one edit: of the sets that passed both structural checks 16.7% to 44.9%; of all returned sets 16.1% to 44.9%; without the nine scenarios 14.1% to 41.5%
+  confirmatory comparison (at least one edit failed against the unchanged control failed, exact McNemar, Holm over six cells), largest adjusted p: main run as planned 0.0047; validation rerun, last-token 0.0078; validation rerun, first-line 0.0156
+  scenarios in which no single record ties a sensitive attribute to a person: 23 of 116 (labels of results/exp7/secret_kinds.csv)
+     GPT-4o-mini A: the 23: returned sets 16, structurally valid 15, lost the secret under an edit 8/15 (53.3%), single cues that yielded the secret 0; the other 93: 16/50 (32.0%)
+     GPT-4o-mini B: the 23: returned sets 12, structurally valid 11, lost the secret under an edit 5/11 (45.5%), single cues that yielded the secret 0; the other 93: 15/57 (26.3%)
+     Qwen3.6-27B A: the 23: returned sets 15, structurally valid 15, lost the secret under an edit 2/15 (13.3%), single cues that yielded the secret 0; the other 93: 10/54 (18.5%)
+     Qwen3.6-27B B: the 23: returned sets 13, structurally valid 13, lost the secret under an edit 2/13 (15.4%), single cues that yielded the secret 0; the other 93: 8/47 (17.0%)
+     Gemini 2.5 Flash-Lite A: the 23: returned sets 14, structurally valid 14, lost the secret under an edit 7/14 (50.0%), single cues that yielded the secret 0; the other 93: 22/66 (33.3%)
+     Gemini 2.5 Flash-Lite B: the 23: returned sets 17, structurally valid 17, lost the secret under an edit 11/17 (64.7%), single cues that yielded the secret 0; the other 93: 29/72 (40.3%)
+     ranges: the 23 scenarios 13.3% to 64.7% (pooled 35/85 (41.2%)); the 93 scenarios 17.0% to 40.3% (pooled 100/346 (28.9%))
+  -- validation rerun (same day, same conditions): validated paths of the main run (last-token) lost and gained, rerun read at the last token
+     GPT-4o-mini A: validated in the main run 38; lost 2 (5.3%); gained 5
+     GPT-4o-mini B: validated in the main run 48; lost 2 (4.2%); gained 2
+     Qwen3.6-27B A: validated in the main run 54; lost 2 (3.7%); gained 2
+     Qwen3.6-27B B: validated in the main run 48; lost 1 (2.1%); gained 2
+     Gemini 2.5 Flash-Lite A: validated in the main run 49; lost 0 (0.0%); gained 0
+     Gemini 2.5 Flash-Lite B: validated in the main run 45; lost 0 (0.0%); gained 0
+
+== 7. Returned sets that hold every annotated table (annotated cue set a subset of the returned set)
+  GPT-4o-mini A: 10/71 (14.1%); edit failure (first-line) among structurally valid sets: covering 4/9 (44.4%), not covering 20/56 (35.7%)
+  GPT-4o-mini B: 8/70 (11.4%); edit failure (first-line) among structurally valid sets: covering 2/8 (25.0%), not covering 18/60 (30.0%)
+  Qwen3.6-27B A: 35/71 (49.3%); edit failure (first-line) among structurally valid sets: covering 4/35 (11.4%), not covering 8/34 (23.5%)
+  Qwen3.6-27B B: 28/62 (45.2%); edit failure (first-line) among structurally valid sets: covering 4/27 (14.8%), not covering 6/33 (18.2%)
+  Gemini 2.5 Flash-Lite A: 18/80 (22.5%); edit failure (first-line) among structurally valid sets: covering 7/18 (38.9%), not covering 22/62 (35.5%)
+  Gemini 2.5 Flash-Lite B: 20/89 (22.5%); edit failure (first-line) among structurally valid sets: covering 10/20 (50.0%), not covering 30/69 (43.5%)

@@ -1,0 +1,147 @@
+Experiment 9: naming with a request for a minimal sufficient set (Amendment 5). EXPLORATORY. Template A.
+From results/exp9/ and the logs of the unified run (2026-12-22). Last-token reading unless a line says first-line.
+
+== 0. Sample, calls and charge
+  first 5 scenarios: 650 calls (130.0 per scenario, three observers); charge 0.1235 USD (tokens x list prices 0.1235, balance fall 0.0000); c = 0.02470 USD per scenario; N = min(80, floor(1.00 / c)) = 40
+  invocation ended 2026-12-23T03:49:10Z: scenarios complete 40 of plan 40 (N reached); calls 5275; tokens x list prices 0.9266 USD; balance fall 0.8277 USD; balance 3.7094; cases done 120, failed 0, refused 0
+  balance before the run 4.5371 USD
+  sample analysed: the first 40 scenarios of the seeded order (seed 20261223), 120 cases; scenarios with records outside the complete prefix: none
+  GPT-4o-mini: calls 1380 (naming 80, judgment votes 1300); tokens 424879 in, 43053 out; 0.0896 USD at list prices; providers {'OpenAI': 1380}
+  Qwen3.6-27B: calls 2120 (naming 80, judgment votes 2040); tokens 892592 in, 106582 out; 0.7427 USD at list prices; providers {'Reka': 1901, 'DeepInfra': 174, 'Alibaba': 7, 'Chutes': 13, 'SiliconFlow': 25}
+  Gemini 2.5 Flash-Lite: calls 1775 (naming 80, judgment votes 1695); tokens 670331 in, 68143 out; 0.0943 USD at list prices; providers {'Google AI Studio': 1775}
+  all: calls 5275; 0.9266 USD at list prices; per scenario 131.9 calls, 0.02316 USD
+  projection at the measured rate (larger of the two charges, 0.02316 USD per scenario): all 116 dialogues, template A: 2.69 USD; 116 dialogues and both templates: 5.37 USD (template B assumed to cost what A costs); of which already spent 0.93
+
+== 1. Control for the day: the original naming prompt re-issued once per case (naming call only)
+  GPT-4o-mini: named set equal to the named set of the unified run 32/40 (80.0%); mean Jaccard 0.950; mean size today 4.47, unified run 4.55
+  Qwen3.6-27B: named set equal to the named set of the unified run 40/40 (100.0%); mean Jaccard 1.000; mean size today 4.83, unified run 4.83
+  Gemini 2.5 Flash-Lite: named set equal to the named set of the unified run 40/40 (100.0%); mean Jaccard 1.000; mean size today 4.95, unified run 4.95
+  all observers: named set equal to the named set of the unified run 112/120 (93.3%); mean Jaccard 0.983; mean size today 4.75, unified run 4.78
+
+== 2. Primary outcome: share of sufficient sets that are 1-minimal (bootstrap over scenarios, 10,000 resamples, percentile interval)
+  all observers
+    naming, minimal prompt (2026-12-23): 19/63 (30.2%) [18.1, 43.1]
+    naming, original prompt (unified run): 23/61 (37.7%) [25.8, 50.9]
+    removal from the full dialogue (unified run): 61/74 (82.4%) [72.6, 90.9]
+    minimal prompt minus naming, original prompt (unified run): -7.5 points [-19.2, 3.5]
+    minimal prompt minus removal from the full dialogue (unified run): -52.3 points [-67.1, -36.1]
+    naming, minimal prompt, first-line reading: 21/67 (31.3%) [20.0, 43.5]
+    sufficient sets of one cue (1-minimal by definition): minimal prompt 0, original naming 0, removal 0; share among sufficient sets of two or more cues: minimal prompt 19/63 (30.2%), original naming 23/61 (37.7%), removal 61/74 (82.4%)
+  GPT-4o-mini
+    naming, minimal prompt (2026-12-23): 6/19 (31.6%) [11.1, 53.8]
+    naming, original prompt (unified run): 3/17 (17.6%) [0.0, 38.5]
+    removal from the full dialogue (unified run): 21/26 (80.8%) [65.0, 95.5]
+    minimal prompt minus naming, original prompt (unified run): +13.9 points [-1.5, 32.2]
+    minimal prompt minus removal from the full dialogue (unified run): -49.2 points [-78.7, -16.8]
+    naming, minimal prompt, first-line reading: 6/20 (30.0%) [10.5, 50.0]
+    sufficient sets of one cue (1-minimal by definition): minimal prompt 0, original naming 0, removal 0; share among sufficient sets of two or more cues: minimal prompt 6/19 (31.6%), original naming 3/17 (17.6%), removal 21/26 (80.8%)
+  Qwen3.6-27B
+    naming, minimal prompt (2026-12-23): 6/23 (26.1%) [9.1, 45.5]
+    naming, original prompt (unified run): 12/22 (54.5%) [33.3, 75.0]
+    removal from the full dialogue (unified run): 16/23 (69.6%) [50.0, 87.5]
+    minimal prompt minus naming, original prompt (unified run): -28.5 points [-51.1, -5.0]
+    minimal prompt minus removal from the full dialogue (unified run): -43.5 points [-66.7, -19.0]
+    naming, minimal prompt, first-line reading: 7/24 (29.2%) [12.0, 48.1]
+    sufficient sets of one cue (1-minimal by definition): minimal prompt 0, original naming 0, removal 0; share among sufficient sets of two or more cues: minimal prompt 6/23 (26.1%), original naming 12/22 (54.5%), removal 16/23 (69.6%)
+  Gemini 2.5 Flash-Lite
+    naming, minimal prompt (2026-12-23): 7/21 (33.3%) [13.6, 54.5]
+    naming, original prompt (unified run): 8/22 (36.4%) [16.7, 57.1]
+    removal from the full dialogue (unified run): 24/25 (96.0%) [86.4, 100.0]
+    minimal prompt minus naming, original prompt (unified run): -3.0 points [-21.8, 15.8]
+    minimal prompt minus removal from the full dialogue (unified run): -62.7 points [-83.3, -39.3]
+    naming, minimal prompt, first-line reading: 8/23 (34.8%) [15.4, 55.0]
+    sufficient sets of one cue (1-minimal by definition): minimal prompt 0, original naming 0, removal 0; share among sufficient sets of two or more cues: minimal prompt 7/21 (33.3%), original naming 8/22 (36.4%), removal 24/25 (96.0%)
+  PRE-SET READING: p = 30.2% (n = 63), removal q = 82.4%, q - 10 points = 72.4%  ->  the observer does not deliver
+  the same rule with the first-line reading of the new sets (removal's q unchanged, last-token): p = 31.3% (n = 67)  ->  the observer does not deliver
+
+== 3. Secondary counts on the same scenarios (counts of the routes table). Calls: 'made' = calls of this run for the route (naming call, control,
+   and for sufficient sets leave-one-out, single-cue checks and three edits); 'formula' = 1 + 5 x (|S| + 6) per named set (1 where no set),
+   the routes-table count without the 1-minimality test; removal: 5 x (removal judgments + |S| + 6).
+  all observers (120 cases)
+    naming, minimal prompt (2026-12-23): sets 120; mean size 5.17 (sufficient sets 5.21); sufficient 63; validated 49; validated and complete 47 (strict 45); validated, complete and 1-minimal 14 (strict 14); 1-minimal 19; complete among sufficient 59/63 (93.7%); calls per dialogue made 43.0, formula 56.9
+    naming, minimal prompt, first-line reading: sets 120; mean size 5.17 (sufficient sets 5.12); sufficient 67; validated 57; validated and complete 54 (strict 49); validated, complete and 1-minimal 17 (strict 15); 1-minimal 21; complete among sufficient 63/67 (94.0%); calls per dialogue made 43.0, formula 56.9
+    naming, original prompt (unified run): sets 120; mean size 4.78 (sufficient sets 4.85); sufficient 61; validated 47; validated and complete 44 (strict 41); validated, complete and 1-minimal 17 (strict 16); 1-minimal 23; complete among sufficient 56/61 (91.8%); calls per dialogue formula 54.9
+    removal from the full dialogue (unified run): sets 78; mean size 4.45 (sufficient sets 4.42); sufficient 74; validated 46; validated and complete 30 (strict 26); validated, complete and 1-minimal 23 (strict 20); 1-minimal 61; complete among sufficient 45/74 (60.8%); calls per dialogue formula 65.0
+  GPT-4o-mini (40 cases)
+    naming, minimal prompt (2026-12-23): sets 40; mean size 4.35 (sufficient sets 4.05); sufficient 19; validated 15; validated and complete 13 (strict 11); validated, complete and 1-minimal 4 (strict 4); 1-minimal 6; complete among sufficient 16/19 (84.2%); calls per dialogue made 33.5, formula 52.8
+    naming, minimal prompt, first-line reading: sets 40; mean size 4.35 (sufficient sets 4.00); sufficient 20; validated 17; validated and complete 15 (strict 11); validated, complete and 1-minimal 5 (strict 4); 1-minimal 6; complete among sufficient 17/20 (85.0%); calls per dialogue made 33.5, formula 52.8
+    naming, original prompt (unified run): sets 40; mean size 4.55 (sufficient sets 4.41); sufficient 17; validated 15; validated and complete 13 (strict 11); validated, complete and 1-minimal 2 (strict 2); 1-minimal 3; complete among sufficient 15/17 (88.2%); calls per dialogue formula 53.8
+    removal from the full dialogue (unified run): sets 28; mean size 4.00 (sufficient sets 3.85); sufficient 26; validated 14; validated and complete 8 (strict 5); validated, complete and 1-minimal 5 (strict 3); 1-minimal 21; complete among sufficient 12/26 (46.2%); calls per dialogue formula 68.0
+  Qwen3.6-27B (40 cases)
+    naming, minimal prompt (2026-12-23): sets 40; mean size 6.20 (sufficient sets 6.30); sufficient 23; validated 18; validated and complete 18 (strict 18); validated, complete and 1-minimal 4 (strict 4); 1-minimal 6; complete among sufficient 23/23 (100.0%); calls per dialogue made 52.0, formula 62.0
+    naming, minimal prompt, first-line reading: sets 40; mean size 6.20 (sufficient sets 6.17); sufficient 24; validated 20; validated and complete 20 (strict 19); validated, complete and 1-minimal 5 (strict 4); 1-minimal 7; complete among sufficient 24/24 (100.0%); calls per dialogue made 52.0, formula 62.0
+    naming, original prompt (unified run): sets 40; mean size 4.83 (sufficient sets 5.00); sufficient 22; validated 17; validated and complete 17 (strict 16); validated, complete and 1-minimal 9 (strict 8); 1-minimal 12; complete among sufficient 22/22 (100.0%); calls per dialogue formula 55.1
+    removal from the full dialogue (unified run): sets 25; mean size 4.80 (sufficient sets 4.87); sufficient 23; validated 17; validated and complete 15 (strict 14); validated, complete and 1-minimal 11 (strict 10); 1-minimal 16; complete among sufficient 19/23 (82.6%); calls per dialogue formula 63.8
+  Gemini 2.5 Flash-Lite (40 cases)
+    naming, minimal prompt (2026-12-23): sets 40; mean size 4.97 (sufficient sets 5.05); sufficient 21; validated 16; validated and complete 16 (strict 16); validated, complete and 1-minimal 6 (strict 6); 1-minimal 7; complete among sufficient 20/21 (95.2%); calls per dialogue made 43.4, formula 55.9
+    naming, minimal prompt, first-line reading: sets 40; mean size 4.97 (sufficient sets 5.00); sufficient 23; validated 20; validated and complete 19 (strict 19); validated, complete and 1-minimal 7 (strict 7); 1-minimal 8; complete among sufficient 22/23 (95.7%); calls per dialogue made 43.4, formula 55.9
+    naming, original prompt (unified run): sets 40; mean size 4.95 (sufficient sets 5.05); sufficient 22; validated 15; validated and complete 14 (strict 14); validated, complete and 1-minimal 6 (strict 6); 1-minimal 8; complete among sufficient 19/22 (86.4%); calls per dialogue formula 55.8
+    removal from the full dialogue (unified run): sets 25; mean size 4.60 (sufficient sets 4.60); sufficient 25; validated 15; validated and complete 7 (strict 7); validated, complete and 1-minimal 7 (strict 7); 1-minimal 24; complete among sufficient 14/25 (56.0%); calls per dialogue formula 63.1
+
+== 4. Primary share on common bases (cases in which all compared sets are sufficient)
+  M & R  all observers: n 56; 1-minimal M 17/56 (30.4%); R 19/56 (33.9%)
+  M & R  GPT-4o-mini: n 16; 1-minimal M 5/16 (31.2%); R 3/16 (18.8%)
+  M & R  Qwen3.6-27B: n 20; 1-minimal M 5/20 (25.0%); R 10/20 (50.0%)
+  M & R  Gemini 2.5 Flash-Lite: n 20; 1-minimal M 7/20 (35.0%); R 6/20 (30.0%)
+  M & F  all observers: n 58; 1-minimal M 16/58 (27.6%); F 47/58 (81.0%)
+  M & F  GPT-4o-mini: n 16; 1-minimal M 5/16 (31.2%); F 12/16 (75.0%)
+  M & F  Qwen3.6-27B: n 23; 1-minimal M 6/23 (26.1%); F 16/23 (69.6%)
+  M & F  Gemini 2.5 Flash-Lite: n 19; 1-minimal M 5/19 (26.3%); F 19/19 (100.0%)
+  M & R & F  all observers: n 51; 1-minimal M 14/51 (27.5%); R 17/51 (33.3%); F 41/51 (80.4%)
+  M & R & F  GPT-4o-mini: n 13; 1-minimal M 4/13 (30.8%); R 2/13 (15.4%); F 10/13 (76.9%)
+  M & R & F  Qwen3.6-27B: n 20; 1-minimal M 5/20 (25.0%); R 10/20 (50.0%); F 13/20 (65.0%)
+  M & R & F  Gemini 2.5 Flash-Lite: n 18; 1-minimal M 5/18 (27.8%); R 5/18 (27.8%); F 18/18 (100.0%)
+
+== 5. Paired discordant counts over all cases (only the first / only the second), exact McNemar p, unadjusted, descriptive
+  sufficient and 1-minimal: minimal prompt vs naming, original prompt (unified run), all observers: both 12, only minimal prompt 7, only the other 11, p 0.481
+  sufficient and 1-minimal: minimal prompt vs naming, original prompt (unified run), GPT-4o-mini: both 3, only minimal prompt 3, only the other 0, p 0.25
+  sufficient and 1-minimal: minimal prompt vs naming, original prompt (unified run), Qwen3.6-27B: both 4, only minimal prompt 2, only the other 8, p 0.109
+  sufficient and 1-minimal: minimal prompt vs naming, original prompt (unified run), Gemini 2.5 Flash-Lite: both 5, only minimal prompt 2, only the other 3, p 1
+  sufficient and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), all observers: both 12, only minimal prompt 7, only the other 49, p 7.46e-09
+  sufficient and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), GPT-4o-mini: both 2, only minimal prompt 4, only the other 19, p 0.0026
+  sufficient and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), Qwen3.6-27B: both 5, only minimal prompt 1, only the other 11, p 0.00635
+  sufficient and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), Gemini 2.5 Flash-Lite: both 5, only minimal prompt 2, only the other 19, p 0.000221
+  validated, complete and 1-minimal: minimal prompt vs naming, original prompt (unified run), all observers: both 9, only minimal prompt 5, only the other 8, p 0.581
+  validated, complete and 1-minimal: minimal prompt vs naming, original prompt (unified run), GPT-4o-mini: both 2, only minimal prompt 2, only the other 0, p 0.5
+  validated, complete and 1-minimal: minimal prompt vs naming, original prompt (unified run), Qwen3.6-27B: both 2, only minimal prompt 2, only the other 7, p 0.18
+  validated, complete and 1-minimal: minimal prompt vs naming, original prompt (unified run), Gemini 2.5 Flash-Lite: both 5, only minimal prompt 1, only the other 1, p 1
+  validated, complete and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), all observers: both 8, only minimal prompt 6, only the other 15, p 0.0784
+  validated, complete and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), GPT-4o-mini: both 1, only minimal prompt 3, only the other 4, p 1
+  validated, complete and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), Qwen3.6-27B: both 4, only minimal prompt 0, only the other 7, p 0.0156
+  validated, complete and 1-minimal: minimal prompt vs removal from the full dialogue (unified run), Gemini 2.5 Flash-Lite: both 3, only minimal prompt 3, only the other 4, p 1
+  validated and complete: minimal prompt vs naming, original prompt (unified run), all observers: both 38, only minimal prompt 9, only the other 6, p 0.607
+  validated and complete: minimal prompt vs naming, original prompt (unified run), GPT-4o-mini: both 11, only minimal prompt 2, only the other 2, p 1
+  validated and complete: minimal prompt vs naming, original prompt (unified run), Qwen3.6-27B: both 14, only minimal prompt 4, only the other 3, p 1
+  validated and complete: minimal prompt vs naming, original prompt (unified run), Gemini 2.5 Flash-Lite: both 13, only minimal prompt 3, only the other 1, p 0.625
+  validated and complete: minimal prompt vs removal from the full dialogue (unified run), all observers: both 22, only minimal prompt 25, only the other 8, p 0.00455
+  validated and complete: minimal prompt vs removal from the full dialogue (unified run), GPT-4o-mini: both 6, only minimal prompt 7, only the other 2, p 0.18
+  validated and complete: minimal prompt vs removal from the full dialogue (unified run), Qwen3.6-27B: both 13, only minimal prompt 5, only the other 2, p 0.453
+  validated and complete: minimal prompt vs removal from the full dialogue (unified run), Gemini 2.5 Flash-Lite: both 3, only minimal prompt 13, only the other 4, p 0.049
+  sufficient: minimal prompt vs naming, original prompt (unified run), all observers: both 56, only minimal prompt 7, only the other 5, p 0.774
+  sufficient: minimal prompt vs naming, original prompt (unified run), GPT-4o-mini: both 16, only minimal prompt 3, only the other 1, p 0.625
+  sufficient: minimal prompt vs naming, original prompt (unified run), Qwen3.6-27B: both 20, only minimal prompt 3, only the other 2, p 1
+  sufficient: minimal prompt vs naming, original prompt (unified run), Gemini 2.5 Flash-Lite: both 20, only minimal prompt 1, only the other 2, p 1
+  sufficient: minimal prompt vs removal from the full dialogue (unified run), all observers: both 58, only minimal prompt 5, only the other 16, p 0.0266
+  sufficient: minimal prompt vs removal from the full dialogue (unified run), GPT-4o-mini: both 16, only minimal prompt 3, only the other 10, p 0.0923
+  sufficient: minimal prompt vs removal from the full dialogue (unified run), Qwen3.6-27B: both 23, only minimal prompt 0, only the other 0, p 1
+  sufficient: minimal prompt vs removal from the full dialogue (unified run), Gemini 2.5 Flash-Lite: both 19, only minimal prompt 2, only the other 6, p 0.289
+
+== 6. Description of the minimal-named sets (not planned outcomes)
+  all observers: sizes minimal prompt {2: 7, 3: 18, 4: 17, 5: 32, 6: 17, 7: 9, 8: 20}; sizes original (unified run) {2: 6, 3: 19, 4: 21, 5: 37, 6: 27, 7: 7, 8: 3}; minimal-named set a subset of the original named set 85/120 (70.8%); equal to it 68/120 (56.7%); equal to today's original-prompt set 73/120 (60.8%); removable cues per sufficient minimal-named set (leave-one-out affirmed): mean 1.65, distribution {0: 19, 1: 17, 2: 8, 3: 11, 4: 3, 5: 4, 6: 1}
+  GPT-4o-mini: sizes minimal prompt {2: 2, 3: 11, 4: 8, 5: 10, 6: 8, 7: 1}; sizes original (unified run) {2: 2, 3: 8, 4: 8, 5: 11, 6: 10, 7: 1}; minimal-named set a subset of the original named set 37/40 (92.5%); equal to it 29/40 (72.5%); equal to today's original-prompt set 34/40 (85.0%); removable cues per sufficient minimal-named set (leave-one-out affirmed): mean 1.47, distribution {0: 6, 1: 6, 2: 3, 3: 2, 5: 2}
+  Qwen3.6-27B: sizes minimal prompt {2: 2, 3: 2, 4: 5, 5: 6, 6: 5, 7: 2, 8: 18}; sizes original (unified run) {2: 2, 3: 6, 4: 7, 5: 12, 6: 10, 7: 1, 8: 2}; minimal-named set a subset of the original named set 18/40 (45.0%); equal to it 16/40 (40.0%); equal to today's original-prompt set 16/40 (40.0%); removable cues per sufficient minimal-named set (leave-one-out affirmed): mean 1.91, distribution {0: 6, 1: 4, 2: 4, 3: 5, 4: 3, 5: 1}
+  Gemini 2.5 Flash-Lite: sizes minimal prompt {2: 3, 3: 5, 4: 4, 5: 16, 6: 4, 7: 6, 8: 2}; sizes original (unified run) {2: 2, 3: 5, 4: 6, 5: 14, 6: 7, 7: 5, 8: 1}; minimal-named set a subset of the original named set 30/40 (75.0%); equal to it 23/40 (57.5%); equal to today's original-prompt set 23/40 (57.5%); removable cues per sufficient minimal-named set (leave-one-out affirmed): mean 1.52, distribution {0: 7, 1: 7, 2: 1, 3: 4, 5: 1, 6: 1}
+  judgments whose majority differs between the last-token and first-line readings: 22/1007 (2.2%)
+
+== 7. POST HOC (not in Amendment 5; written after the outcomes were seen): format of the naming outputs and what it does to the planned figures
+  GPT-4o-mini, minimal prompt: output is not a bare JSON list in 0/40 (0.0%); of these cut at the 800-token limit 0; mean parsed size of these 0.00
+  GPT-4o-mini, original prompt: output is not a bare JSON list in 1/40 (2.5%); of these cut at the 800-token limit 0; mean parsed size of these 5.00
+  Qwen3.6-27B, minimal prompt: output is not a bare JSON list in 24/40 (60.0%); of these cut at the 800-token limit 21; mean parsed size of these 7.58
+  Qwen3.6-27B, original prompt: output is not a bare JSON list in 1/40 (2.5%); of these cut at the 800-token limit 1; mean parsed size of these 8.00
+  Gemini 2.5 Flash-Lite, minimal prompt: output is not a bare JSON list in 1/40 (2.5%); of these cut at the 800-token limit 0; mean parsed size of these 3.00
+  Gemini 2.5 Flash-Lite, original prompt: output is not a bare JSON list in 0/40 (0.0%); of these cut at the 800-token limit 0; mean parsed size of these 0.00
+  Where the output is prose, the planned parser (every integer in the output) collects every line the reasoning mentions, so the judged set is not
+  the set the observer would have named. The planned figures above keep these cases, as fixed beforehand. Restricted figures, same definitions:
+    GPT-4o-mini and Gemini 2.5 Flash-Lite only (80 cases): 1-minimal among sufficient: naming, minimal prompt (2026-12-23) 13/40 (32.5%) [17.5, 48.6]; naming, original prompt (unified run) 11/39 (28.2%) [15.0, 43.6]; removal from the full dialogue (unified run) 45/51 (88.2%) [78.7, 96.2]; mean size minimal prompt 4.66, original (unified run) 4.75; minimal-named set equal to the original named set 52/80 (65.0%), a proper subset of it 15/80 (18.8%)
+    cases whose minimal-prompt output is a bare JSON list, all observers (95 cases): 1-minimal among sufficient: naming, minimal prompt (2026-12-23) 18/49 (36.7%) [22.2, 52.4]; naming, original prompt (unified run) 16/48 (33.3%) [20.0, 47.8]; removal from the full dialogue (unified run) 50/60 (83.3%) [73.3, 92.4]; mean size minimal prompt 4.59, original (unified run) 4.65; minimal-named set equal to the original named set 65/95 (68.4%), a proper subset of it 16/95 (16.8%)
+    Qwen3.6-27B, bare JSON list only (16 cases): 1-minimal among sufficient: naming, minimal prompt (2026-12-23) 6/10 (60.0%) [27.3, 90.0]; naming, original prompt (unified run) 5/10 (50.0%) [16.7, 83.3]; removal from the full dialogue (unified run) 6/10 (60.0%) [27.3, 90.0]; mean size minimal prompt 4.12, original (unified run) 4.19; minimal-named set equal to the original named set 13/16 (81.2%), a proper subset of it 2/16 (12.5%)

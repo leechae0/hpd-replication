@@ -1,0 +1,15 @@
+{
+ "openai_gpt-4o-mini-2024-07-18": {
+  "OpenAI": 1510
+ },
+ "qwen_qwen3.6-27b": {
+  "Reka": 1313,
+  "DeepInfra": 199,
+  "SiliconFlow": 14,
+  "Chutes": 21,
+  "Alibaba": 3
+ },
+ "google_gemini-2.5-flash-lite": {
+  "Google AI Studio": 1370
+ }
+}

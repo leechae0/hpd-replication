@@ -1,0 +1,14 @@
+{
+ "openai_gpt-4o-mini-2024-07-18": {
+  "OpenAI": 325
+ },
+ "qwen_qwen3.6-27b": {
+  "Reka": 365,
+  "DeepInfra": 61,
+  "Chutes": 8,
+  "SiliconFlow": 1
+ },
+ "google_gemini-2.5-flash-lite": {
+  "Google AI Studio": 430
+ }
+}

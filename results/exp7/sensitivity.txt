@@ -1,0 +1,9 @@
+excluded scenarios: 12
+openai_gpt-4o-mini-2024-07-18 A: n 104 F 64 structurally valid 59 fail invariance 24 (41%) control fail 5 c2 24/1; 1-min R 9/104 F 46/64 F vs R (41, 2)
+openai_gpt-4o-mini-2024-07-18 B: n 104 F 66 structurally valid 65 fail invariance 19 (29%) control fail 1 c2 19/0; 1-min R 14/104 F 49/66 F vs R (39, 1)
+qwen_qwen3.6-27b A: n 104 F 71 structurally valid 69 fail invariance 15 (22%) control fail 2 c2 15/2; 1-min R 45/103 F 57/71 F vs R (23, 6)
+qwen_qwen3.6-27b B: n 104 F 62 structurally valid 60 fail invariance 12 (20%) control fail 2 c2 12/1; 1-min R 38/103 F 53/62 F vs R (22, 2)
+google_gemini-2.5-flash-lite A: n 104 F 78 structurally valid 78 fail invariance 30 (38%) control fail 0 c2 30/0; 1-min R 20/104 F 71/78 F vs R (54, 2)
+google_gemini-2.5-flash-lite B: n 104 F 83 structurally valid 83 fail invariance 38 (46%) control fail 0 c2 38/0; 1-min R 19/104 F 74/83 F vs R (58, 2)
+Holm c2 ['6.2e-06', '1.1e-05', '0.0047', '0.0047', '9.3e-09', '4.4e-11']
+Holm F vs R ['6.5e-10', '3e-10', '0.0023', '7.2e-05', '2.2e-13', '1.9e-14']

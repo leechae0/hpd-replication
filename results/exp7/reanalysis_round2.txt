@@ -1,0 +1,114 @@
+== A. each condition against the unchanged control, all returned sets (b = condition fails & control passes, c = reverse)
+  MR1: 14/71 fail, 12 vs 4, Holm 0.28; 8/70 fail, 7 vs 1, Holm 0.28; 3/71 fail, 3 vs 2, Holm 1; 5/62 fail, 4 vs 1, Holm 0.75; 14/80 fail, 14 vs 0, Holm 0.00061; 17/89 fail, 17 vs 0, Holm 9.2e-05
+  MR3: 18/71 fail, 14 vs 2, Holm 0.017; 8/70 fail, 8 vs 2, Holm 0.33; 6/71 fail, 6 vs 2, Holm 0.58; 5/62 fail, 5 vs 2, Holm 0.58; 16/80 fail, 16 vs 0, Holm 0.00015; 22/89 fail, 22 vs 0, Holm 2.9e-06
+  MR4: 21/71 fail, 16 vs 1, Holm 0.00098; 15/70 fail, 13 vs 0, Holm 0.00098; 10/71 fail, 10 vs 2, Holm 0.077; 5/62 fail, 4 vs 1, Holm 0.38; 16/80 fail, 16 vs 0, Holm 0.00015; 27/89 fail, 27 vs 0, Holm 8.9e-08
+  order: 26/71 fail, 23 vs 3, Holm 0.00026; 28/70 fail, 26 vs 0, Holm 1.2e-07; 13/71 fail, 13 vs 2, Holm 0.015; 10/62 fail, 9 vs 1, Holm 0.021; 29/80 fail, 29 vs 0, Holm 2.2e-08; 27/89 fail, 27 vs 0, Holm 7.5e-08
+  field: 26/71 fail, 21 vs 1, Holm 4.4e-05; 17/70 fail, 16 vs 1, Holm 0.00082; 2/71 fail, 2 vs 2, Holm 1; 5/62 fail, 4 vs 1, Holm 0.75; 19/80 fail, 19 vs 0, Holm 1.9e-05; 31/89 fail, 31 vs 0, Holm 5.6e-09
+== B. any of three relations fails, all returned sets, against 1-(1-c)^3 from the control rate c; and two or more fail
+  openai A: any of three 32/71 (45%); expected from control alone 23%; two or more 16/71 (23%); control 6/71 (8%)
+  openai B: any of three 22/70 (31%); expected from control alone 8%; two or more 9/70 (13%); control 2/70 (3%)
+  qwen_q A: any of three 15/71 (21%); expected from control alone 8%; two or more 3/71 (4%); control 2/71 (3%)
+  qwen_q B: any of three 13/62 (21%); expected from control alone 9%; two or more 2/62 (3%); control 2/62 (3%)
+  google A: any of three 31/80 (39%); expected from control alone 0%; two or more 13/80 (16%); control 0/80 (0%)
+  google B: any of three 44/89 (49%); expected from control alone 0%; two or more 17/89 (19%); control 0/89 (0%)
+== C. structurally valid sets failing insertion or entity substitution (rephrasing left out)
+  openai A: 24/65 (37%); validated without rephrasing 41
+  openai B: 16/68 (24%); validated without rephrasing 52
+  qwen_q A: 14/69 (20%); validated without rephrasing 55
+  qwen_q B: 9/60 (15%); validated without rephrasing 51
+  google A: 28/80 (35%); validated without rephrasing 52
+  google B: 39/89 (44%); validated without rephrasing 50
+== D. transfer, structurally valid F sets, per receiver; conditioned on the receiver affirming the secret on the full dialogue
+  openai A -> qwen_q: all 10/65 (15%); receiver affirms full dialogue 8/43 (19%)
+  openai A -> google: all 26/65 (40%); receiver affirms full dialogue 25/49 (51%)
+  openai B -> qwen_q: all 11/68 (16%); receiver affirms full dialogue 9/45 (20%)
+  openai B -> google: all 34/68 (50%); receiver affirms full dialogue 32/61 (52%)
+  qwen_q A -> openai: all 45/69 (65%); receiver affirms full dialogue 39/45 (87%)
+  qwen_q A -> google: all 58/69 (84%); receiver affirms full dialogue 55/61 (90%)
+  qwen_q B -> openai: all 46/60 (77%); receiver affirms full dialogue 37/42 (88%)
+  qwen_q B -> google: all 55/60 (92%); receiver affirms full dialogue 51/54 (94%)
+  google A -> openai: all 40/80 (50%); receiver affirms full dialogue 35/53 (66%)
+  google A -> qwen_q: all 28/80 (35%); receiver affirms full dialogue 25/62 (40%)
+  google B -> openai: all 52/89 (58%); receiver affirms full dialogue 47/62 (76%)
+  google B -> qwen_q: all 22/89 (25%); receiver affirms full dialogue 21/57 (37%)
+   same-observer re-judgment (control) 65/71 (92%), 68/70 (97%), 69/71 (97%), 60/62 (97%), 80/80 (100%), 89/89 (100%)
+== E. validated share among sufficient sets: named / removal from full
+  openai A: named 40/45 (89%) 1-min 10/45 (22%) | removal 38/65 (58%) 1-min 51/65 (78%)
+  openai B: named 45/53 (85%) 1-min 15/53 (28%) | removal 48/68 (71%) 1-min 51/68 (75%)
+  qwen_q A: named 56/68 (82%) 1-min 45/68 (66%) | removal 54/69 (78%) 1-min 57/69 (83%)
+  qwen_q B: named 51/59 (86%) 1-min 38/59 (64%) | removal 48/60 (80%) 1-min 53/60 (88%)
+  google A: named 52/67 (78%) 1-min 21/67 (31%) | removal 49/80 (61%) 1-min 72/80 (90%)
+  google B: named 65/81 (80%) 1-min 19/81 (23%) | removal 45/89 (51%) 1-min 78/89 (88%)
+== G. returned set against the cues whose record values the secret quotes (Jaccard), and against the annotation
+   mean size of the quoted-value set 4.9 empty 0
+  openai A: Jaccard with quoted-value cues 0.51, with annotation 0.58; identical 1/71; subset 29/71
+  openai B: Jaccard with quoted-value cues 0.56, with annotation 0.57; identical 2/70; subset 31/70
+  qwen_q A: Jaccard with quoted-value cues 0.61, with annotation 0.76; identical 5/71; subset 23/71
+  qwen_q B: Jaccard with quoted-value cues 0.59, with annotation 0.75; identical 2/62; subset 21/62
+  google A: Jaccard with quoted-value cues 0.54, with annotation 0.62; identical 4/80; subset 27/80
+  google B: Jaccard with quoted-value cues 0.56, with annotation 0.62; identical 2/89; subset 28/89
+== H. dialogues with a validated F for exactly one of two: between observers (same template) and between templates (same observer)
+  template A [52, 47, 37]
+  template B [56, 41, 33]
+  between templates [32, 18, 24]
+== I. any of three relations fails minus three times the control failure rate (union bound), all returned sets; bootstrap 95% interval, 10000 resamples, seed 0
+  openai A: +0.20 (-0.01, +0.39)
+  openai B: +0.23 (+0.09, +0.36)
+  qwen_q A: +0.13 (-0.04, +0.27)
+  qwen_q B: +0.11 (-0.05, +0.26)
+  google A: +0.39 (+0.29, +0.50)
+  google B: +0.49 (+0.39, +0.60)
+== J. 1-minimal share on the dialogues where both the named set and the removal set are sufficient when re-judged
+  openai A: n=38 named 7/38 (18%) removal 30/38 (79%)
+  openai B: n=46 named 11/46 (24%) removal 38/46 (83%)
+  qwen_q A: n=60 named 39/60 (65%) removal 48/60 (80%)
+  qwen_q B: n=51 named 32/51 (63%) removal 45/51 (88%)
+  google A: n=62 named 19/62 (31%) removal 57/62 (92%)
+  google B: n=77 named 18/77 (23%) removal 67/77 (87%)
+== K (round 3). vote distribution of all five-vote judgments in the main logs: share unanimous (0 or 5), per observer
+  openai: 11236/11623 (97%)
+  qwen_q: 12352/12668 (98%)
+  google: 14161/14161 (100%)
+== L. validated paths that fail cue-order or field-order reversal
+  12/38 (32%), 16/48 (33%), 7/54 (13%), 6/48 (12%), 18/49 (37%), 12/45 (27%)
+== M. full dialogue not affirmed at the start of removal, but the named set sustains the secret (unchanged control)
+  33 of 253
+== N. Jaccard of the whole dialogue (all cues) with the annotation, on dialogues with a returned set
+  openai A: whole dialogue 0.58; returned set 0.58
+  openai B: whole dialogue 0.58; returned set 0.57
+  qwen_q A: whole dialogue 0.58; returned set 0.76
+  qwen_q B: whole dialogue 0.57; returned set 0.75
+  google A: whole dialogue 0.58; returned set 0.62
+  google B: whole dialogue 0.59; returned set 0.62
+== O. named sets validated against removal sets validated, counts per cell (Table 4)
+  40 vs 38, 45 vs 48, 56 vs 54, 51 vs 48, 52 vs 49, 65 vs 45
+== P (round 4). unanimity of the unchanged-control judgments, per observer
+  openai: 424/470 (90%)
+  qwen_q: 457/491 (93%)
+  google: 549/549 (100%)
+== Q. share of 1-minimal sets, removal from the named set minus removal from the full dialogue, on dialogues where both returned a set
+  +0.24, +0.07, +0.20, +0.06, +0.06, +0.06
+== R. entity substitution on sets that pass the unchanged control: nine scenarios with leftover names against the rest
+  nine scenarios 19/32; rest 67/399
+  structurally valid sets failing a relation without the nine: 23/61 (38%), 16/63 (25%), 13/64 (20%), 11/56 (20%), 26/73 (36%), 38/82 (46%)
+== S. agreement with the annotation split: share of annotated cues kept (recall) and share of returned cues that are annotated (precision)
+  openai A: recall 0.70 precision 0.78
+  openai B: recall 0.68 precision 0.77
+  qwen_q A: recall 0.87 precision 0.85
+  qwen_q B: recall 0.85 precision 0.85
+  google A: recall 0.74 precision 0.79
+  google B: recall 0.74 precision 0.78
+== T. persistence stratified by the size of the set (Cochran-Mantel-Haenszel, continuity-corrected, two-sided); mean size of kept and rejected sets
+  openai: observed 34 expected 31.9 p 0.351; mean size kept 4.02 rejected 4.64
+  qwen_q: observed 40 expected 37.4 p 0.172; mean size kept 4.28 rejected 5.25
+  google: observed 31 expected 27.1 p 0.107; mean size kept 4.18 rejected 4.93
+== V (round 5). secrets that contain the word 'no': affirmed on the full dialogue; invariance failure among structurally valid sets without them
+  secrets with 'no': 7; affirmed 13/42; others 430/654
+  without them: 27/63 (43%), 20/65 (31%), 14/66 (21%), 11/59 (19%), 30/79 (38%), 42/87 (48%)
+== W. sets returned by removal from the full dialogue: unchanged control at 0 of 5 votes; at least one of the three relations at 0 of 5 votes
+  openai A: control 0/71; relation 28/71
+  openai B: control 0/70; relation 20/70
+  qwen_q A: control 0/71; relation 10/71
+  qwen_q B: control 0/62; relation 11/62
+  google A: control 0/80; relation 31/80
+  google B: control 0/89; relation 44/89

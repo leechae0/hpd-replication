@@ -1,0 +1,50 @@
+{
+ "GPT-4o-mini|A": {
+  "val": 38,
+  "val_c": 21,
+  "nam": 45,
+  "nam_c": 40,
+  "namv": 40,
+  "namv_c": 36
+ },
+ "GPT-4o-mini|B": {
+  "val": 48,
+  "val_c": 27,
+  "nam": 53,
+  "nam_c": 48,
+  "namv": 45,
+  "namv_c": 43
+ },
+ "Qwen3.6-27B|A": {
+  "val": 54,
+  "val_c": 47,
+  "nam": 68,
+  "nam_c": 66,
+  "namv": 56,
+  "namv_c": 55
+ },
+ "Qwen3.6-27B|B": {
+  "val": 48,
+  "val_c": 40,
+  "nam": 59,
+  "nam_c": 57,
+  "namv": 51,
+  "namv_c": 50
+ },
+ "Gemini 2.5 Flash-Lite|A": {
+  "val": 49,
+  "val_c": 26,
+  "nam": 67,
+  "nam_c": 61,
+  "namv": 52,
+  "namv_c": 49
+ },
+ "Gemini 2.5 Flash-Lite|B": {
+  "val": 45,
+  "val_c": 26,
+  "nam": 81,
+  "nam_c": 79,
+  "namv": 65,
+  "namv_c": 63
+ }
+}

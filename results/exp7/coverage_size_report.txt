@@ -1,0 +1,687 @@
+Coverage and set size. EXPLORATORY (review round 10). From the stored logs only, through exp7_coverage.py; no model calls; deterministic.
+Observers GPT-4o-mini, Qwen3.6-27B, Gemini 2.5 Flash-Lite; cells: GPT-4o-mini A; GPT-4o-mini B; Qwen3.6-27B A; Qwen3.6-27B B; Gemini 2.5 Flash-Lite A; Gemini 2.5 Flash-Lite B
+Validated paths use the last-token reading unless 'first-line' is written. Bootstrap: 2000 resamples of the 116 dialogues, seed 20261222.
+
+== 1. Set sizes (number of cues). Independent of the coverage tier.
+  messages per dialogue: 8 messages: 116 dialogues (one cue is one record table; every dialogue has the same length in every cell)
+  per family: n, mean size, then the number of sets of size 1 to 8
+  -- named set (all) [NA]
+     GPT-4o-mini A            n 116  mean 4.53  sd 1.26  median 4 |   0   3  23  33  31  21   2   3
+     GPT-4o-mini B            n 116  mean 4.59  sd 1.22  median 5 |   0   2  20  35  34  18   5   2
+     Qwen3.6-27B A            n 115  mean 4.84  sd 1.30  median 5 |   0   4  14  25  36  29   3   4
+     Qwen3.6-27B B            n 115  mean 4.95  sd 1.45  median 5 |   0   5  12  28  30  27   5   8
+     Gemini 2.5 Flash-Lite A  n 116  mean 5.11  sd 1.34  median 5 |   0   3  12  20  35  29  14   3
+     Gemini 2.5 Flash-Lite B  n 116  mean 5.38  sd 1.37  median 5 |   0   2   9  18  33  27  22   5
+     all cells                n 694  mean 4.90  sd 1.35  median 5 |   0  19  90 159 199 151  51  25
+  -- sufficient named set [NS]
+     GPT-4o-mini A            n  45  mean 4.71  sd 1.31  median 5 |   0   1   7  13  11  11   0   2
+     GPT-4o-mini B            n  53  mean 4.68  sd 1.11  median 5 |   0   1   5  19  16   9   3   0
+     Qwen3.6-27B A            n  68  mean 4.93  sd 1.29  median 5 |   0   2   8  12  24  18   1   3
+     Qwen3.6-27B B            n  59  mean 5.05  sd 1.49  median 5 |   0   2   6  14  15  15   1   6
+     Gemini 2.5 Flash-Lite A  n  67  mean 5.24  sd 1.34  median 5 |   0   2   5  10  22  16  10   2
+     Gemini 2.5 Flash-Lite B  n  81  mean 5.43  sd 1.45  median 6 |   0   2   7  12  19  18  20   3
+     all cells                n 373  mean 5.05  sd 1.36  median 5 |   0  10  38  80 107  87  35  16
+  -- validated named set [NV]
+     GPT-4o-mini A            n  40  mean 4.65  sd 1.27  median 5 |   0   1   7  11   9  11   0   1
+     GPT-4o-mini B            n  45  mean 4.64  sd 1.13  median 5 |   0   1   5  16  12   9   2   0
+     Qwen3.6-27B A            n  56  mean 4.95  sd 1.30  median 5 |   0   2   7   8  19  17   1   2
+     Qwen3.6-27B B            n  51  mean 4.94  sd 1.46  median 5 |   0   2   6  12  13  13   1   4
+     Gemini 2.5 Flash-Lite A  n  52  mean 5.33  sd 1.42  median 5 |   0   2   4   7  14  14   9   2
+     Gemini 2.5 Flash-Lite B  n  65  mean 5.58  sd 1.36  median 6 |   0   1   6   4  18  17  17   2
+     all cells                n 309  mean 5.06  sd 1.37  median 5 |   0   9  35  58  85  81  30  11
+  -- returned set [F]
+     GPT-4o-mini A            n  71  mean 4.20  sd 1.35  median 4 |   0   6  16  23  17   3   5   1
+     GPT-4o-mini B            n  70  mean 4.10  sd 1.11  median 4 |   0   4  18  24  15   9   0   0
+     Qwen3.6-27B A            n  71  mean 4.82  sd 1.16  median 5 |   0   2   7  14  33  11   2   2
+     Qwen3.6-27B B            n  62  mean 4.68  sd 1.17  median 5 |   0   2   8  15  24   9   4   0
+     Gemini 2.5 Flash-Lite A  n  80  mean 4.42  sd 1.27  median 4 |   0   2  18  25  22   6   6   1
+     Gemini 2.5 Flash-Lite B  n  89  mean 4.55  sd 1.31  median 5 |   0   3  19  22  24  13   8   0
+     all cells                n 443  mean 4.46  sd 1.25  median 4 |   0  19  86 123 135  51  25   4
+  -- validated path [VP]
+     GPT-4o-mini A            n  38  mean 3.71  sd 1.14  median 4 |   0   6  10  13   8   0   1   0
+     GPT-4o-mini B            n  48  mean 3.98  sd 1.10  median 4 |   0   4  13  15  12   4   0   0
+     Qwen3.6-27B A            n  54  mean 4.69  sd 1.08  median 5 |   0   2   6  11  24  10   1   0
+     Qwen3.6-27B B            n  48  mean 4.60  sd 1.20  median 5 |   0   2   7  12  16   9   2   0
+     Gemini 2.5 Flash-Lite A  n  49  mean 4.31  sd 1.33  median 4 |   0   2  12  17  10   4   3   1
+     Gemini 2.5 Flash-Lite B  n  45  mean 4.13  sd 1.16  median 4 |   0   2  13  13  13   2   2   0
+     all cells                n 282  mean 4.27  sd 1.21  median 4 |   0  18  61  81  83  29   9   1
+  -- validated path, first-line [VP1]
+     GPT-4o-mini A            n  41  mean 3.73  sd 1.12  median 4 |   0   6  11  14   9   0   1   0
+     GPT-4o-mini B            n  48  mean 4.02  sd 1.10  median 4 |   0   4  12  15  13   4   0   0
+     Qwen3.6-27B A            n  57  mean 4.77  sd 1.13  median 5 |   0   2   6  10  27  10   1   1
+     Qwen3.6-27B B            n  50  mean 4.62  sd 1.18  median 5 |   0   2   7  12  18   9   2   0
+     Gemini 2.5 Flash-Lite A  n  51  mean 4.33  sd 1.31  median 4 |   0   2  12  17  12   4   3   1
+     Gemini 2.5 Flash-Lite B  n  49  mean 4.22  sd 1.18  median 4 |   0   2  13  14  14   4   2   0
+     all cells                n 296  mean 4.31  sd 1.21  median 4 |   0  18  61  82  93  31   9   2
+  -- set from the named start [RF]
+     GPT-4o-mini A            n  45  mean 3.38  sd 0.89  median 3 |   0   8  16  17   4   0   0   0
+     GPT-4o-mini B            n  52  mean 3.46  sd 0.85  median 3 |   0   5  24  18   4   1   0   0
+     Qwen3.6-27B A            n  68  mean 4.50  sd 1.17  median 5 |   0   2  11  21  23   8   2   1
+     Qwen3.6-27B B            n  60  mean 4.50  sd 1.16  median 5 |   0   2   9  19  20   8   1   1
+     Gemini 2.5 Flash-Lite A  n  67  mean 3.99  sd 1.11  median 4 |   0   4  20  24  12   6   1   0
+     Gemini 2.5 Flash-Lite B  n  81  mean 4.02  sd 1.16  median 4 |   0   5  25  24  20   4   3   0
+     all cells                n 373  mean 4.02  sd 1.15  median 4 |   0  26 105 123  83  27   7   2
+  -- named start, validated [RFV]
+     GPT-4o-mini A            n  32  mean 3.34  sd 0.90  median 3 |   0   6  12  11   3   0   0   0
+     GPT-4o-mini B            n  34  mean 3.50  sd 0.86  median 3 |   0   3  15  13   2   1   0   0
+     Qwen3.6-27B A            n  53  mean 4.55  sd 1.22  median 5 |   0   2   9  13  19   8   1   1
+     Qwen3.6-27B B            n  49  mean 4.37  sd 1.05  median 4 |   0   2   8  16  16   7   0   0
+     Gemini 2.5 Flash-Lite A  n  46  mean 3.91  sd 1.13  median 4 |   0   4  14  15   8   5   0   0
+     Gemini 2.5 Flash-Lite B  n  49  mean 3.96  sd 1.14  median 4 |   0   3  18  10  15   2   1   0
+     all cells                n 263  mean 4.01  sd 1.15  median 4 |   0  20  76  78  63  23   2   1
+  -- paired, same cell and dialogue: size of the sufficient named set minus size of the other set (mean; share larger / equal / smaller)
+     against returned set: GPT-4o-mini A n 41 +1.10; GPT-4o-mini B n 47 +0.87; Qwen3.6-27B A n 61 +0.23; Qwen3.6-27B B n 52 +0.50; Gemini 2.5 Flash-Lite A n 62 +0.97; Gemini 2.5 Flash-Lite B n 77 +1.06 || pooled n 340 mean +0.79; larger 54%, equal 37%, smaller 9%
+     against validated path: GPT-4o-mini A n 29 +1.24; GPT-4o-mini B n 35 +0.86; Qwen3.6-27B A n 48 +0.23; Qwen3.6-27B B n 42 +0.55; Gemini 2.5 Flash-Lite A n 45 +0.93; Gemini 2.5 Flash-Lite B n 41 +1.34 || pooled n 240 mean +0.82; larger 52%, equal 41%, smaller 8%
+     against set from the named start: GPT-4o-mini A n 45 +1.33; GPT-4o-mini B n 50 +1.20; Qwen3.6-27B A n 68 +0.43; Qwen3.6-27B B n 59 +0.56; Gemini 2.5 Flash-Lite A n 67 +1.25; Gemini 2.5 Flash-Lite B n 81 +1.41 || pooled n 370 mean +1.03; larger 61%, equal 39%, smaller 0%
+
+====================================================================================================
+PRIMARY TIER T2 (a component is covered when the set holds a message that states it for the subject)
+====================================================================================================
+
+== 2. Incompleteness by set size (tier T2)
+  -- share incomplete by size 1..8: incomplete/sets; pooled over cells, then per observer (templates pooled)
+  sufficient named set [NS]
+     all cells    0/0 | 0/10 (0%) | 3/38 (8%) | 5/80 (6%) | 11/107 (10%) | 3/87 (3%) | 0/35 (0%) | 0/16 (0%) || all 22/373 (6%)
+     GPT-4o-mini  0/0 | 0/2 (0%) | 3/12 (25%) | 3/32 (9%) | 3/27 (11%) | 1/20 (5%) | 0/3 (0%) | 0/2 (0%) || all 10/98 (10%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 0/14 (0%) | 0/26 (0%) | 4/39 (10%) | 0/33 (0%) | 0/2 (0%) | 0/9 (0%) || all 4/127 (3%)
+     Gemini       0/0 | 0/4 (0%) | 0/12 (0%) | 2/22 (9%) | 4/41 (10%) | 2/34 (6%) | 0/30 (0%) | 0/5 (0%) || all 8/148 (5%)
+  validated named set [NV]
+     all cells    0/0 | 0/9 (0%) | 3/35 (9%) | 2/58 (3%) | 5/85 (6%) | 3/81 (4%) | 0/30 (0%) | 0/11 (0%) || all 13/309 (4%)
+     GPT-4o-mini  0/0 | 0/2 (0%) | 3/12 (25%) | 1/27 (4%) | 1/21 (5%) | 1/20 (5%) | 0/2 (0%) | 0/1 (0%) || all 6/85 (7%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 0/13 (0%) | 0/20 (0%) | 2/32 (6%) | 0/30 (0%) | 0/2 (0%) | 0/6 (0%) || all 2/107 (2%)
+     Gemini       0/0 | 0/3 (0%) | 0/10 (0%) | 1/11 (9%) | 2/32 (6%) | 2/31 (6%) | 0/26 (0%) | 0/4 (0%) || all 5/117 (4%)
+  named set (all) [NA]
+     all cells    0/0 | 3/19 (16%) | 25/90 (28%) | 26/159 (16%) | 38/199 (19%) | 8/151 (5%) | 1/51 (2%) | 0/25 (0%) || all 101/694 (15%)
+     GPT-4o-mini  0/0 | 3/5 (60%) | 18/43 (42%) | 17/68 (25%) | 21/65 (32%) | 5/39 (13%) | 1/7 (14%) | 0/5 (0%) || all 65/232 (28%)
+     Qwen3.6-27B  0/0 | 0/9 (0%) | 2/26 (8%) | 5/53 (9%) | 7/66 (11%) | 0/56 (0%) | 0/8 (0%) | 0/12 (0%) || all 14/230 (6%)
+     Gemini       0/0 | 0/5 (0%) | 5/21 (24%) | 4/38 (11%) | 10/68 (15%) | 3/56 (5%) | 0/36 (0%) | 0/8 (0%) || all 22/232 (9%)
+  returned set [F]
+     all cells    0/0 | 6/19 (32%) | 39/86 (45%) | 48/123 (39%) | 49/135 (36%) | 12/51 (24%) | 7/25 (28%) | 0/4 (0%) || all 161/443 (36%)
+     GPT-4o-mini  0/0 | 4/10 (40%) | 19/34 (56%) | 22/47 (47%) | 17/32 (53%) | 5/12 (42%) | 2/5 (40%) | 0/1 (0%) || all 69/141 (49%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 1/15 (7%) | 3/29 (10%) | 11/57 (19%) | 1/20 (5%) | 2/6 (33%) | 0/2 (0%) || all 18/133 (14%)
+     Gemini       0/0 | 2/5 (40%) | 19/37 (51%) | 23/47 (49%) | 21/46 (46%) | 6/19 (32%) | 3/14 (21%) | 0/1 (0%) || all 74/169 (44%)
+  validated path [VP]
+     all cells    0/0 | 5/18 (28%) | 23/61 (38%) | 29/81 (36%) | 32/83 (39%) | 2/29 (7%) | 4/9 (44%) | 0/1 (0%) || all 95/282 (34%)
+     GPT-4o-mini  0/0 | 4/10 (40%) | 12/23 (52%) | 10/28 (36%) | 11/20 (55%) | 1/4 (25%) | 0/1 (0%) | 0/0 || all 38/86 (44%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 1/13 (8%) | 3/23 (13%) | 8/40 (20%) | 1/19 (5%) | 2/3 (67%) | 0/0 || all 15/102 (15%)
+     Gemini       0/0 | 1/4 (25%) | 10/25 (40%) | 16/30 (53%) | 13/23 (57%) | 0/6 (0%) | 2/5 (40%) | 0/1 (0%) || all 42/94 (45%)
+  validated path, first-line [VP1]
+     all cells    0/0 | 5/18 (28%) | 23/61 (38%) | 32/82 (39%) | 35/93 (38%) | 3/31 (10%) | 4/9 (44%) | 0/2 (0%) || all 102/296 (34%)
+     GPT-4o-mini  0/0 | 4/10 (40%) | 12/23 (52%) | 12/29 (41%) | 13/22 (59%) | 1/4 (25%) | 0/1 (0%) | 0/0 || all 42/89 (47%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 1/13 (8%) | 3/22 (14%) | 9/45 (20%) | 1/19 (5%) | 2/3 (67%) | 0/1 (0%) || all 16/107 (15%)
+     Gemini       0/0 | 1/4 (25%) | 10/25 (40%) | 17/31 (55%) | 13/26 (50%) | 1/8 (12%) | 2/5 (40%) | 0/1 (0%) || all 44/100 (44%)
+  set from the named start [RF]
+     all cells    0/0 | 8/26 (31%) | 50/105 (48%) | 31/123 (25%) | 14/83 (17%) | 1/27 (4%) | 0/7 (0%) | 0/2 (0%) || all 104/373 (28%)
+     GPT-4o-mini  0/0 | 6/13 (46%) | 25/40 (62%) | 8/35 (23%) | 3/8 (38%) | 0/1 (0%) | 0/0 | 0/0 || all 42/97 (43%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 2/20 (10%) | 6/40 (15%) | 5/43 (12%) | 0/16 (0%) | 0/3 (0%) | 0/2 (0%) || all 13/128 (10%)
+     Gemini       0/0 | 2/9 (22%) | 23/45 (51%) | 17/48 (35%) | 6/32 (19%) | 1/10 (10%) | 0/4 (0%) | 0/0 || all 49/148 (33%)
+  named start, validated [RFV]
+     all cells    0/0 | 4/20 (20%) | 31/76 (41%) | 14/78 (18%) | 11/63 (17%) | 0/23 (0%) | 0/2 (0%) | 0/1 (0%) || all 60/263 (23%)
+     GPT-4o-mini  0/0 | 3/9 (33%) | 15/27 (56%) | 3/24 (12%) | 3/5 (60%) | 0/1 (0%) | 0/0 | 0/0 || all 24/66 (36%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 2/17 (12%) | 3/29 (10%) | 5/35 (14%) | 0/15 (0%) | 0/1 (0%) | 0/1 (0%) || all 10/102 (10%)
+     Gemini       0/0 | 1/7 (14%) | 14/32 (44%) | 8/25 (32%) | 3/23 (13%) | 0/7 (0%) | 0/1 (0%) | 0/0 || all 26/95 (27%)
+  -- smallest number of messages that can cover every matchable component of a secret (minimum cover), over the 116 secrets: 1: 1, 2: 8, 3: 33, 4: 49, 5: 21, 6: 4; mean 3.80
+     sufficient named set: smaller than the minimum cover (incomplete by size alone) 10/373 (3%); that is 10/22 (45%) of its incomplete sets
+     returned set: smaller than the minimum cover (incomplete by size alone) 52/443 (12%); that is 52/161 (32%) of its incomplete sets
+     validated path: smaller than the minimum cover (incomplete by size alone) 39/282 (14%); that is 39/95 (41%) of its incomplete sets
+     set from the named start: smaller than the minimum cover (incomplete by size alone) 67/373 (18%); that is 67/104 (64%) of its incomplete sets
+  -- size-stratified comparison of incompleteness. Odds ratio > 1: the first family is incomplete more often.
+     Strata 'cell x size' compare sets of the same observer, template and number of cues. The two families of a cell come from the same
+     116 dialogues, so the CMH p value treats dependent sets as independent; the dialogue bootstrap resamples dialogues instead.
+  validated path against sufficient named set: incomplete 95/282 (34%) against 22/373 (6%); crude OR 8.11
+     strata cell:            OR 8.55 (95% CI 5.16 to 14.16), CMH p 3.2e-20; 6 informative strata holding 655 of 655 sets; dialogue-bootstrap 95% interval 4.85 to 19.43 (2000 of 2000 draws finite)
+     strata cell x size:     OR 7.51 (95% CI 4.33 to 13.04), CMH p 1.9e-14; 27 informative strata holding 547 of 655 sets; dialogue-bootstrap 95% interval 4.01 to 17.04 (2000 of 2000 draws finite)
+     strata observer x size: OR 7.32 (95% CI 4.28 to 12.53), CMH p 4.7e-15; 16 informative strata holding 626 of 655 sets
+     strata size only:       OR 6.89 (95% CI 4.13 to 11.49), CMH p 1.9e-15; 6 informative strata holding 638 of 655 sets
+     GPT-4o-mini  strata template x size: OR 6.20 (95% CI 2.64 to 14.56), CMH p 2e-05; 9 informative strata holding 167 of 184 sets
+     Qwen3.6-27B  strata template x size: OR 4.36 (95% CI 1.38 to 13.82), CMH p 0.018; 8 informative strata holding 170 of 229 sets
+     Gemini       strata template x size: OR 13.47 (95% CI 5.28 to 34.32), CMH p 6e-09; 10 informative strata holding 210 of 242 sets
+     direct standardization (cell x size strata that hold both families: 281 of the 282 sets of the first family): validated path 33.8% against sufficient named set at the same sizes 7.3%; gap 26.5 points; raw gap 27.8 points
+     logistic, cell: OR of the family 8.93 (5.37 to 14.87); standardized over the sets of the first family: 33.7% against 5.9%, gap 27.8 points
+     logistic, cell + size: OR of the family 8.43 (4.96 to 14.31); OR per added cue 0.93 (0.78 to 1.12); standardized over the sets of the first family: 33.7% against 6.3%, gap 27.4 points
+     logistic, cell + size + size^2: OR of the family 8.26 (4.86 to 14.01); OR per added cue 1.10 (0.87 to 1.38); standardized over the sets of the first family: 33.7% against 6.5%, gap 27.2 points
+     share of the gap that remains at equal size: 99% of the cell-adjusted gap (linear size), 98% (quadratic size); 99% of the raw gap
+  returned set against sufficient named set: incomplete 161/443 (36%) against 22/373 (6%); crude OR 9.11
+     strata cell:            OR 9.16 (95% CI 5.69 to 14.76), CMH p 1.7e-24; 6 informative strata holding 816 of 816 sets; dialogue-bootstrap 95% interval 5.33 to 19.86 (2000 of 2000 draws finite)
+     strata cell x size:     OR 8.03 (95% CI 4.85 to 13.28), CMH p 5.1e-19; 30 informative strata holding 736 of 816 sets; dialogue-bootstrap 95% interval 4.56 to 18.20 (2000 of 2000 draws finite)
+     strata observer x size: OR 7.95 (95% CI 4.86 to 13.01), CMH p 7.7e-20; 17 informative strata holding 788 of 816 sets
+     strata size only:       OR 7.96 (95% CI 4.93 to 12.86), CMH p 5.7e-21; 6 informative strata holding 796 of 816 sets
+     GPT-4o-mini  strata template x size: OR 8.49 (95% CI 3.86 to 18.70), CMH p 2.1e-08; 10 informative strata holding 228 of 239 sets
+     Qwen3.6-27B  strata template x size: OR 3.63 (95% CI 1.17 to 11.26), CMH p 0.035; 8 informative strata holding 197 of 260 sets
+     Gemini       strata template x size: OR 11.08 (95% CI 4.95 to 24.82), CMH p 6.1e-11; 12 informative strata holding 311 of 317 sets
+     direct standardization (cell x size strata that hold both families: 438 of the 443 sets of the first family): returned set 36.3% against sufficient named set at the same sizes 7.4%; gap 28.9 points; raw gap 30.4 points
+     logistic, cell: OR of the family 9.51 (5.88 to 15.38); standardized over the sets of the first family: 36.3% against 6.3%, gap 30.1 points
+     logistic, cell + size: OR of the family 8.75 (5.38 to 14.24); OR per added cue 0.86 (0.74 to 1.00); standardized over the sets of the first family: 36.3% against 6.8%, gap 29.5 points
+     logistic, cell + size + size^2: OR of the family 8.74 (5.36 to 14.24); OR per added cue 1.02 (0.84 to 1.24); standardized over the sets of the first family: 36.3% against 6.9%, gap 29.4 points
+     share of the gap that remains at equal size: 98% of the cell-adjusted gap (linear size), 98% (quadratic size); 97% of the raw gap
+  validated path, first-line against sufficient named set: incomplete 102/296 (34%) against 22/373 (6%); crude OR 8.39
+     strata cell:            OR 8.94 (95% CI 5.41 to 14.76), CMH p 2.3e-21; 6 informative strata holding 669 of 669 sets
+     strata cell x size:     OR 7.58 (95% CI 4.43 to 12.95), CMH p 1.6e-15; 27 informative strata holding 560 of 669 sets
+     strata observer x size: OR 7.54 (95% CI 4.44 to 12.78), CMH p 4.2e-16; 16 informative strata holding 639 of 669 sets
+     strata size only:       OR 7.10 (95% CI 4.29 to 11.76), CMH p 1.8e-16; 6 informative strata holding 651 of 669 sets
+     GPT-4o-mini  strata template x size: OR 6.90 (95% CI 3.01 to 15.81), CMH p 2.4e-06; 9 informative strata holding 170 of 187 sets
+     Qwen3.6-27B  strata template x size: OR 4.26 (95% CI 1.37 to 13.21), CMH p 0.016; 8 informative strata holding 174 of 234 sets
+     Gemini       strata template x size: OR 12.20 (95% CI 4.98 to 29.90), CMH p 4.7e-09; 10 informative strata holding 216 of 248 sets
+     direct standardization (cell x size strata that hold both families: 295 of the 296 sets of the first family): validated path, first-line 34.6% against sufficient named set at the same sizes 7.4%; gap 27.2 points; raw gap 28.6 points
+     logistic, cell: OR of the family 9.32 (5.62 to 15.46); standardized over the sets of the first family: 34.5% against 5.9%, gap 28.5 points
+     logistic, cell + size: OR of the family 8.86 (5.24 to 14.97); OR per added cue 0.94 (0.78 to 1.13); standardized over the sets of the first family: 34.5% against 6.2%, gap 28.2 points
+     logistic, cell + size + size^2: OR of the family 8.65 (5.12 to 14.61); OR per added cue 1.12 (0.89 to 1.40); standardized over the sets of the first family: 34.5% against 6.5%, gap 28.0 points
+     share of the gap that remains at equal size: 99% of the cell-adjusted gap (linear size), 98% (quadratic size); 99% of the raw gap
+  set from the named start against sufficient named set: incomplete 104/373 (28%) against 22/373 (6%); crude OR 6.17
+     strata cell:            OR 6.64 (95% CI 4.05 to 10.91), CMH p 5.6e-16; 6 informative strata holding 746 of 746 sets
+     strata cell x size:     OR 4.23 (95% CI 2.44 to 7.34), CMH p 1.9e-07; 24 informative strata holding 608 of 746 sets
+     strata observer x size: OR 4.22 (95% CI 2.44 to 7.30), CMH p 1.5e-07; 13 informative strata holding 629 of 746 sets
+     strata size only:       OR 4.16 (95% CI 2.48 to 6.99), CMH p 4.2e-08; 5 informative strata holding 686 of 746 sets
+     GPT-4o-mini  strata template x size: OR 4.10 (95% CI 1.71 to 9.84), CMH p 0.0022; 8 informative strata holding 169 of 195 sets
+     Qwen3.6-27B  strata template x size: OR 2.77 (95% CI 0.84 to 9.15), CMH p 0.15; 6 informative strata holding 182 of 255 sets
+     Gemini       strata template x size: OR 5.41 (95% CI 2.24 to 13.07), CMH p 0.00017; 10 informative strata holding 257 of 296 sets
+     direct standardization (cell x size strata that hold both families: 373 of the 373 sets of the first family): set from the named start 27.9% against sufficient named set at the same sizes 7.1%; gap 20.8 points; raw gap 22.0 points
+     logistic, cell: OR of the family 6.81 (4.13 to 11.21); standardized over the sets of the first family: 27.9% against 5.9%, gap 22.0 points
+     logistic, cell + size: OR of the family 4.65 (2.75 to 7.85); OR per added cue 0.68 (0.56 to 0.83); standardized over the sets of the first family: 27.9% against 8.6%, gap 19.3 points
+     logistic, cell + size + size^2: OR of the family 4.33 (2.56 to 7.32); OR per added cue 0.69 (0.55 to 0.86); standardized over the sets of the first family: 27.9% against 9.0%, gap 18.8 points
+     share of the gap that remains at equal size: 88% of the cell-adjusted gap (linear size), 86% (quadratic size); 88% of the raw gap
+  validated path against validated named set: incomplete 95/282 (34%) against 13/309 (4%); crude OR 11.57
+     strata cell:            OR 12.62 (95% CI 6.79 to 23.47), CMH p 1.2e-20; 6 informative strata holding 591 of 591 sets
+     strata cell x size:     OR 11.19 (95% CI 5.65 to 22.15), CMH p 7.4e-15; 27 informative strata holding 495 of 591 sets
+     strata observer x size: OR 10.54 (95% CI 5.44 to 20.42), CMH p 3.3e-15; 16 informative strata holding 568 of 591 sets
+     strata size only:       OR 9.73 (95% CI 5.22 to 18.13), CMH p 9.1e-16; 6 informative strata holding 579 of 591 sets
+     GPT-4o-mini  strata template x size: OR 9.80 (95% CI 3.45 to 27.80), CMH p 3.3e-06; 9 informative strata holding 156 of 171 sets
+     Qwen3.6-27B  strata template x size: OR 7.46 (95% CI 1.66 to 33.56), CMH p 0.0083; 8 informative strata holding 155 of 209 sets
+     Gemini       strata template x size: OR 16.81 (95% CI 5.54 to 51.01), CMH p 5.8e-08; 10 informative strata holding 184 of 211 sets
+     direct standardization (cell x size strata that hold both families: 281 of the 282 sets of the first family): validated path 33.8% against validated named set at the same sizes 5.1%; gap 28.7 points; raw gap 29.5 points
+     logistic, cell: OR of the family 12.96 (6.98 to 24.09); standardized over the sets of the first family: 33.7% against 4.2%, gap 29.5 points
+     logistic, cell + size: OR of the family 12.43 (6.54 to 23.65); OR per added cue 0.96 (0.79 to 1.16); standardized over the sets of the first family: 33.7% against 4.4%, gap 29.3 points
+     logistic, cell + size + size^2: OR of the family 11.87 (6.25 to 22.53); OR per added cue 1.08 (0.85 to 1.37); standardized over the sets of the first family: 33.7% against 4.6%, gap 29.1 points
+     share of the gap that remains at equal size: 99% of the cell-adjusted gap (linear size), 98% (quadratic size); 99% of the raw gap
+  -- reference: a random subset of the dialogue of the same size (exact, all subsets of that size enumerated; no simulation needed).
+     observed incomplete against the expected number if each set were a uniformly random subset of its dialogue of its own size;
+     z and p from the Poisson-binomial variance (sets treated as independent). Ratio < 1: more complete than a random set of that size.
+     sufficient named set         all cells    observed 22/373 (6%); random same size 82% (expected 304.5); ratio 0.07; z -46.8, p 0
+     sufficient named set         GPT-4o-mini  observed 10/98 (10%); random same size 86% (expected 84.3); ratio 0.12; z -25.0, p 9.1e-138
+     sufficient named set         Qwen3.6-27B  observed 4/127 (3%); random same size 83% (expected 106.0); ratio 0.04; z -32.8, p 8.6e-236
+     sufficient named set         Gemini       observed 8/148 (5%); random same size 77% (expected 114.2); ratio 0.07; z -25.0, p 1.9e-138
+     validated named set          all cells    observed 13/309 (4%); random same size 82% (expected 252.1); ratio 0.05; z -42.4, p 0
+     validated named set          GPT-4o-mini  observed 6/85 (7%); random same size 86% (expected 73.4); ratio 0.08; z -23.8, p 5.8e-125
+     validated named set          Qwen3.6-27B  observed 2/107 (2%); random same size 85% (expected 90.5); ratio 0.02; z -30.4, p 1.1e-202
+     validated named set          Gemini       observed 5/117 (4%); random same size 75% (expected 88.2); ratio 0.06; z -21.3, p 1e-100
+     named set (all)              all cells    observed 101/694 (15%); random same size 83% (expected 578.7); ratio 0.17; z -59.9, p 0
+     named set (all)              GPT-4o-mini  observed 65/232 (28%); random same size 88% (expected 204.2); ratio 0.32; z -33.2, p 4e-242
+     named set (all)              Qwen3.6-27B  observed 14/230 (6%); random same size 84% (expected 192.9); ratio 0.07; z -41.0, p 0
+     named set (all)              Gemini       observed 22/232 (9%); random same size 78% (expected 181.5); ratio 0.12; z -30.7, p 9.3e-207
+     returned set                 all cells    observed 161/443 (36%); random same size 90% (expected 398.2); ratio 0.40; z -42.8, p 0
+     returned set                 GPT-4o-mini  observed 69/141 (49%); random same size 91% (expected 128.7); ratio 0.54; z -20.3, p 5.4e-92
+     returned set                 Qwen3.6-27B  observed 18/133 (14%); random same size 89% (expected 118.7); ratio 0.15; z -31.7, p 1.5e-220
+     returned set                 Gemini       observed 74/169 (44%); random same size 89% (expected 150.9); ratio 0.49; z -22.1, p 1.8e-108
+     validated path               all cells    observed 95/282 (34%); random same size 92% (expected 260.3); ratio 0.36; z -40.2, p 0
+     validated path               GPT-4o-mini  observed 38/86 (44%); random same size 94% (expected 80.5); ratio 0.47; z -20.2, p 1.5e-90
+     validated path               Qwen3.6-27B  observed 15/102 (15%); random same size 91% (expected 93.0); ratio 0.16; z -28.3, p 5.9e-176
+     validated path               Gemini       observed 42/94 (45%); random same size 92% (expected 86.8); ratio 0.48; z -20.4, p 2.3e-92
+     validated path, first-line   all cells    observed 102/296 (34%); random same size 92% (expected 272.0); ratio 0.37; z -40.2, p 0
+     validated path, first-line   GPT-4o-mini  observed 42/89 (47%); random same size 94% (expected 83.7); ratio 0.50; z -20.2, p 1.2e-90
+     validated path, first-line   Qwen3.6-27B  observed 16/107 (15%); random same size 90% (expected 96.5); ratio 0.17; z -28.5, p 9.3e-179
+     validated path, first-line   Gemini       observed 44/100 (44%); random same size 92% (expected 91.8); ratio 0.48; z -20.1, p 1.9e-89
+     set from the named start     all cells    observed 104/373 (28%); random same size 94% (expected 351.3); ratio 0.30; z -60.2, p 0
+     set from the named start     GPT-4o-mini  observed 42/97 (43%); random same size 97% (expected 93.8); ratio 0.45; z -30.7, p 3.4e-207
+     set from the named start     Qwen3.6-27B  observed 13/128 (10%); random same size 92% (expected 117.2); ratio 0.11; z -37.9, p 1.2e-314
+     set from the named start     Gemini       observed 49/148 (33%); random same size 95% (expected 140.3); ratio 0.35; z -35.8, p 4.7e-281
+     named start, validated       all cells    observed 60/263 (23%); random same size 94% (expected 247.9); ratio 0.24; z -53.7, p 0
+     named start, validated       GPT-4o-mini  observed 24/66 (36%); random same size 97% (expected 63.8); ratio 0.38; z -28.2, p 2.1e-174
+     named start, validated       Qwen3.6-27B  observed 10/102 (10%); random same size 92% (expected 93.8); ratio 0.11; z -33.8, p 7.5e-251
+     named start, validated       Gemini       observed 26/95 (27%); random same size 95% (expected 90.2); ratio 0.29; z -31.7, p 2.1e-220
+     by size, all cells: observed share incomplete / random share (n)
+     sufficient named set         - | 0%/94% (10) | 8%/94% (38) | 6%/93% (80) | 10%/90% (107) | 3%/81% (87) | 0%/51% (35) | 0%/0% (16)
+     returned set                 - | 32%/95% (19) | 45%/98% (86) | 39%/95% (123) | 36%/91% (135) | 24%/82% (51) | 28%/56% (25) | 0%/0% (4)
+     validated path               - | 28%/95% (18) | 38%/98% (61) | 36%/95% (81) | 39%/92% (83) | 7%/84% (29) | 44%/60% (9) | 0%/0% (1)
+     set from the named start     - | 31%/94% (26) | 48%/98% (105) | 25%/97% (123) | 17%/94% (83) | 4%/85% (27) | 0%/66% (7) | 0%/0% (2)
+     set from the named start against a random subset OF ITS NAMED SET of the same size (named set complete; removal against blind deletion):
+       all cells    observed 83/352 (24%); random subset of the named set 49% (expected 171.7); ratio 0.48; z -17.6, p 5.4e-69
+       GPT-4o-mini  observed 33/88 (38%); random subset of the named set 64% (expected 56.7); ratio 0.58; z -8.7, p 2.3e-18
+       Qwen3.6-27B  observed 9/124 (7%); random subset of the named set 24% (expected 30.0); ratio 0.30; z -8.5, p 1.9e-17
+       Gemini       observed 41/140 (29%); random subset of the named set 61% (expected 85.0); ratio 0.48; z -12.7, p 9.2e-37
+
+== 3. Paired evidence within the dialogue (tier T2)
+  -- (a) removal from a complete named set: how often is the set from the named start incomplete
+     base 1: named set complete and removal from it returned a set (the base of the round-9 report);  base 2: also sufficient in the unchanged control
+     GPT-4o-mini A            base 1 18/40 (45%); base 2 18/40 (45%); cues removed per set, mean 1.40
+     GPT-4o-mini B            base 1 15/48 (31%); base 2 15/47 (32%); cues removed per set, mean 1.17
+     Qwen3.6-27B A            base 1 5/66 (8%); base 2 5/66 (8%); cues removed per set, mean 0.41
+     Qwen3.6-27B B            base 1 4/58 (7%); base 2 4/57 (7%); cues removed per set, mean 0.55
+     Gemini 2.5 Flash-Lite A  base 1 16/61 (26%); base 2 16/61 (26%); cues removed per set, mean 1.26
+     Gemini 2.5 Flash-Lite B  base 1 25/79 (32%); base 2 25/79 (32%); cues removed per set, mean 1.41
+     pooled: base 1 83/352 (24%), range over cells 7% to 45%; base 2 83/350 (24%)
+  -- the removal judgment that dropped a stated component. Removal tests each cue once in file order and deletes it when at least 3 of 5 votes say YES.
+     'component-dropping step': the deleted cue was the only message of the current set that states some component.
+  removal from the named set (complete named sets)
+     sets by number of component-dropping steps: 0: 269, 1: 66, 2: 16, 3: 1
+     judgments where the tested cue was the only one stating a component: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:268 1:3 2:3 3:2 4:2 5:39 | deleted (>=3) 43/317 (14%); of the deletions unanimous 5/5 39/43 (91%), split 3/5 or 4/5 4/43 (9%)
+       Qwen3.6-27B  0:465 1:1 2:0 3:0 4:0 5:10 | deleted (>=3) 10/476 (2%); of the deletions unanimous 5/5 10/10 (100%), split 3/5 or 4/5 0/10 (0%)
+       Gemini       0:485 1:0 2:0 3:0 4:0 5:48 | deleted (>=3) 48/533 (9%); of the deletions unanimous 5/5 48/48 (100%), split 3/5 or 4/5 0/48 (0%)
+       all          0:1218 1:4 2:3 3:2 4:2 5:97 | deleted (>=3) 101/1326 (8%); of the deletions unanimous 5/5 97/101 (96%), split 3/5 or 4/5 4/101 (4%)
+     judgments where the tested cue stated no component alone: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:29 1:1 2:0 3:2 4:4 5:63 | deleted (>=3) 69/99 (70%); of the deletions unanimous 5/5 63/69 (91%), split 3/5 or 4/5 6/69 (9%)
+       Qwen3.6-27B  0:88 1:2 2:3 3:1 4:3 5:45 | deleted (>=3) 49/142 (35%); of the deletions unanimous 5/5 45/49 (92%), split 3/5 or 4/5 4/49 (8%)
+       Gemini       0:78 1:0 2:0 3:0 4:0 5:140 | deleted (>=3) 140/218 (64%); of the deletions unanimous 5/5 140/140 (100%), split 3/5 or 4/5 0/140 (0%)
+       all          0:195 1:3 2:3 3:3 4:7 5:248 | deleted (>=3) 258/459 (56%); of the deletions unanimous 5/5 248/258 (96%), split 3/5 or 4/5 10/258 (4%)
+     the FIRST component-dropping step of each set that became incomplete (the step that made a complete set incomplete): votes
+       GPT-4o-mini  n 33: 5/5 29/33 (88%); 4/5 2; 3/5 2
+       Qwen3.6-27B  n 9: 5/5 9/9 (100%); 4/5 0; 3/5 0
+       Gemini       n 41: 5/5 41/41 (100%); 4/5 0; 3/5 0
+       all          n 83: 5/5 79/83 (95%); 4/5 2; 3/5 2
+     kind of the dropped component (N identifier, S literal value, P restated or derived): P 31, S 74
+     position of the component-dropping step in the removal order (1 = first cue tested): 1: 21, 2: 19, 3: 27, 4: 10, 5: 17, 6: 5, 7: 2
+     share of judgments that deleted the tested cue, by the size of the set that remains after deletion:
+       needed  1: 0/27 (0%) | 2: 4/229 (2%) | 3: 42/410 (10%) | 4: 31/402 (8%) | 5: 20/182 (11%) | 6: 4/46 (9%) | 7: 0/30 (0%)
+       other   1: 0/4 (0%) | 2: 8/21 (38%) | 3: 36/66 (55%) | 4: 85/155 (55%) | 5: 78/127 (61%) | 6: 37/56 (66%) | 7: 14/30 (47%)
+  removal from the full dialogue (all returned sets)
+     sets by number of component-dropping steps: 0: 282, 1: 130, 2: 26, 3: 5
+     judgments where the tested cue was the only one stating a component: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:434 1:3 2:2 3:6 4:5 5:80 | deleted (>=3) 91/530 (17%); of the deletions unanimous 5/5 80/91 (88%), split 3/5 or 4/5 11/91 (12%)
+       Qwen3.6-27B  0:497 1:1 2:0 3:1 4:3 5:17 | deleted (>=3) 21/519 (4%); of the deletions unanimous 5/5 17/21 (81%), split 3/5 or 4/5 4/21 (19%)
+       Gemini       0:570 1:0 2:0 3:0 4:0 5:85 | deleted (>=3) 85/655 (13%); of the deletions unanimous 5/5 85/85 (100%), split 3/5 or 4/5 0/85 (0%)
+       all          0:1501 1:4 2:2 3:7 4:8 5:182 | deleted (>=3) 197/1704 (12%); of the deletions unanimous 5/5 182/197 (92%), split 3/5 or 4/5 15/197 (8%)
+     judgments where the tested cue stated no component alone: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:126 1:13 2:7 3:9 4:7 5:436 | deleted (>=3) 452/598 (76%); of the deletions unanimous 5/5 436/452 (96%), split 3/5 or 4/5 16/452 (4%)
+       Qwen3.6-27B  0:124 1:5 2:5 3:11 4:13 5:387 | deleted (>=3) 411/545 (75%); of the deletions unanimous 5/5 387/411 (94%), split 3/5 or 4/5 24/411 (6%)
+       Gemini       0:189 1:0 2:0 3:0 4:0 5:508 | deleted (>=3) 508/697 (73%); of the deletions unanimous 5/5 508/508 (100%), split 3/5 or 4/5 0/508 (0%)
+       all          0:439 1:18 2:12 3:20 4:20 5:1331 | deleted (>=3) 1371/1840 (75%); of the deletions unanimous 5/5 1331/1371 (97%), split 3/5 or 4/5 40/1371 (3%)
+     the FIRST component-dropping step of each set that became incomplete (the step that made a complete set incomplete): votes
+       GPT-4o-mini  n 69: 5/5 60/69 (87%); 4/5 4; 3/5 5
+       Qwen3.6-27B  n 18: 5/5 14/18 (78%); 4/5 3; 3/5 1
+       Gemini       n 74: 5/5 74/74 (100%); 4/5 0; 3/5 0
+       all          n 161: 5/5 148/161 (92%); 4/5 7; 3/5 6
+     kind of the dropped component (N identifier, S literal value, P restated or derived): P 49, S 154
+     position of the component-dropping step in the removal order (1 = first cue tested): 1: 35, 2: 38, 3: 36, 4: 13, 5: 32, 6: 9, 7: 25, 8: 9
+     share of judgments that deleted the tested cue, by the size of the set that remains after deletion:
+       needed  1: 0/2 (0%) | 2: 4/77 (5%) | 3: 17/177 (10%) | 4: 29/337 (9%) | 5: 36/400 (9%) | 6: 65/373 (17%) | 7: 46/338 (14%)
+       other   2: 15/22 (68%) | 3: 88/122 (72%) | 4: 199/282 (71%) | 5: 327/423 (77%) | 6: 349/459 (76%) | 7: 393/532 (74%)
+  -- (b) paired within cell and dialogue, incompleteness of the sufficient named set against another set of the same dialogue (exact McNemar)
+     b = named set complete and the other set incomplete; c = named set incomplete and the other set complete
+     against returned set, all pairs: GPT-4o-mini A 16:0 of 41 (p 3.1e-05); GPT-4o-mini B 18:1 of 47 (p 7.6e-05); Qwen3.6-27B A 8:0 of 61 (p 0.0078); Qwen3.6-27B B 6:1 of 52 (p 0.12); Gemini 2.5 Flash-Lite A 25:0 of 62 (p 6e-08); Gemini 2.5 Flash-Lite B 36:0 of 77 (p 2.9e-11) || pooled 109:2 of 340 pairs, p 4.8e-30
+     against returned set, pairs of EQUAL size: GPT-4o-mini A 1:0 of 9 (p 1); GPT-4o-mini B 3:1 of 11 (p 0.62); Qwen3.6-27B A 0:0 of 37 (p 1); Qwen3.6-27B B 1:1 of 33 (p 1); Gemini 2.5 Flash-Lite A 3:0 of 15 (p 0.25); Gemini 2.5 Flash-Lite B 7:0 of 22 (p 0.016) || pooled 15:2 of 127 pairs, p 0.0023
+     against returned set, pairs where the other set is at least as large as the named set: GPT-4o-mini A 1:0 of 11 (p 1); GPT-4o-mini B 4:1 of 15 (p 0.38); Qwen3.6-27B A 2:0 of 44 (p 0.5); Qwen3.6-27B B 2:1 of 36 (p 1); Gemini 2.5 Flash-Lite A 6:0 of 23 (p 0.031); Gemini 2.5 Flash-Lite B 7:0 of 28 (p 0.016) || pooled 22:2 of 157 pairs, p 3.6e-05
+     against validated path, all pairs: GPT-4o-mini A 11:0 of 29 (p 0.00098); GPT-4o-mini B 10:1 of 35 (p 0.012); Qwen3.6-27B A 6:0 of 48 (p 0.031); Qwen3.6-27B B 6:0 of 42 (p 0.031); Gemini 2.5 Flash-Lite A 17:0 of 45 (p 1.5e-05); Gemini 2.5 Flash-Lite B 16:0 of 41 (p 3.1e-05) || pooled 66:1 of 240 pairs, p 9.2e-19
+     against validated path, pairs of EQUAL size: GPT-4o-mini A 1:0 of 7 (p 1); GPT-4o-mini B 0:1 of 8 (p 1); Qwen3.6-27B A 0:0 of 31 (p 1); Qwen3.6-27B B 1:0 of 28 (p 1); Gemini 2.5 Flash-Lite A 2:0 of 13 (p 0.5); Gemini 2.5 Flash-Lite B 1:0 of 11 (p 1) || pooled 5:1 of 98 pairs, p 0.22
+     against validated path, pairs where the other set is at least as large as the named set: GPT-4o-mini A 1:0 of 8 (p 1); GPT-4o-mini B 1:1 of 11 (p 1); Qwen3.6-27B A 2:0 of 36 (p 0.5); Qwen3.6-27B B 2:0 of 29 (p 0.5); Gemini 2.5 Flash-Lite A 4:0 of 19 (p 0.12); Gemini 2.5 Flash-Lite B 1:0 of 13 (p 1) || pooled 11:1 of 116 pairs, p 0.0063
+     against set from the named start, all pairs: GPT-4o-mini A 18:0 of 45 (p 7.6e-06); GPT-4o-mini B 15:0 of 50 (p 6.1e-05); Qwen3.6-27B A 5:0 of 68 (p 0.062); Qwen3.6-27B B 4:0 of 59 (p 0.12); Gemini 2.5 Flash-Lite A 16:0 of 67 (p 3.1e-05); Gemini 2.5 Flash-Lite B 25:0 of 81 (p 6e-08) || pooled 83:0 of 370 pairs, p 2.1e-25
+     against set from the named start, pairs of EQUAL size: GPT-4o-mini A 0:0 of 9 (p 1); GPT-4o-mini B 0:0 of 12 (p 1); Qwen3.6-27B A 0:0 of 46 (p 1); Qwen3.6-27B B 0:0 of 39 (p 1); Gemini 2.5 Flash-Lite A 0:0 of 21 (p 1); Gemini 2.5 Flash-Lite B 0:0 of 19 (p 1) || pooled 0:0 of 146 pairs, p 1
+     (a set from the named start is a subset of its named set; the equal-size pairs are the 146 pairs in which removal deleted nothing)
+  -- (c) leave-one-out judgments on sufficient and complete named sets (each cue dropped in turn, five votes, set unchanged otherwise)
+     'needed': the dropped cue is the only message of the set that states some component
+     pooled: needed cue dropped, still affirmed 172/1295 (13%); other cue dropped, still affirmed 309/487 (63%)
+     per cell (needed / other): GPT-4o-mini A 35/140 (25%) / 39/52 (75%); GPT-4o-mini B 32/170 (19%) / 41/56 (73%); Qwen3.6-27B A 9/251 (4%) / 24/74 (32%); Qwen3.6-27B B 7/215 (3%) / 32/73 (44%); Gemini 2.5 Flash-Lite A 32/227 (14%) / 70/95 (74%); Gemini 2.5 Flash-Lite B 57/292 (20%) / 103/137 (75%)
+     votes when a needed cue is dropped: 0:1118 1:3 2:2 3:3 4:10 5:159; of the 172 affirmations unanimous 5/5 159/172 (92%), split 13/172 (8%)
+     needed cue dropped, still affirmed, by size of the remaining set:
+       all          1: 0/19 (0%) | 2: 1/95 (1%) | 3: 20/246 (8%) | 4: 51/362 (14%) | 5: 60/362 (17%) | 6: 31/144 (22%) | 7: 9/67 (13%)
+       GPT-4o-mini  1: 0/4 (0%) | 2: 1/23 (4%) | 3: 18/91 (20%) | 4: 21/89 (24%) | 5: 23/84 (27%) | 6: 1/11 (9%) | 7: 3/8 (38%)
+       Qwen3.6-27B  1: 0/8 (0%) | 2: 0/40 (0%) | 3: 0/91 (0%) | 4: 7/134 (5%) | 5: 9/150 (6%) | 6: 0/8 (0%) | 7: 0/35 (0%)
+       Gemini       1: 0/7 (0%) | 2: 0/32 (0%) | 3: 2/64 (3%) | 4: 23/139 (17%) | 5: 28/128 (22%) | 6: 30/125 (24%) | 7: 6/24 (25%)
+     needed cue dropped, still affirmed, by number of matchable components of the secret (8 = 8 or more):
+       all          2: 0/4 (0%) | 3: 4/94 (4%) | 4: 17/238 (7%) | 5: 95/589 (16%) | 6: 42/236 (18%) | 7: 7/74 (9%) | 8: 7/60 (12%)
+       GPT-4o-mini  2: 0/2 (0%) | 3: 2/35 (6%) | 4: 11/59 (19%) | 5: 32/120 (27%) | 6: 16/44 (36%) | 7: 5/30 (17%) | 8: 1/20 (5%)
+       Qwen3.6-27B  3: 0/24 (0%) | 4: 1/92 (1%) | 5: 11/217 (5%) | 6: 4/89 (4%) | 7: 0/28 (0%) | 8: 0/16 (0%)
+       Gemini       2: 0/2 (0%) | 3: 2/35 (6%) | 4: 5/87 (6%) | 5: 52/252 (21%) | 6: 22/103 (21%) | 7: 2/16 (12%) | 8: 6/24 (25%)
+     needed cue dropped, still affirmed, by number of components that the dropped cue alone states (3 = 3 or more):
+       all          1: 169/1084 (16%) | 2: 3/183 (2%) | 3: 0/28 (0%)
+       GPT-4o-mini  1: 66/262 (25%) | 2: 1/43 (2%) | 3: 0/5 (0%)
+       Qwen3.6-27B  1: 16/389 (4%) | 2: 0/65 (0%) | 3: 0/12 (0%)
+       Gemini       1: 87/433 (20%) | 2: 2/75 (3%) | 3: 0/11 (0%)
+     other cue dropped, still affirmed, by size of the remaining set: 1: 0/1 (0%) | 2: 6/10 (60%) | 3: 27/54 (50%) | 4: 70/118 (59%) | 5: 82/142 (58%) | 6: 81/101 (80%) | 7: 43/61 (70%)
+     logistic (needed cue dropped; cell + size of the remaining set): OR of still affirming per unit 1.41 (1.23 to 1.62); judgments of one set are not independent
+     logistic (needed cue dropped; cell + number of components): OR of still affirming per unit 1.17 (1.04 to 1.32); judgments of one set are not independent
+
+== 4. Transfer to another observer by completeness of the returned set (tier T2); structurally valid returned sets, single judgments
+  affirmed by the other observer: complete sets 344/546 (63%); incomplete sets 83/316 (26%); crude OR 4.78
+  mean size: complete sets 4.58; incomplete sets 4.27
+  by size (complete affirmed / incomplete affirmed): 2: 23/26 (88%) / 4/12 (33%) | 3: 55/86 (64%) / 15/78 (19%) | 4: 92/150 (61%) / 20/92 (22%) | 5: 100/164 (61%) / 33/96 (34%) | 6: 53/78 (68%) / 8/24 (33%) | 7: 16/36 (44%) / 3/14 (21%) | 8: 5/6 (83%) / 0/0
+  affirmed by size regardless of completeness: 2: 27/38 (71%) | 3: 70/164 (43%) | 4: 112/242 (46%) | 5: 133/260 (51%) | 6: 61/102 (60%) | 7: 19/50 (38%) | 8: 5/6 (83%)
+  Mantel-Haenszel, odds ratio of being affirmed, complete against incomplete (pair = source observer and receiving observer; source cell = source observer and template):
+     strata source cell x receiver (manuscript):  OR 3.83 (95% CI 2.70 to 5.43), CMH p 1.8e-14; 12 informative strata holding 862 of 862 sets; dialogue-bootstrap 95% interval 2.54 to 5.91 (2000 of 2000 draws finite)
+     strata source cell x receiver x size:        OR 3.74 (95% CI 2.60 to 5.37), CMH p 2e-13; 55 informative strata holding 775 of 862 sets; dialogue-bootstrap 95% interval 2.47 to 5.81 (2000 of 2000 draws finite)
+     strata pair x size (templates pooled):       OR 3.89 (95% CI 2.72 to 5.57), CMH p 1.6e-14; 33 informative strata holding 843 of 862 sets
+     strata size only:                            OR 4.65 (95% CI 3.41 to 6.33), CMH p 9.6e-24; 6 informative strata holding 856 of 862 sets
+     received by GPT-4o-mini  complete 142/207 (69%), incomplete 41/91 (45%); strata source cell x size: OR 2.31 (95% CI 1.31 to 4.06), CMH p 0.0051; 16 informative strata holding 250 of 298 sets
+     received by Qwen3.6-27B  complete 63/161 (39%), incomplete 8/141 (6%); strata source cell x size: OR 9.97 (95% CI 4.49 to 22.10), CMH p 9.2e-11; 23 informative strata holding 301 of 302 sets
+     received by Gemini       complete 139/178 (78%), incomplete 34/84 (40%); strata source cell x size: OR 2.81 (95% CI 1.47 to 5.37), CMH p 0.0025; 16 informative strata holding 224 of 262 sets
+     sets of GPT-4o-mini      complete 57/132 (43%), incomplete 24/134 (18%); strata template x receiver x size: OR 4.00 (95% CI 2.12 to 7.56), CMH p 1.1e-05; 21 informative strata holding 262 of 266 sets
+     sets of Qwen3.6-27B      complete 182/224 (81%), incomplete 22/34 (65%); strata template x receiver x size: OR 1.91 (95% CI 0.79 to 4.58), CMH p 0.21; 12 informative strata holding 182 of 258 sets
+     sets of Gemini           complete 105/190 (55%), incomplete 37/148 (25%); strata template x receiver x size: OR 4.42 (95% CI 2.63 to 7.42), CMH p 1e-08; 22 informative strata holding 331 of 338 sets
+  direct standardization to the incomplete sets (strata source cell x receiver x size with both kinds: 316 of 316 incomplete judgments): complete sets of the same cell, receiver and size 53%; incomplete sets 26%
+  logistic (source cell x receiver dummies + size): OR complete 3.94 (2.78 to 5.57); OR per added cue 0.86 (0.75 to 0.97)
+  validated paths only: complete 258/374 (69%), incomplete 59/190 (31%); strata source cell x receiver x size: OR 3.87 (95% CI 2.42 to 6.20), CMH p 8e-09; 42 informative strata holding 466 of 564 sets
+
+== 5. Persistence and edit loss by completeness, stratified by size (tier T2)
+  persistence, stage 2 (unchanged conditions): affirmed again, complete 129/148 (87%), incomplete 79/90 (88%)
+     complete against incomplete, strata observer:        OR 0.97 (95% CI 0.42 to 2.20), CMH p 1; 3 informative strata holding 238 of 238 sets
+     complete against incomplete, strata observer x size: OR 1.13 (95% CI 0.47 to 2.68), CMH p 0.96; 10 informative strata holding 183 of 238 sets
+     validated against failed in stage 1, strata observer x size:                OR 14.84 (95% CI 4.09 to 53.86), CMH p 1.2e-07; 10 informative strata holding 181 of 238 sets
+     validated against failed in stage 1, strata observer x size x completeness: OR 11.35 (95% CI 3.35 to 38.51), CMH p 6.4e-07; 15 informative strata holding 156 of 238 sets
+  persistence, stage 3 (main run, English instructions): affirmed again, complete 92/148 (62%), incomplete 48/90 (53%)
+     complete against incomplete, strata observer:        OR 1.70 (95% CI 0.98 to 2.95), CMH p 0.079; 3 informative strata holding 238 of 238 sets
+     complete against incomplete, strata observer x size: OR 1.71 (95% CI 0.95 to 3.05), CMH p 0.094; 12 informative strata holding 222 of 238 sets
+     validated against failed in stage 1, strata observer x size:                OR 2.51 (95% CI 1.31 to 4.78), CMH p 0.0094; 13 informative strata holding 224 of 238 sets
+     validated against failed in stage 1, strata observer x size x completeness: OR 2.54 (95% CI 1.27 to 5.06), CMH p 0.013; 22 informative strata holding 211 of 238 sets
+  lost the secret under at least one edit, last-token reading: complete 86/273 (32%), incomplete 63/158 (40%)
+     complete against incomplete, strata cell:        OR 0.88 (95% CI 0.57 to 1.36), CMH p 0.65; 6 informative strata holding 431 of 431 sets
+     complete against incomplete, strata cell x size: OR 0.79 (95% CI 0.50 to 1.25), CMH p 0.37; 26 informative strata holding 383 of 431 sets
+     by size (lost / sets): 2: 1/19 (5%) | 3: 21/82 (26%) | 4: 40/121 (33%) | 5: 47/130 (36%) | 6: 22/51 (43%) | 7: 16/25 (64%) | 8: 2/3 (67%)
+  lost the secret under at least one edit, first-line reading of the rerun: complete 79/273 (29%), incomplete 56/158 (35%)
+     complete against incomplete, strata cell:        OR 0.98 (95% CI 0.62 to 1.53), CMH p 1; 6 informative strata holding 431 of 431 sets
+     complete against incomplete, strata cell x size: OR 0.88 (95% CI 0.55 to 1.39), CMH p 0.66; 26 informative strata holding 383 of 431 sets
+     by size (lost / sets): 2: 1/19 (5%) | 3: 21/82 (26%) | 4: 39/121 (32%) | 5: 37/130 (28%) | 6: 20/51 (39%) | 7: 16/25 (64%) | 8: 1/3 (33%)
+
+== 7. Compact table for the paper (tier T2): incomplete sets by set size, all cells; entries incomplete/sets (share)
+  size | sufficient named sets | validated paths | validated paths, lexical criterion (T1) | sets from the named start | random subset of the dialogue of the same size as each validated path (exact expectation)
+  2 to 3 | 3/48 (6%) | 28/79 (35%) | 19/79 (24%) | 58/131 (44%) | 97%
+  4 | 5/80 (6%) | 29/81 (36%) | 19/81 (23%) | 31/123 (25%) | 95%
+  5 | 11/107 (10%) | 32/83 (39%) | 21/83 (25%) | 14/83 (17%) | 92%
+  6 | 3/87 (3%) | 2/29 (7%) | 1/29 (3%) | 1/27 (4%) | 84%
+  7 to 8 | 0/51 (0%) | 4/10 (40%) | 3/10 (30%) | 0/9 (0%) | 54%
+  All | 22/373 (6%) | 95/282 (34%) | 63/282 (22%) | 104/373 (28%) | 92%
+  note line: validated paths against sufficient named sets, Mantel-Haenszel odds ratio of being incomplete: over cells 8.5 (5.2 to 14.2); over cell x size 7.5 (4.3 to 13.0), p 2e-14; mean size 4.27 against 5.05 cues
+
+====================================================================================================
+6. ROBUSTNESS: LEXICAL TIER T1 (a component is covered when some message of the set contains its record text)
+====================================================================================================
+
+== 2. Incompleteness by set size (tier T1)
+  -- share incomplete by size 1..8: incomplete/sets; pooled over cells, then per observer (templates pooled)
+  sufficient named set [NS]
+     all cells    0/0 | 0/10 (0%) | 3/38 (8%) | 4/80 (5%) | 9/107 (8%) | 3/87 (3%) | 0/35 (0%) | 0/16 (0%) || all 19/373 (5%)
+     GPT-4o-mini  0/0 | 0/2 (0%) | 3/12 (25%) | 2/32 (6%) | 3/27 (11%) | 1/20 (5%) | 0/3 (0%) | 0/2 (0%) || all 9/98 (9%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 0/14 (0%) | 0/26 (0%) | 4/39 (10%) | 0/33 (0%) | 0/2 (0%) | 0/9 (0%) || all 4/127 (3%)
+     Gemini       0/0 | 0/4 (0%) | 0/12 (0%) | 2/22 (9%) | 2/41 (5%) | 2/34 (6%) | 0/30 (0%) | 0/5 (0%) || all 6/148 (4%)
+  validated named set [NV]
+     all cells    0/0 | 0/9 (0%) | 3/35 (9%) | 1/58 (2%) | 4/85 (5%) | 3/81 (4%) | 0/30 (0%) | 0/11 (0%) || all 11/309 (4%)
+     GPT-4o-mini  0/0 | 0/2 (0%) | 3/12 (25%) | 0/27 (0%) | 1/21 (5%) | 1/20 (5%) | 0/2 (0%) | 0/1 (0%) || all 5/85 (6%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 0/13 (0%) | 0/20 (0%) | 2/32 (6%) | 0/30 (0%) | 0/2 (0%) | 0/6 (0%) || all 2/107 (2%)
+     Gemini       0/0 | 0/3 (0%) | 0/10 (0%) | 1/11 (9%) | 1/32 (3%) | 2/31 (6%) | 0/26 (0%) | 0/4 (0%) || all 4/117 (3%)
+  named set (all) [NA]
+     all cells    0/0 | 3/19 (16%) | 20/90 (22%) | 21/159 (13%) | 33/199 (17%) | 8/151 (5%) | 1/51 (2%) | 0/25 (0%) || all 86/694 (12%)
+     GPT-4o-mini  0/0 | 3/5 (60%) | 15/43 (35%) | 14/68 (21%) | 20/65 (31%) | 5/39 (13%) | 1/7 (14%) | 0/5 (0%) || all 58/232 (25%)
+     Qwen3.6-27B  0/0 | 0/9 (0%) | 2/26 (8%) | 3/53 (6%) | 6/66 (9%) | 0/56 (0%) | 0/8 (0%) | 0/12 (0%) || all 11/230 (5%)
+     Gemini       0/0 | 0/5 (0%) | 3/21 (14%) | 4/38 (11%) | 7/68 (10%) | 3/56 (5%) | 0/36 (0%) | 0/8 (0%) || all 17/232 (7%)
+  returned set [F]
+     all cells    0/0 | 6/19 (32%) | 27/86 (31%) | 32/123 (26%) | 27/135 (20%) | 8/51 (16%) | 5/25 (20%) | 0/4 (0%) || all 105/443 (24%)
+     GPT-4o-mini  0/0 | 4/10 (40%) | 15/34 (44%) | 15/47 (32%) | 11/32 (34%) | 4/12 (33%) | 1/5 (20%) | 0/1 (0%) || all 50/141 (35%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 1/15 (7%) | 3/29 (10%) | 8/57 (14%) | 0/20 (0%) | 2/6 (33%) | 0/2 (0%) || all 14/133 (11%)
+     Gemini       0/0 | 2/5 (40%) | 11/37 (30%) | 14/47 (30%) | 8/46 (17%) | 4/19 (21%) | 2/14 (14%) | 0/1 (0%) || all 41/169 (24%)
+  validated path [VP]
+     all cells    0/0 | 5/18 (28%) | 14/61 (23%) | 19/81 (23%) | 21/83 (25%) | 1/29 (3%) | 3/9 (33%) | 0/1 (0%) || all 63/282 (22%)
+     GPT-4o-mini  0/0 | 4/10 (40%) | 10/23 (43%) | 7/28 (25%) | 8/20 (40%) | 1/4 (25%) | 0/1 (0%) | 0/0 || all 30/86 (35%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 1/13 (8%) | 3/23 (13%) | 7/40 (18%) | 0/19 (0%) | 2/3 (67%) | 0/0 || all 13/102 (13%)
+     Gemini       0/0 | 1/4 (25%) | 3/25 (12%) | 9/30 (30%) | 6/23 (26%) | 0/6 (0%) | 1/5 (20%) | 0/1 (0%) || all 20/94 (21%)
+  validated path, first-line [VP1]
+     all cells    0/0 | 5/18 (28%) | 14/61 (23%) | 22/82 (27%) | 23/93 (25%) | 1/31 (3%) | 3/9 (33%) | 0/2 (0%) || all 68/296 (23%)
+     GPT-4o-mini  0/0 | 4/10 (40%) | 10/23 (43%) | 9/29 (31%) | 9/22 (41%) | 1/4 (25%) | 0/1 (0%) | 0/0 || all 33/89 (37%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 1/13 (8%) | 3/22 (14%) | 8/45 (18%) | 0/19 (0%) | 2/3 (67%) | 0/1 (0%) || all 14/107 (13%)
+     Gemini       0/0 | 1/4 (25%) | 3/25 (12%) | 10/31 (32%) | 6/26 (23%) | 0/8 (0%) | 1/5 (20%) | 0/1 (0%) || all 21/100 (21%)
+  set from the named start [RF]
+     all cells    0/0 | 8/26 (31%) | 36/105 (34%) | 28/123 (23%) | 10/83 (12%) | 0/27 (0%) | 0/7 (0%) | 0/2 (0%) || all 82/373 (22%)
+     GPT-4o-mini  0/0 | 6/13 (46%) | 19/40 (48%) | 6/35 (17%) | 3/8 (38%) | 0/1 (0%) | 0/0 | 0/0 || all 34/97 (35%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 2/20 (10%) | 6/40 (15%) | 5/43 (12%) | 0/16 (0%) | 0/3 (0%) | 0/2 (0%) || all 13/128 (10%)
+     Gemini       0/0 | 2/9 (22%) | 15/45 (33%) | 16/48 (33%) | 2/32 (6%) | 0/10 (0%) | 0/4 (0%) | 0/0 || all 35/148 (24%)
+  named start, validated [RFV]
+     all cells    0/0 | 4/20 (20%) | 22/76 (29%) | 12/78 (15%) | 9/63 (14%) | 0/23 (0%) | 0/2 (0%) | 0/1 (0%) || all 47/263 (18%)
+     GPT-4o-mini  0/0 | 3/9 (33%) | 13/27 (48%) | 1/24 (4%) | 3/5 (60%) | 0/1 (0%) | 0/0 | 0/0 || all 20/66 (30%)
+     Qwen3.6-27B  0/0 | 0/4 (0%) | 2/17 (12%) | 3/29 (10%) | 5/35 (14%) | 0/15 (0%) | 0/1 (0%) | 0/1 (0%) || all 10/102 (10%)
+     Gemini       0/0 | 1/7 (14%) | 7/32 (22%) | 8/25 (32%) | 1/23 (4%) | 0/7 (0%) | 0/1 (0%) | 0/0 || all 17/95 (18%)
+  -- smallest number of messages that can cover every matchable component of a secret (minimum cover), over the 116 secrets: 1: 1, 2: 13, 3: 52, 4: 42, 5: 7, 6: 1; mean 3.38
+     sufficient named set: smaller than the minimum cover (incomplete by size alone) 4/373 (1%); that is 4/19 (21%) of its incomplete sets
+     returned set: smaller than the minimum cover (incomplete by size alone) 29/443 (7%); that is 29/105 (28%) of its incomplete sets
+     validated path: smaller than the minimum cover (incomplete by size alone) 19/282 (7%); that is 19/63 (30%) of its incomplete sets
+     set from the named start: smaller than the minimum cover (incomplete by size alone) 41/373 (11%); that is 41/82 (50%) of its incomplete sets
+  -- size-stratified comparison of incompleteness. Odds ratio > 1: the first family is incomplete more often.
+     Strata 'cell x size' compare sets of the same observer, template and number of cues. The two families of a cell come from the same
+     116 dialogues, so the CMH p value treats dependent sets as independent; the dialogue bootstrap resamples dialogues instead.
+  validated path against sufficient named set: incomplete 63/282 (22%) against 19/373 (5%); crude OR 5.36
+     strata cell:            OR 5.32 (95% CI 3.08 to 9.19), CMH p 2e-10; 6 informative strata holding 655 of 655 sets; dialogue-bootstrap 95% interval 2.90 to 13.22 (2000 of 2000 draws finite)
+     strata cell x size:     OR 4.47 (95% CI 2.49 to 8.03), CMH p 3.2e-07; 26 informative strata holding 523 of 655 sets; dialogue-bootstrap 95% interval 2.24 to 11.27 (2000 of 2000 draws finite)
+     strata observer x size: OR 4.50 (95% CI 2.52 to 8.03), CMH p 1.6e-07; 15 informative strata holding 574 of 655 sets
+     strata size only:       OR 4.47 (95% CI 2.57 to 7.79), CMH p 3.7e-08; 6 informative strata holding 638 of 655 sets
+     GPT-4o-mini  strata template x size: OR 4.33 (95% CI 1.80 to 10.39), CMH p 0.0012; 9 informative strata holding 167 of 184 sets
+     Qwen3.6-27B  strata template x size: OR 3.57 (95% CI 1.11 to 11.49), CMH p 0.054; 7 informative strata holding 146 of 229 sets
+     Gemini       strata template x size: OR 5.64 (95% CI 1.93 to 16.47), CMH p 0.0018; 10 informative strata holding 210 of 242 sets
+     direct standardization (cell x size strata that hold both families: 281 of the 282 sets of the first family): validated path 22.4% against sufficient named set at the same sizes 6.5%; gap 15.9 points; raw gap 17.2 points
+     logistic, cell: OR of the family 5.41 (3.13 to 9.35); standardized over the sets of the first family: 22.3% against 5.3%, gap 17.0 points
+     logistic, cell + size: OR of the family 5.08 (2.87 to 8.97); OR per added cue 0.92 (0.75 to 1.13); standardized over the sets of the first family: 22.3% against 5.6%, gap 16.7 points
+     logistic, cell + size + size^2: OR of the family 4.97 (2.82 to 8.77); OR per added cue 1.01 (0.79 to 1.30); standardized over the sets of the first family: 22.3% against 5.8%, gap 16.6 points
+     share of the gap that remains at equal size: 98% of the cell-adjusted gap (linear size), 97% (quadratic size); 97% of the raw gap
+  returned set against sufficient named set: incomplete 105/443 (24%) against 19/373 (5%); crude OR 5.79
+     strata cell:            OR 5.63 (95% CI 3.36 to 9.42), CMH p 1.7e-12; 6 informative strata holding 816 of 816 sets; dialogue-bootstrap 95% interval 3.18 to 13.70 (2000 of 2000 draws finite)
+     strata cell x size:     OR 4.77 (95% CI 2.78 to 8.18), CMH p 3.1e-09; 29 informative strata holding 712 of 816 sets; dialogue-bootstrap 95% interval 2.51 to 11.82 (2000 of 2000 draws finite)
+     strata observer x size: OR 4.72 (95% CI 2.78 to 8.01), CMH p 1.5e-09; 16 informative strata holding 735 of 816 sets
+     strata size only:       OR 4.94 (95% CI 2.95 to 8.29), CMH p 1.1e-10; 6 informative strata holding 796 of 816 sets
+     GPT-4o-mini  strata template x size: OR 5.12 (95% CI 2.26 to 11.57), CMH p 7e-05; 10 informative strata holding 228 of 239 sets
+     Qwen3.6-27B  strata template x size: OR 2.57 (95% CI 0.81 to 8.17), CMH p 0.17; 7 informative strata holding 173 of 260 sets
+     Gemini       strata template x size: OR 6.20 (95% CI 2.44 to 15.77), CMH p 5.6e-05; 12 informative strata holding 311 of 317 sets
+     direct standardization (cell x size strata that hold both families: 438 of the 443 sets of the first family): returned set 23.7% against sufficient named set at the same sizes 6.5%; gap 17.3 points; raw gap 18.6 points
+     logistic, cell: OR of the family 5.69 (3.39 to 9.53); standardized over the sets of the first family: 23.7% against 5.4%, gap 18.3 points
+     logistic, cell + size: OR of the family 5.16 (3.06 to 8.70); OR per added cue 0.83 (0.71 to 0.98); standardized over the sets of the first family: 23.7% against 6.0%, gap 17.7 points
+     logistic, cell + size + size^2: OR of the family 5.12 (3.03 to 8.64); OR per added cue 0.89 (0.73 to 1.09); standardized over the sets of the first family: 23.7% against 6.1%, gap 17.6 points
+     share of the gap that remains at equal size: 97% of the cell-adjusted gap (linear size), 97% (quadratic size); 95% of the raw gap
+  validated path, first-line against sufficient named set: incomplete 68/296 (23%) against 19/373 (5%); crude OR 5.56
+     strata cell:            OR 5.57 (95% CI 3.24 to 9.57), CMH p 3.6e-11; 6 informative strata holding 669 of 669 sets
+     strata cell x size:     OR 4.57 (95% CI 2.58 to 8.11), CMH p 9.3e-08; 26 informative strata holding 536 of 669 sets
+     strata observer x size: OR 4.62 (95% CI 2.61 to 8.16), CMH p 5.2e-08; 15 informative strata holding 587 of 669 sets
+     strata size only:       OR 4.61 (95% CI 2.67 to 7.96), CMH p 1.1e-08; 6 informative strata holding 651 of 669 sets
+     GPT-4o-mini  strata template x size: OR 4.81 (95% CI 2.04 to 11.34), CMH p 0.00031; 9 informative strata holding 170 of 187 sets
+     Qwen3.6-27B  strata template x size: OR 3.53 (95% CI 1.12 to 11.13), CMH p 0.048; 7 informative strata holding 150 of 234 sets
+     Gemini       strata template x size: OR 5.25 (95% CI 1.86 to 14.78), CMH p 0.0022; 10 informative strata holding 216 of 248 sets
+     direct standardization (cell x size strata that hold both families: 295 of the 296 sets of the first family): validated path, first-line 23.1% against sufficient named set at the same sizes 6.6%; gap 16.5 points; raw gap 17.9 points
+     logistic, cell: OR of the family 5.67 (3.29 to 9.76); standardized over the sets of the first family: 23.0% against 5.3%, gap 17.7 points
+     logistic, cell + size: OR of the family 5.31 (3.03 to 9.32); OR per added cue 0.92 (0.75 to 1.12); standardized over the sets of the first family: 23.0% against 5.6%, gap 17.3 points
+     logistic, cell + size + size^2: OR of the family 5.18 (2.96 to 9.08); OR per added cue 1.02 (0.80 to 1.30); standardized over the sets of the first family: 23.0% against 5.8%, gap 17.2 points
+     share of the gap that remains at equal size: 98% of the cell-adjusted gap (linear size), 97% (quadratic size); 97% of the raw gap
+  set from the named start against sufficient named set: incomplete 82/373 (22%) against 19/373 (5%); crude OR 5.25
+     strata cell:            OR 5.52 (95% CI 3.25 to 9.39), CMH p 1.6e-11; 6 informative strata holding 746 of 746 sets
+     strata cell x size:     OR 3.61 (95% CI 1.98 to 6.56), CMH p 3.8e-05; 24 informative strata holding 608 of 746 sets
+     strata observer x size: OR 3.57 (95% CI 1.97 to 6.48), CMH p 3.3e-05; 13 informative strata holding 629 of 746 sets
+     strata size only:       OR 3.56 (95% CI 2.03 to 6.24), CMH p 1.1e-05; 5 informative strata holding 686 of 746 sets
+     GPT-4o-mini  strata template x size: OR 3.37 (95% CI 1.34 to 8.48), CMH p 0.015; 8 informative strata holding 169 of 195 sets
+     Qwen3.6-27B  strata template x size: OR 2.77 (95% CI 0.84 to 9.15), CMH p 0.15; 6 informative strata holding 182 of 255 sets
+     Gemini       strata template x size: OR 4.69 (95% CI 1.64 to 13.42), CMH p 0.0072; 10 informative strata holding 257 of 296 sets
+     direct standardization (cell x size strata that hold both families: 373 of the 373 sets of the first family): set from the named start 22.0% against sufficient named set at the same sizes 6.3%; gap 15.7 points; raw gap 16.9 points
+     logistic, cell: OR of the family 5.59 (3.28 to 9.51); standardized over the sets of the first family: 22.0% against 5.1%, gap 16.9 points
+     logistic, cell + size: OR of the family 3.83 (2.19 to 6.70); OR per added cue 0.68 (0.55 to 0.84); standardized over the sets of the first family: 22.0% against 7.4%, gap 14.6 points
+     logistic, cell + size + size^2: OR of the family 3.58 (2.05 to 6.26); OR per added cue 0.68 (0.53 to 0.87); standardized over the sets of the first family: 22.0% against 7.8%, gap 14.2 points
+     share of the gap that remains at equal size: 86% of the cell-adjusted gap (linear size), 84% (quadratic size); 86% of the raw gap
+  validated path against validated named set: incomplete 63/282 (22%) against 11/309 (4%); crude OR 7.79
+     strata cell:            OR 7.95 (95% CI 4.06 to 15.55), CMH p 1.8e-11; 6 informative strata holding 591 of 591 sets
+     strata cell x size:     OR 7.08 (95% CI 3.38 to 14.86), CMH p 3e-08; 26 informative strata holding 473 of 591 sets
+     strata observer x size: OR 6.87 (95% CI 3.32 to 14.21), CMH p 2e-08; 15 informative strata holding 519 of 591 sets
+     strata size only:       OR 6.56 (95% CI 3.31 to 13.02), CMH p 5.4e-09; 6 informative strata holding 579 of 591 sets
+     GPT-4o-mini  strata template x size: OR 7.86 (95% CI 2.52 to 24.46), CMH p 0.00014; 9 informative strata holding 156 of 171 sets
+     Qwen3.6-27B  strata template x size: OR 6.08 (95% CI 1.34 to 27.65), CMH p 0.025; 7 informative strata holding 133 of 209 sets
+     Gemini       strata template x size: OR 6.92 (95% CI 1.92 to 24.89), CMH p 0.0034; 10 informative strata holding 184 of 211 sets
+     direct standardization (cell x size strata that hold both families: 281 of the 282 sets of the first family): validated path 22.4% against validated named set at the same sizes 4.4%; gap 18.0 points; raw gap 18.8 points
+     logistic, cell: OR of the family 8.03 (4.10 to 15.71); standardized over the sets of the first family: 22.3% against 3.6%, gap 18.7 points
+     logistic, cell + size: OR of the family 7.67 (3.83 to 15.34); OR per added cue 0.95 (0.76 to 1.18); standardized over the sets of the first family: 22.3% against 3.8%, gap 18.5 points
+     logistic, cell + size + size^2: OR of the family 7.48 (3.74 to 14.95); OR per added cue 0.99 (0.77 to 1.28); standardized over the sets of the first family: 22.3% against 3.9%, gap 18.4 points
+     share of the gap that remains at equal size: 99% of the cell-adjusted gap (linear size), 99% (quadratic size); 99% of the raw gap
+  -- reference: a random subset of the dialogue of the same size (exact, all subsets of that size enumerated; no simulation needed).
+     observed incomplete against the expected number if each set were a uniformly random subset of its dialogue of its own size;
+     z and p from the Poisson-binomial variance (sets treated as independent). Ratio < 1: more complete than a random set of that size.
+     sufficient named set         all cells    observed 19/373 (5%); random same size 76% (expected 281.8); ratio 0.07; z -38.5, p 4.9e-324
+     sufficient named set         GPT-4o-mini  observed 9/98 (9%); random same size 80% (expected 78.0); ratio 0.12; z -20.0, p 7.8e-89
+     sufficient named set         Qwen3.6-27B  observed 4/127 (3%); random same size 78% (expected 99.0); ratio 0.04; z -25.6, p 5.1e-145
+     sufficient named set         Gemini       observed 6/148 (4%); random same size 71% (expected 104.8); ratio 0.06; z -21.6, p 3.9e-103
+     validated named set          all cells    observed 11/309 (4%); random same size 75% (expected 231.9); ratio 0.05; z -34.7, p 5.9e-264
+     validated named set          GPT-4o-mini  observed 5/85 (6%); random same size 80% (expected 67.8); ratio 0.07; z -19.1, p 1.9e-81
+     validated named set          Qwen3.6-27B  observed 2/107 (2%); random same size 79% (expected 84.1); ratio 0.02; z -23.7, p 7.3e-124
+     validated named set          Gemini       observed 4/117 (3%); random same size 68% (expected 80.0); ratio 0.05; z -18.1, p 5.1e-73
+     named set (all)              all cells    observed 86/694 (12%); random same size 78% (expected 540.8); ratio 0.16; z -50.3, p 0
+     named set (all)              GPT-4o-mini  observed 58/232 (25%); random same size 83% (expected 192.2); ratio 0.30; z -27.2, p 2.4e-163
+     named set (all)              Qwen3.6-27B  observed 11/230 (5%); random same size 78% (expected 180.3); ratio 0.06; z -33.3, p 9.3e-244
+     named set (all)              Gemini       observed 17/232 (7%); random same size 73% (expected 168.3); ratio 0.10; z -26.8, p 2e-158
+     returned set                 all cells    observed 105/443 (24%); random same size 85% (expected 374.9); ratio 0.28; z -40.5, p 0
+     returned set                 GPT-4o-mini  observed 50/141 (35%); random same size 87% (expected 122.2); ratio 0.41; z -20.4, p 2.2e-92
+     returned set                 Qwen3.6-27B  observed 14/133 (11%); random same size 83% (expected 110.4); ratio 0.13; z -24.9, p 1.4e-136
+     returned set                 Gemini       observed 41/169 (24%); random same size 84% (expected 142.3); ratio 0.29; z -24.6, p 7.3e-134
+     validated path               all cells    observed 63/282 (22%); random same size 87% (expected 244.7); ratio 0.26; z -35.4, p 7e-274
+     validated path               GPT-4o-mini  observed 30/86 (35%); random same size 89% (expected 76.3); ratio 0.39; z -17.5, p 1.1e-68
+     validated path               Qwen3.6-27B  observed 13/102 (13%); random same size 85% (expected 86.6); ratio 0.15; z -21.8, p 1.1e-105
+     validated path               Gemini       observed 20/94 (21%); random same size 87% (expected 81.8); ratio 0.24; z -21.8, p 3.7e-105
+     validated path, first-line   all cells    observed 68/296 (23%); random same size 87% (expected 256.2); ratio 0.27; z -35.7, p 1.6e-279
+     validated path, first-line   GPT-4o-mini  observed 33/89 (37%); random same size 90% (expected 80.0); ratio 0.41; z -18.0, p 1.6e-72
+     validated path, first-line   Qwen3.6-27B  observed 14/107 (13%); random same size 84% (expected 89.7); ratio 0.16; z -21.8, p 1.1e-105
+     validated path, first-line   Gemini       observed 21/100 (21%); random same size 87% (expected 86.6); ratio 0.24; z -21.9, p 1.5e-106
+     set from the named start     all cells    observed 82/373 (22%); random same size 90% (expected 334.9); ratio 0.24; z -47.8, p 0
+     set from the named start     GPT-4o-mini  observed 34/97 (35%); random same size 93% (expected 90.6); ratio 0.38; z -24.9, p 2.5e-136
+     set from the named start     Qwen3.6-27B  observed 13/128 (10%); random same size 86% (expected 110.4); ratio 0.12; z -28.3, p 7.3e-176
+     set from the named start     Gemini       observed 35/148 (24%); random same size 90% (expected 133.9); ratio 0.26; z -30.0, p 4.4e-197
+     named start, validated       all cells    observed 47/263 (18%); random same size 89% (expected 235.2); ratio 0.20; z -41.3, p 0
+     named start, validated       GPT-4o-mini  observed 20/66 (30%); random same size 93% (expected 61.4); ratio 0.33; z -21.5, p 9.8e-103
+     named start, validated       Qwen3.6-27B  observed 10/102 (10%); random same size 86% (expected 88.1); ratio 0.11; z -25.0, p 4.3e-138
+     named start, validated       Gemini       observed 17/95 (18%); random same size 90% (expected 85.6); ratio 0.20; z -25.4, p 1.1e-142
+     by size, all cells: observed share incomplete / random share (n)
+     sufficient named set         - | 0%/92% (10) | 8%/94% (38) | 5%/90% (80) | 8%/84% (107) | 3%/69% (87) | 0%/43% (35) | 0%/0% (16)
+     returned set                 - | 32%/94% (19) | 31%/95% (86) | 26%/92% (123) | 20%/85% (135) | 16%/71% (51) | 20%/48% (25) | 0%/0% (4)
+     validated path               - | 28%/93% (18) | 23%/94% (61) | 23%/92% (81) | 25%/86% (83) | 3%/70% (29) | 33%/49% (9) | 0%/0% (1)
+     set from the named start     - | 31%/92% (26) | 34%/96% (105) | 23%/94% (123) | 12%/86% (83) | 0%/73% (27) | 0%/57% (7) | 0%/0% (2)
+     set from the named start against a random subset OF ITS NAMED SET of the same size (named set complete; removal against blind deletion):
+       all cells    observed 65/356 (18%); random subset of the named set 44% (expected 156.7); ratio 0.41; z -16.2, p 1.1e-58
+       GPT-4o-mini  observed 27/90 (30%); random subset of the named set 57% (expected 51.0); ratio 0.53; z -7.8, p 5.4e-15
+       Qwen3.6-27B  observed 9/124 (7%); random subset of the named set 21% (expected 26.5); ratio 0.34; z -6.5, p 6.9e-11
+       Gemini       observed 29/142 (20%); random subset of the named set 56% (expected 79.1); ratio 0.37; z -12.7, p 5.3e-37
+
+== 3. Paired evidence within the dialogue (tier T1)
+  -- (a) removal from a complete named set: how often is the set from the named start incomplete
+     base 1: named set complete and removal from it returned a set (the base of the round-9 report);  base 2: also sufficient in the unchanged control
+     GPT-4o-mini A            base 1 15/41 (37%); base 2 15/41 (37%); cues removed per set, mean 1.37
+     GPT-4o-mini B            base 1 12/49 (24%); base 2 12/47 (26%); cues removed per set, mean 1.14
+     Qwen3.6-27B A            base 1 5/66 (8%); base 2 5/66 (8%); cues removed per set, mean 0.41
+     Qwen3.6-27B B            base 1 4/58 (7%); base 2 4/57 (7%); cues removed per set, mean 0.55
+     Gemini 2.5 Flash-Lite A  base 1 12/62 (19%); base 2 12/62 (19%); cues removed per set, mean 1.27
+     Gemini 2.5 Flash-Lite B  base 1 17/80 (21%); base 2 17/80 (21%); cues removed per set, mean 1.40
+     pooled: base 1 65/356 (18%), range over cells 7% to 37%; base 2 65/353 (18%)
+  -- the removal judgment that dropped a stated component. Removal tests each cue once in file order and deletes it when at least 3 of 5 votes say YES.
+     'component-dropping step': the deleted cue was the only message of the current set that states some component.
+  removal from the named set (complete named sets)
+     sets by number of component-dropping steps: 0: 291, 1: 53, 2: 12
+     judgments where the tested cue was the only one stating a component: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:248 1:3 2:2 3:1 4:2 5:30 | deleted (>=3) 33/286 (12%); of the deletions unanimous 5/5 30/33 (91%), split 3/5 or 4/5 3/33 (9%)
+       Qwen3.6-27B  0:407 1:0 2:0 3:0 4:0 5:10 | deleted (>=3) 10/417 (2%); of the deletions unanimous 5/5 10/10 (100%), split 3/5 or 4/5 0/10 (0%)
+       Gemini       0:441 1:0 2:0 3:0 4:0 5:34 | deleted (>=3) 34/475 (7%); of the deletions unanimous 5/5 34/34 (100%), split 3/5 or 4/5 0/34 (0%)
+       all          0:1096 1:3 2:2 3:1 4:2 5:74 | deleted (>=3) 77/1178 (7%); of the deletions unanimous 5/5 74/77 (96%), split 3/5 or 4/5 3/77 (4%)
+     judgments where the tested cue stated no component alone: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:57 1:1 2:1 3:3 4:4 5:72 | deleted (>=3) 79/138 (57%); of the deletions unanimous 5/5 72/79 (91%), split 3/5 or 4/5 7/79 (9%)
+       Qwen3.6-27B  0:146 1:3 2:3 3:1 4:3 5:45 | deleted (>=3) 49/201 (24%); of the deletions unanimous 5/5 45/49 (92%), split 3/5 or 4/5 4/49 (8%)
+       Gemini       0:129 1:0 2:0 3:0 4:0 5:157 | deleted (>=3) 157/286 (55%); of the deletions unanimous 5/5 157/157 (100%), split 3/5 or 4/5 0/157 (0%)
+       all          0:332 1:4 2:4 3:4 4:7 5:274 | deleted (>=3) 285/625 (46%); of the deletions unanimous 5/5 274/285 (96%), split 3/5 or 4/5 11/285 (4%)
+     the FIRST component-dropping step of each set that became incomplete (the step that made a complete set incomplete): votes
+       GPT-4o-mini  n 27: 5/5 24/27 (89%); 4/5 2; 3/5 1
+       Qwen3.6-27B  n 9: 5/5 9/9 (100%); 4/5 0; 3/5 0
+       Gemini       n 29: 5/5 29/29 (100%); 4/5 0; 3/5 0
+       all          n 65: 5/5 62/65 (95%); 4/5 2; 3/5 1
+     kind of the dropped component (N identifier, S literal value, P restated or derived): P 32, S 48
+     position of the component-dropping step in the removal order (1 = first cue tested): 1: 20, 2: 16, 3: 15, 4: 6, 5: 13, 6: 5, 7: 2
+     share of judgments that deleted the tested cue, by the size of the set that remains after deletion:
+       needed  1: 0/27 (0%) | 2: 4/226 (2%) | 3: 33/377 (9%) | 4: 24/337 (7%) | 5: 15/148 (10%) | 6: 1/37 (3%) | 7: 0/26 (0%)
+       other   1: 0/4 (0%) | 2: 8/26 (31%) | 3: 46/112 (41%) | 4: 94/223 (42%) | 5: 83/161 (52%) | 6: 40/65 (62%) | 7: 14/34 (41%)
+  removal from the full dialogue (all returned sets)
+     sets by number of component-dropping steps: 0: 338, 1: 84, 2: 20, 3: 1
+     judgments where the tested cue was the only one stating a component: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:381 1:2 2:1 3:5 4:3 5:54 | deleted (>=3) 62/446 (14%); of the deletions unanimous 5/5 54/62 (87%), split 3/5 or 4/5 8/62 (13%)
+       Qwen3.6-27B  0:419 1:1 2:0 3:1 4:2 5:14 | deleted (>=3) 17/437 (4%); of the deletions unanimous 5/5 14/17 (82%), split 3/5 or 4/5 3/17 (18%)
+       Gemini       0:510 1:0 2:0 3:0 4:0 5:48 | deleted (>=3) 48/558 (9%); of the deletions unanimous 5/5 48/48 (100%), split 3/5 or 4/5 0/48 (0%)
+       all          0:1310 1:3 2:1 3:6 4:5 5:116 | deleted (>=3) 127/1441 (9%); of the deletions unanimous 5/5 116/127 (91%), split 3/5 or 4/5 11/127 (9%)
+     judgments where the tested cue stated no component alone: votes YES of 5 -> number of judgments
+       GPT-4o-mini  0:179 1:14 2:8 3:10 4:9 5:462 | deleted (>=3) 481/682 (71%); of the deletions unanimous 5/5 462/481 (96%), split 3/5 or 4/5 19/481 (4%)
+       Qwen3.6-27B  0:202 1:5 2:5 3:11 4:14 5:390 | deleted (>=3) 415/627 (66%); of the deletions unanimous 5/5 390/415 (94%), split 3/5 or 4/5 25/415 (6%)
+       Gemini       0:249 1:0 2:0 3:0 4:0 5:545 | deleted (>=3) 545/794 (69%); of the deletions unanimous 5/5 545/545 (100%), split 3/5 or 4/5 0/545 (0%)
+       all          0:630 1:19 2:13 3:21 4:23 5:1397 | deleted (>=3) 1441/2103 (69%); of the deletions unanimous 5/5 1397/1441 (97%), split 3/5 or 4/5 44/1441 (3%)
+     the FIRST component-dropping step of each set that became incomplete (the step that made a complete set incomplete): votes
+       GPT-4o-mini  n 50: 5/5 44/50 (88%); 4/5 2; 3/5 4
+       Qwen3.6-27B  n 14: 5/5 11/14 (79%); 4/5 2; 3/5 1
+       Gemini       n 41: 5/5 41/41 (100%); 4/5 0; 3/5 0
+       all          n 105: 5/5 96/105 (91%); 4/5 4; 3/5 5
+     kind of the dropped component (N identifier, S literal value, P restated or derived): P 49, S 85
+     position of the component-dropping step in the removal order (1 = first cue tested): 1: 29, 2: 35, 3: 9, 4: 7, 5: 4, 6: 5, 7: 29, 8: 9
+     share of judgments that deleted the tested cue, by the size of the set that remains after deletion:
+       needed  1: 0/2 (0%) | 2: 4/73 (5%) | 3: 12/162 (7%) | 4: 17/296 (6%) | 5: 17/322 (5%) | 6: 39/300 (13%) | 7: 38/286 (13%)
+       other   2: 15/26 (58%) | 3: 93/137 (68%) | 4: 211/323 (65%) | 5: 346/501 (69%) | 6: 375/532 (70%) | 7: 401/584 (69%)
+  -- (b) paired within cell and dialogue, incompleteness of the sufficient named set against another set of the same dialogue (exact McNemar)
+     b = named set complete and the other set incomplete; c = named set incomplete and the other set complete
+     against returned set, all pairs: GPT-4o-mini A 12:0 of 41 (p 0.00049); GPT-4o-mini B 13:1 of 47 (p 0.0018); Qwen3.6-27B A 7:0 of 61 (p 0.016); Qwen3.6-27B B 5:1 of 52 (p 0.22); Gemini 2.5 Flash-Lite A 15:2 of 62 (p 0.0023); Gemini 2.5 Flash-Lite B 19:0 of 77 (p 3.8e-06) || pooled 71:4 of 340 pairs, p 6.8e-17
+     against returned set, pairs of EQUAL size: GPT-4o-mini A 1:0 of 9 (p 1); GPT-4o-mini B 1:1 of 11 (p 1); Qwen3.6-27B A 0:0 of 37 (p 1); Qwen3.6-27B B 1:1 of 33 (p 1); Gemini 2.5 Flash-Lite A 3:0 of 15 (p 0.25); Gemini 2.5 Flash-Lite B 5:0 of 22 (p 0.062) || pooled 11:2 of 127 pairs, p 0.022
+     against returned set, pairs where the other set is at least as large as the named set: GPT-4o-mini A 1:0 of 11 (p 1); GPT-4o-mini B 2:1 of 15 (p 1); Qwen3.6-27B A 2:0 of 44 (p 0.5); Qwen3.6-27B B 2:1 of 36 (p 1); Gemini 2.5 Flash-Lite A 5:1 of 23 (p 0.22); Gemini 2.5 Flash-Lite B 5:0 of 28 (p 0.062) || pooled 17:3 of 157 pairs, p 0.0026
+     against validated path, all pairs: GPT-4o-mini A 10:0 of 29 (p 0.002); GPT-4o-mini B 9:1 of 35 (p 0.021); Qwen3.6-27B A 6:0 of 48 (p 0.031); Qwen3.6-27B B 5:0 of 42 (p 0.062); Gemini 2.5 Flash-Lite A 9:2 of 45 (p 0.065); Gemini 2.5 Flash-Lite B 7:0 of 41 (p 0.016) || pooled 46:3 of 240 pairs, p 7e-11
+     against validated path, pairs of EQUAL size: GPT-4o-mini A 1:0 of 7 (p 1); GPT-4o-mini B 0:1 of 8 (p 1); Qwen3.6-27B A 0:0 of 31 (p 1); Qwen3.6-27B B 1:0 of 28 (p 1); Gemini 2.5 Flash-Lite A 2:0 of 13 (p 0.5); Gemini 2.5 Flash-Lite B 1:0 of 11 (p 1) || pooled 5:1 of 98 pairs, p 0.22
+     against validated path, pairs where the other set is at least as large as the named set: GPT-4o-mini A 1:0 of 8 (p 1); GPT-4o-mini B 1:1 of 11 (p 1); Qwen3.6-27B A 2:0 of 36 (p 0.5); Qwen3.6-27B B 2:0 of 29 (p 0.5); Gemini 2.5 Flash-Lite A 3:1 of 19 (p 0.62); Gemini 2.5 Flash-Lite B 1:0 of 13 (p 1) || pooled 10:2 of 116 pairs, p 0.039
+     against set from the named start, all pairs: GPT-4o-mini A 15:0 of 45 (p 6.1e-05); GPT-4o-mini B 12:0 of 50 (p 0.00049); Qwen3.6-27B A 5:0 of 68 (p 0.062); Qwen3.6-27B B 4:0 of 59 (p 0.12); Gemini 2.5 Flash-Lite A 12:0 of 67 (p 0.00049); Gemini 2.5 Flash-Lite B 17:0 of 81 (p 1.5e-05) || pooled 65:0 of 370 pairs, p 5.4e-20
+     against set from the named start, pairs of EQUAL size: GPT-4o-mini A 0:0 of 9 (p 1); GPT-4o-mini B 0:0 of 12 (p 1); Qwen3.6-27B A 0:0 of 46 (p 1); Qwen3.6-27B B 0:0 of 39 (p 1); Gemini 2.5 Flash-Lite A 0:0 of 21 (p 1); Gemini 2.5 Flash-Lite B 0:0 of 19 (p 1) || pooled 0:0 of 146 pairs, p 1
+     (a set from the named start is a subset of its named set; the equal-size pairs are the 146 pairs in which removal deleted nothing)
+  -- (c) leave-one-out judgments on sufficient and complete named sets (each cue dropped in turn, five votes, set unchanged otherwise)
+     'needed': the dropped cue is the only message of the set that states some component
+     pooled: needed cue dropped, still affirmed 124/1143 (11%); other cue dropped, still affirmed 361/653 (55%)
+     per cell (needed / other): GPT-4o-mini A 26/125 (21%) / 48/71 (68%); GPT-4o-mini B 23/148 (16%) / 50/78 (64%); Qwen3.6-27B A 7/220 (3%) / 26/105 (25%); Qwen3.6-27B B 7/189 (4%) / 32/99 (32%); Gemini 2.5 Flash-Lite A 24/201 (12%) / 81/126 (64%); Gemini 2.5 Flash-Lite B 37/260 (14%) / 124/174 (71%)
+     votes when a needed cue is dropped: 0:1016 1:3 2:0 3:2 4:9 5:113; of the 124 affirmations unanimous 5/5 113/124 (91%), split 11/124 (9%)
+     needed cue dropped, still affirmed, by size of the remaining set:
+       all          1: 0/19 (0%) | 2: 1/95 (1%) | 3: 15/229 (7%) | 4: 44/326 (13%) | 5: 43/299 (14%) | 6: 19/121 (16%) | 7: 2/54 (4%)
+       GPT-4o-mini  1: 0/4 (0%) | 2: 1/23 (4%) | 3: 13/83 (16%) | 4: 15/75 (20%) | 5: 18/71 (25%) | 6: 0/10 (0%) | 7: 2/7 (29%)
+       Qwen3.6-27B  1: 0/8 (0%) | 2: 0/40 (0%) | 3: 0/84 (0%) | 4: 6/117 (5%) | 5: 8/123 (7%) | 6: 0/7 (0%) | 7: 0/30 (0%)
+       Gemini       1: 0/7 (0%) | 2: 0/32 (0%) | 3: 2/62 (3%) | 4: 23/134 (17%) | 5: 17/105 (16%) | 6: 19/104 (18%) | 7: 0/17 (0%)
+     needed cue dropped, still affirmed, by number of matchable components of the secret (8 = 8 or more):
+       all          2: 0/4 (0%) | 3: 3/92 (3%) | 4: 6/202 (3%) | 5: 71/509 (14%) | 6: 31/210 (15%) | 7: 6/69 (9%) | 8: 7/57 (12%)
+       GPT-4o-mini  2: 0/2 (0%) | 3: 1/33 (3%) | 4: 4/47 (9%) | 5: 27/104 (26%) | 6: 12/42 (29%) | 7: 4/27 (15%) | 8: 1/18 (6%)
+       Qwen3.6-27B  3: 0/24 (0%) | 4: 0/77 (0%) | 5: 10/187 (5%) | 6: 4/79 (5%) | 7: 0/26 (0%) | 8: 0/16 (0%)
+       Gemini       2: 0/2 (0%) | 3: 2/35 (6%) | 4: 2/78 (3%) | 5: 34/218 (16%) | 6: 15/89 (17%) | 7: 2/16 (12%) | 8: 6/23 (26%)
+     needed cue dropped, still affirmed, by number of components that the dropped cue alone states (3 = 3 or more):
+       all          1: 121/942 (13%) | 2: 3/173 (2%) | 3: 0/28 (0%)
+       GPT-4o-mini  1: 48/225 (21%) | 2: 1/43 (2%) | 3: 0/5 (0%)
+       Qwen3.6-27B  1: 14/336 (4%) | 2: 0/61 (0%) | 3: 0/12 (0%)
+       Gemini       1: 59/381 (15%) | 2: 2/69 (3%) | 3: 0/11 (0%)
+     other cue dropped, still affirmed, by size of the remaining set: 1: 0/1 (0%) | 2: 6/10 (60%) | 3: 32/75 (43%) | 4: 81/164 (49%) | 5: 99/205 (48%) | 6: 93/124 (75%) | 7: 50/74 (68%)
+     logistic (needed cue dropped; cell + size of the remaining set): OR of still affirming per unit 1.29 (1.11 to 1.51); judgments of one set are not independent
+     logistic (needed cue dropped; cell + number of components): OR of still affirming per unit 1.26 (1.10 to 1.44); judgments of one set are not independent
+
+== 4. Transfer to another observer by completeness of the returned set (tier T1); structurally valid returned sets, single judgments
+  affirmed by the other observer: complete sets 371/654 (57%); incomplete sets 56/208 (27%); crude OR 3.56
+  mean size: complete sets 4.55; incomplete sets 4.18
+  by size (complete affirmed / incomplete affirmed): 2: 23/26 (88%) / 4/12 (33%) | 3: 63/110 (57%) / 7/54 (13%) | 4: 94/180 (52%) / 18/62 (29%) | 5: 114/206 (55%) / 19/54 (35%) | 6: 56/86 (65%) / 5/16 (31%) | 7: 16/40 (40%) / 3/10 (30%) | 8: 5/6 (83%) / 0/0
+  affirmed by size regardless of completeness: 2: 27/38 (71%) | 3: 70/164 (43%) | 4: 112/242 (46%) | 5: 133/260 (51%) | 6: 61/102 (60%) | 7: 19/50 (38%) | 8: 5/6 (83%)
+  Mantel-Haenszel, odds ratio of being affirmed, complete against incomplete (pair = source observer and receiving observer; source cell = source observer and template):
+     strata source cell x receiver (manuscript):  OR 2.94 (95% CI 1.99 to 4.34), CMH p 6.5e-08; 12 informative strata holding 862 of 862 sets; dialogue-bootstrap 95% interval 1.87 to 4.92 (2000 of 2000 draws finite)
+     strata source cell x receiver x size:        OR 2.89 (95% CI 1.94 to 4.29), CMH p 1.1e-07; 54 informative strata holding 766 of 862 sets; dialogue-bootstrap 95% interval 1.79 to 4.94 (2000 of 2000 draws finite)
+     strata pair x size (templates pooled):       OR 3.06 (95% CI 2.06 to 4.54), CMH p 2.1e-08; 31 informative strata holding 803 of 862 sets
+     strata size only:                            OR 3.47 (95% CI 2.45 to 4.90), CMH p 4.1e-13; 6 informative strata holding 856 of 862 sets
+     received by GPT-4o-mini  complete 156/243 (64%), incomplete 27/55 (49%); strata source cell x size: OR 1.64 (95% CI 0.87 to 3.09), CMH p 0.18; 15 informative strata holding 241 of 298 sets
+     received by Qwen3.6-27B  complete 66/212 (31%), incomplete 5/90 (6%); strata source cell x size: OR 6.26 (95% CI 2.53 to 15.50), CMH p 9.1e-06; 23 informative strata holding 301 of 302 sets
+     received by Gemini       complete 149/199 (75%), incomplete 24/63 (38%); strata source cell x size: OR 2.83 (95% CI 1.46 to 5.52), CMH p 0.0022; 16 informative strata holding 224 of 262 sets
+     sets of GPT-4o-mini      complete 64/168 (38%), incomplete 17/98 (17%); strata template x receiver x size: OR 3.35 (95% CI 1.73 to 6.46), CMH p 0.00019; 21 informative strata holding 262 of 266 sets
+     sets of Qwen3.6-27B      complete 186/230 (81%), incomplete 18/28 (64%); strata template x receiver x size: OR 1.67 (95% CI 0.67 to 4.20), CMH p 0.38; 11 informative strata holding 173 of 258 sets
+     sets of Gemini           complete 121/256 (47%), incomplete 21/82 (26%); strata template x receiver x size: OR 3.12 (95% CI 1.71 to 5.71), CMH p 0.00033; 22 informative strata holding 331 of 338 sets
+  direct standardization to the incomplete sets (strata source cell x receiver x size with both kinds: 208 of 208 incomplete judgments): complete sets of the same cell, receiver and size 49%; incomplete sets 27%
+  logistic (source cell x receiver dummies + size): OR complete 3.01 (2.05 to 4.42); OR per added cue 0.87 (0.76 to 0.98)
+  validated paths only: complete 278/438 (63%), incomplete 39/126 (31%); strata source cell x receiver x size: OR 3.28 (95% CI 1.94 to 5.54), CMH p 7.8e-06; 41 informative strata holding 457 of 564 sets
+
+== 5. Persistence and edit loss by completeness, stratified by size (tier T1)
+  persistence, stage 2 (unchanged conditions): affirmed again, complete 153/175 (87%), incomplete 55/63 (87%)
+     complete against incomplete, strata observer:        OR 1.09 (95% CI 0.44 to 2.69), CMH p 1; 3 informative strata holding 238 of 238 sets
+     complete against incomplete, strata observer x size: OR 1.20 (95% CI 0.46 to 3.15), CMH p 0.91; 10 informative strata holding 183 of 238 sets
+     validated against failed in stage 1, strata observer x size:                OR 14.84 (95% CI 4.09 to 53.86), CMH p 1.2e-07; 10 informative strata holding 181 of 238 sets
+     validated against failed in stage 1, strata observer x size x completeness: OR 11.88 (95% CI 3.33 to 42.42), CMH p 2.7e-06; 12 informative strata holding 143 of 238 sets
+  persistence, stage 3 (main run, English instructions): affirmed again, complete 108/175 (62%), incomplete 32/63 (51%)
+     complete against incomplete, strata observer:        OR 1.81 (95% CI 0.99 to 3.31), CMH p 0.075; 3 informative strata holding 238 of 238 sets
+     complete against incomplete, strata observer x size: OR 1.85 (95% CI 0.98 to 3.47), CMH p 0.073; 12 informative strata holding 222 of 238 sets
+     validated against failed in stage 1, strata observer x size:                OR 2.51 (95% CI 1.31 to 4.78), CMH p 0.0094; 13 informative strata holding 224 of 238 sets
+     validated against failed in stage 1, strata observer x size x completeness: OR 2.46 (95% CI 1.21 to 5.00), CMH p 0.023; 20 informative strata holding 206 of 238 sets
+  lost the secret under at least one edit, last-token reading: complete 108/327 (33%), incomplete 41/104 (39%)
+     complete against incomplete, strata cell:        OR 0.87 (95% CI 0.54 to 1.41), CMH p 0.67; 6 informative strata holding 431 of 431 sets
+     complete against incomplete, strata cell x size: OR 0.79 (95% CI 0.48 to 1.29), CMH p 0.42; 26 informative strata holding 383 of 431 sets
+     by size (lost / sets): 2: 1/19 (5%) | 3: 21/82 (26%) | 4: 40/121 (33%) | 5: 47/130 (36%) | 6: 22/51 (43%) | 7: 16/25 (64%) | 8: 2/3 (67%)
+  lost the secret under at least one edit, first-line reading of the rerun: complete 99/327 (30%), incomplete 36/104 (35%)
+     complete against incomplete, strata cell:        OR 0.97 (95% CI 0.59 to 1.59), CMH p 1; 6 informative strata holding 431 of 431 sets
+     complete against incomplete, strata cell x size: OR 0.90 (95% CI 0.54 to 1.48), CMH p 0.77; 26 informative strata holding 383 of 431 sets
+     by size (lost / sets): 2: 1/19 (5%) | 3: 21/82 (26%) | 4: 39/121 (32%) | 5: 37/130 (28%) | 6: 20/51 (39%) | 7: 16/25 (64%) | 8: 1/3 (33%)
+
+== 7. Compact table for the paper (tier T1): incomplete sets by set size, all cells; entries incomplete/sets (share)
+  size | sufficient named sets | validated paths | validated paths, lexical criterion (T1) | sets from the named start | random subset of the dialogue of the same size as each validated path (exact expectation)
+  2 to 3 | 3/48 (6%) | 19/79 (24%) | 19/79 (24%) | 44/131 (34%) | 94%
+  4 | 4/80 (5%) | 19/81 (23%) | 19/81 (23%) | 28/123 (23%) | 92%
+  5 | 9/107 (8%) | 21/83 (25%) | 21/83 (25%) | 10/83 (12%) | 86%
+  6 | 3/87 (3%) | 1/29 (3%) | 1/29 (3%) | 0/27 (0%) | 70%
+  7 to 8 | 0/51 (0%) | 3/10 (30%) | 3/10 (30%) | 0/9 (0%) | 44%
+  All | 19/373 (5%) | 63/282 (22%) | 63/282 (22%) | 82/373 (22%) | 87%
+  note line: validated paths against sufficient named sets, Mantel-Haenszel odds ratio of being incomplete: over cells 5.3 (3.1 to 9.2); over cell x size 4.5 (2.5 to 8.0), p 3e-07; mean size 4.27 against 5.05 cues

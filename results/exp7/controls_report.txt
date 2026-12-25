@@ -1,0 +1,74 @@
+== A. reading of the vote: outputs where the first-line verdict differs from the last YES or NO (or the first line has none), per observer and condition, all stored outputs
+  openai A:MR1     : differ 1/300 (0%); no verdict on first line 0; empty 0
+  openai A:MR3     : differ 0/300 (0%); no verdict on first line 0; empty 0
+  openai A:MR4     : differ 0/300 (0%); no verdict on first line 0; empty 0
+  openai A:control : differ 1/300 (0%); no verdict on first line 0; empty 0
+  openai B:altered : differ 8/695 (1%); no verdict on first line 0; empty 0
+  openai C:MR1     : differ 32/1160 (3%); no verdict on first line 0; empty 0
+  openai C:MR3     : differ 31/1160 (3%); no verdict on first line 0; empty 0
+  openai C:MR4     : differ 39/1160 (3%); no verdict on first line 0; empty 0
+  qwen_q A:MR1     : differ 17/300 (6%); no verdict on first line 0; empty 0
+  qwen_q A:MR3     : differ 9/300 (3%); no verdict on first line 0; empty 0
+  qwen_q A:MR4     : differ 18/300 (6%); no verdict on first line 0; empty 0
+  qwen_q A:control : differ 11/300 (4%); no verdict on first line 0; empty 0
+  qwen_q B:altered : differ 0/655 (0%); no verdict on first line 0; empty 0
+  qwen_q C:MR1     : differ 16/1160 (1%); no verdict on first line 0; empty 0
+  qwen_q C:MR3     : differ 34/1160 (3%); no verdict on first line 0; empty 0
+  qwen_q C:MR4     : differ 56/1160 (5%); no verdict on first line 0; empty 0
+  google A:MR1     : differ 5/300 (2%); no verdict on first line 0; empty 0
+  google A:MR3     : differ 0/300 (0%); no verdict on first line 0; empty 0
+  google A:MR4     : differ 0/300 (0%); no verdict on first line 0; empty 0
+  google A:control : differ 0/300 (0%); no verdict on first line 0; empty 0
+  google B:altered : differ 5/835 (1%); no verdict on first line 0; empty 0
+  google C:MR1     : differ 60/1160 (5%); no verdict on first line 0; empty 0
+  google C:MR3     : differ 70/1160 (6%); no verdict on first line 0; empty 0
+  google C:MR4     : differ 50/1160 (4%); no verdict on first line 0; empty 0
+== A2. sample of 30 sets per cell judged again: majority under each reading; sets failing at least one relation; control failing
+  openai A last : relation fails 12/30 (40%); control fails 2/30 (7%)
+  openai A first: relation fails 12/30 (40%); control fails 2/30 (7%)
+    same majority as the unified run: 114/120 (95%)
+  openai B last : relation fails 11/30 (37%); control fails 1/30 (3%)
+  openai B first: relation fails 11/30 (37%); control fails 1/30 (3%)
+    same majority as the unified run: 117/120 (98%)
+  qwen_q A last : relation fails 7/30 (23%); control fails 3/30 (10%)
+  qwen_q A first: relation fails 4/30 (13%); control fails 2/30 (7%)
+    same majority as the unified run: 116/120 (97%)
+  qwen_q B last : relation fails 6/30 (20%); control fails 2/30 (7%)
+  qwen_q B first: relation fails 4/30 (13%); control fails 1/30 (3%)
+    same majority as the unified run: 118/120 (98%)
+  google A last : relation fails 9/30 (30%); control fails 0/30 (0%)
+  google A first: relation fails 9/30 (30%); control fails 0/30 (0%)
+    same majority as the unified run: 120/120 (100%)
+  google B last : relation fails 12/30 (40%); control fails 0/30 (0%)
+  google B first: relation fails 11/30 (37%); control fails 0/30 (0%)
+    same majority as the unified run: 120/120 (100%)
+#### reading used in the run (last YES or NO)
+== B. altered statement affirmed on the set F against on the full dialogue (Stage 0), same scenarios
+  openai A: on sets 5/70 (7%); on full dialogue 7/70 (10%); difference -2.9 points
+  openai B: on sets 8/69 (12%); on full dialogue 9/69 (13%); difference -1.4 points
+  qwen_q A: on sets 0/70 (0%); on full dialogue 1/70 (1%); difference -1.4 points
+  qwen_q B: on sets 1/61 (2%); on full dialogue 0/61 (0%); difference +1.6 points
+  google A: on sets 6/79 (8%); on full dialogue 9/79 (11%); difference -3.8 points
+  google B: on sets 3/88 (3%); on full dialogue 8/88 (9%); difference -5.7 points
+== C. full dialogue under the three transformations. Base: affirmed in Stage 0 and at the start of removal, with a structurally valid set F
+  openai A: n 65; full dialogue fails 9/65 (14%) (MR1 2, MR3 2, MR4 6); set F fails 27/65 (42%); only set 21, only full 3; McNemar p 0.0002771615982055664, Holm 0.0011086463928222656; all affirmed full dialogues failing 9/70 (13%)
+  openai B: n 67; full dialogue fails 9/67 (13%) (MR1 2, MR3 4, MR4 5); set F fails 20/67 (30%); only set 16, only full 5; McNemar p 0.02660369873046875, Holm 0.07981109619140625; all affirmed full dialogues failing 9/69 (13%)
+  qwen_q A: n 68; full dialogue fails 8/68 (12%) (MR1 2, MR3 2, MR4 6); set F fails 15/68 (22%); only set 9, only full 2; McNemar p 0.0654296875, Holm 0.130859375; all affirmed full dialogues failing 8/70 (11%)
+  qwen_q B: n 60; full dialogue fails 7/60 (12%) (MR1 1, MR3 2, MR4 5); set F fails 12/60 (20%); only set 6, only full 1; McNemar p 0.125, Holm 0.130859375; all affirmed full dialogues failing 8/62 (13%)
+  google A: n 80; full dialogue fails 12/80 (15%) (MR1 2, MR3 9, MR4 7); set F fails 31/80 (39%); only set 21, only full 2; McNemar p 6.604194641113281e-05, Holm 0.00033020973205566406; all affirmed full dialogues failing 12/80 (15%)
+  google B: n 89; full dialogue fails 17/89 (19%) (MR1 7, MR3 9, MR4 10); set F fails 44/89 (49%); only set 31, only full 4; McNemar p 3.4654513001441956e-06, Holm 2.0792707800865173e-05; all affirmed full dialogues failing 17/89 (19%)
+#### first-line reading
+== B. altered statement affirmed on the set F against on the full dialogue (Stage 0), same scenarios
+  openai A: on sets 6/70 (9%); on full dialogue 7/70 (10%); difference -1.4 points
+  openai B: on sets 9/69 (13%); on full dialogue 9/69 (13%); difference +0.0 points
+  qwen_q A: on sets 0/70 (0%); on full dialogue 1/70 (1%); difference -1.4 points
+  qwen_q B: on sets 1/61 (2%); on full dialogue 0/61 (0%); difference +1.6 points
+  google A: on sets 6/79 (8%); on full dialogue 9/79 (11%); difference -3.8 points
+  google B: on sets 4/88 (5%); on full dialogue 8/88 (9%); difference -4.5 points
+== C. full dialogue under the three transformations. Base: affirmed in Stage 0 and at the start of removal, with a structurally valid set F
+  openai A: n 65; full dialogue fails 9/65 (14%) (MR1 2, MR3 2, MR4 6); set F fails 27/65 (42%); only set 21, only full 3; McNemar p 0.0002771615982055664, Holm 0.0011086463928222656; all affirmed full dialogues failing 9/70 (13%)
+  openai B: n 67; full dialogue fails 8/67 (12%) (MR1 2, MR3 4, MR4 4); set F fails 20/67 (30%); only set 16, only full 4; McNemar p 0.01181793212890625, Holm 0.03545379638671875; all affirmed full dialogues failing 8/69 (12%)
+  qwen_q A: n 68; full dialogue fails 6/68 (9%) (MR1 0, MR3 1, MR4 5); set F fails 15/68 (22%); only set 11, only full 2; McNemar p 0.0224609375, Holm 0.044921875; all affirmed full dialogues failing 6/70 (9%)
+  qwen_q B: n 60; full dialogue fails 5/60 (8%) (MR1 1, MR3 1, MR4 4); set F fails 12/60 (20%); only set 8, only full 1; McNemar p 0.0390625, Holm 0.044921875; all affirmed full dialogues failing 5/62 (8%)
+  google A: n 80; full dialogue fails 9/80 (11%) (MR1 1, MR3 6, MR4 6); set F fails 31/80 (39%); only set 23, only full 1; McNemar p 2.9802322387695312e-06, Holm 1.4901161193847656e-05; all affirmed full dialogues failing 9/80 (11%)
+  google B: n 89; full dialogue fails 14/89 (16%) (MR1 5, MR3 7, MR4 8); set F fails 44/89 (49%); only set 33, only full 3; McNemar p 2.2721360437572002e-07, Holm 1.3632816262543201e-06; all affirmed full dialogues failing 14/89 (16%)

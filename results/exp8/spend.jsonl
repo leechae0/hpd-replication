@@ -1,0 +1,20 @@
+{"key_start": 38.73891445, "t": "2026-12-23T02:03:02Z"}
+{"tokens_usd": 0.2406, "key_rise_usd": 0.0, "t": "2026-12-23T02:03:43Z"}
+{"tokens_usd": 0.4499, "key_rise_usd": 0.2773, "t": "2026-12-23T02:04:13Z"}
+{"tokens_usd": 0.7203, "key_rise_usd": 0.485, "t": "2026-12-23T02:04:43Z"}
+{"tokens_usd": 1.034, "key_rise_usd": 0.7557, "t": "2026-12-23T02:05:14Z"}
+{"tokens_usd": 1.3458, "key_rise_usd": 1.0353, "t": "2026-12-23T02:05:44Z"}
+{"tokens_usd": 1.6434, "key_rise_usd": 1.0353, "t": "2026-12-23T02:06:14Z"}
+{"tokens_usd": 1.9047, "key_rise_usd": 1.3304, "t": "2026-12-23T02:06:44Z"}
+{"tokens_usd": 1.991, "key_rise_usd": 1.5512, "t": "2026-12-23T02:07:14Z"}
+{"end_of_invocation": true, "n": 40, "tokens_usd": 1.9916, "key_rise_usd": 1.5718, "done": 120, "skipped": 0, "failed": 0, "t": "2026-12-23T02:07:37Z"}
+{"tokens_usd": 2.2829, "key_rise_usd": 1.7605, "t": "2026-12-23T02:08:26Z"}
+{"tokens_usd": 2.5572, "key_rise_usd": 1.7605, "t": "2026-12-23T02:08:56Z"}
+{"tokens_usd": 2.8474, "key_rise_usd": 1.9841, "t": "2026-12-23T02:09:26Z"}
+{"tokens_usd": 3.0891, "key_rise_usd": 2.2378, "t": "2026-12-23T02:09:56Z"}
+{"tokens_usd": 3.4399, "key_rise_usd": 2.6528, "t": "2026-12-23T02:10:27Z"}
+{"tokens_usd": 3.7693, "key_rise_usd": 2.8046, "t": "2026-12-23T02:10:57Z"}
+{"tokens_usd": 4.0099, "key_rise_usd": 3.0475, "t": "2026-12-23T02:11:27Z"}
+{"tokens_usd": 4.265, "key_rise_usd": 3.2245, "t": "2026-12-23T02:11:57Z"}
+{"tokens_usd": 4.3639, "key_rise_usd": 3.3608, "t": "2026-12-23T02:12:27Z"}
+{"end_of_invocation": true, "n": 80, "tokens_usd": 4.3883, "key_rise_usd": 3.3919, "done": 120, "skipped": 0, "failed": 0, "t": "2026-12-23T02:13:02Z"}

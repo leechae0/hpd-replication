@@ -1,0 +1,52 @@
+exp7_round19 (after review round 18). Stored logs only.
+
+== 1. Failed sets, by run and reading
+  GPT-4o-mini A: main run 27/65 (41.5%); rerun, last token 24/65 (36.9%); rerun, first line 24/65 (36.9%); first minus last +0.0 points
+  GPT-4o-mini B: main run 20/68 (29.4%); rerun, last token 20/68 (29.4%); rerun, first line 20/68 (29.4%); first minus last +0.0 points
+  Qwen3.6-27B A: main run 15/69 (21.7%); rerun, last token 15/69 (21.7%); rerun, first line 12/69 (17.4%); first minus last -4.3 points
+  Qwen3.6-27B B: main run 12/60 (20.0%); rerun, last token 12/60 (20.0%); rerun, first line 10/60 (16.7%); first minus last -3.3 points
+  Gemini 2.5 Flash-Lite A: main run 31/80 (38.8%); rerun, last token 31/80 (38.8%); rerun, first line 29/80 (36.2%); first minus last -2.5 points
+  Gemini 2.5 Flash-Lite B: main run 44/89 (49.4%); rerun, last token 44/89 (49.4%); rerun, first line 40/89 (44.9%); first minus last -4.5 points
+  range, main: 20% to 49%
+  range, last: 20% to 49%
+  range, first: 17% to 45%
+  cells in which the readings differ by more than 3 points: 3 of 6
+
+== 2. Failed sets of the main run in the rerun, last-token reading; the count under the first-line reading, printed in Section 4.3, follows
+  GPT-4o-mini: failed the same edit again 40/47 (85.1%); and passed the control of the rerun 37/47 (78.7%); first-line reading 40/47 (85.1%)
+  Qwen3.6-27B: failed the same edit again 24/27 (88.9%); and passed the control of the rerun 20/27 (74.1%); first-line reading 20/27 (74.1%)
+  Gemini 2.5 Flash-Lite: failed the same edit again 75/75 (100.0%); and passed the control of the rerun 75/75 (100.0%); first-line reading 69/75 (92.0%)
+  all observers: last token 139/149 (93.3%); first line 129/149 (86.6%)
+
+== 3. Transfer, dialogues that the receiver affirms in full (sets that passed both structural checks)
+  GPT-4o-mini A to Gemini 2.5 Flash-Lite: 25/49 (51.0%)
+  GPT-4o-mini A to Qwen3.6-27B: 8/43 (18.6%)
+  GPT-4o-mini B to Gemini 2.5 Flash-Lite: 32/61 (52.5%)
+  GPT-4o-mini B to Qwen3.6-27B: 9/45 (20.0%)
+  Qwen3.6-27B A to Gemini 2.5 Flash-Lite: 55/61 (90.2%)
+  Qwen3.6-27B A to GPT-4o-mini: 39/45 (86.7%)
+  Qwen3.6-27B B to Gemini 2.5 Flash-Lite: 51/54 (94.4%)
+  Qwen3.6-27B B to GPT-4o-mini: 37/42 (88.1%)
+  Gemini 2.5 Flash-Lite A to GPT-4o-mini: 35/53 (66.0%)
+  Gemini 2.5 Flash-Lite A to Qwen3.6-27B: 25/62 (40.3%)
+  Gemini 2.5 Flash-Lite B to GPT-4o-mini: 47/62 (75.8%)
+  Gemini 2.5 Flash-Lite B to Qwen3.6-27B: 21/57 (36.8%)
+  range 19% to 94%
+
+== 4. No returned set, but the named set is affirmed (unchanged control of the main run)
+  GPT-4o-mini A: 4/45 (8.9%)
+  GPT-4o-mini B: 6/46 (13.0%)
+  Qwen3.6-27B A: 7/45 (15.6%)
+  Qwen3.6-27B B: 7/54 (13.0%)
+  Gemini 2.5 Flash-Lite A: 5/36 (13.9%)
+  Gemini 2.5 Flash-Lite B: 4/27 (14.8%)
+  all cells: 33/253 (13.0%)
+
+== 5. After review round 20: bases of two printed shares
+  GPT-4o-mini A: named sets 1-minimal over the dialogues with a returned set 8/71 (11.3%); returned sets that failed an edit or an order condition, of those that passed both structural checks 39/65 (60.0%)
+  GPT-4o-mini B: named sets 1-minimal over the dialogues with a returned set 11/70 (15.7%); returned sets that failed an edit or an order condition, of those that passed both structural checks 36/68 (52.9%)
+  Qwen3.6-27B A: named sets 1-minimal over the dialogues with a returned set 40/71 (56.3%); returned sets that failed an edit or an order condition, of those that passed both structural checks 22/69 (31.9%)
+  Qwen3.6-27B B: named sets 1-minimal over the dialogues with a returned set 33/62 (53.2%); returned sets that failed an edit or an order condition, of those that passed both structural checks 18/60 (30.0%)
+  Gemini 2.5 Flash-Lite A: named sets 1-minimal over the dialogues with a returned set 19/80 (23.8%); returned sets that failed an edit or an order condition, of those that passed both structural checks 49/80 (61.2%)
+  Gemini 2.5 Flash-Lite B: named sets 1-minimal over the dialogues with a returned set 18/89 (20.2%); returned sets that failed an edit or an order condition, of those that passed both structural checks 56/89 (62.9%)
+  ranges: 11% to 56%; 30% to 63%

@@ -1,0 +1,56 @@
+exp7_round23 (after review round 23). Stored logs, last-token reading, primary criterion.
+
+== 1. Naming if validated, else removal from the full dialogue (696 cases)
+  sets 458, mean size 5.03, sufficient 452, validated 367, validated and complete 333, also 1-minimal 142; calls per dialogue 69.7 to 85.4
+  minus naming, validated: +58 (+43 to +74)
+  minus naming, validated and complete: +37 (+25 to +51)
+  minus naming, validated, complete and 1-minimal: +27 (+17 to +39)
+  minus removal from the full dialogue, validated: +85 (+67 to +104)
+  minus removal from the full dialogue, validated and complete: +146 (+118 to +176)
+  minus removal from the full dialogue, validated, complete and 1-minimal: -16 (-38 to +5)
+  minus removal from the named set, else from the full dialogue, validated: +61 (+44 to +79)
+  minus removal from the named set, else from the full dialogue, validated and complete: +101 (+75 to +129)
+  minus removal from the named set, else from the full dialogue, validated, complete and 1-minimal: -77 (-101 to -55)
+  removal from the named set, else from the full dialogue where that set is not validated: validated 336, validated and complete 247, also 1-minimal 225
+
+== 2. Validated, cases where the named and the returned set are both sufficient
+  GPT-4o-mini A: named 33/38 (86.8%), returned 29/38 (76.3%); only named 5, only returned 1; McNemar p 0.219
+  GPT-4o-mini B: named 42/46 (91.3%), returned 35/46 (76.1%); only named 9, only returned 2; McNemar p 0.0654
+  Qwen3.6-27B A: named 50/60 (83.3%), returned 48/60 (80.0%); only named 6, only returned 4; McNemar p 0.754
+  Qwen3.6-27B B: named 47/51 (92.2%), returned 42/51 (82.4%); only named 6, only returned 1; McNemar p 0.125
+  Gemini 2.5 Flash-Lite A: named 51/62 (82.3%), returned 45/62 (72.6%); only named 12, only returned 6; McNemar p 0.238
+  Gemini 2.5 Flash-Lite B: named 65/77 (84.4%), returned 41/77 (53.2%); only named 26, only returned 2; McNemar p 3.03e-06
+  all: n 334, named 288/334 (86.2%), returned 240/334 (71.9%); only named 64, only returned 16; difference 14.4 points (9.3 to 19.7)
+
+== 3. Entity substitution on the returned sets
+  GPT-4o-mini A: secret unchanged by the edit for 33/71 (46.5%) of the returned sets
+  GPT-4o-mini B: secret unchanged by the edit for 31/70 (44.3%) of the returned sets
+  Qwen3.6-27B A: secret unchanged by the edit for 30/71 (42.3%) of the returned sets
+  Qwen3.6-27B B: secret unchanged by the edit for 27/62 (43.5%) of the returned sets
+  Gemini 2.5 Flash-Lite A: secret unchanged by the edit for 31/80 (38.8%) of the returned sets
+  Gemini 2.5 Flash-Lite B: secret unchanged by the edit for 37/89 (41.6%) of the returned sets
+  all: 189/443 (42.7%); lost the secret under substitution, all returned sets: secret unchanged 24/189 (12.7%), secret changed 70/254 (27.6%)
+  same, returned sets that passed both structural checks: secret unchanged 21/184 (11.4%), secret changed 65/247 (26.3%)
+
+== 4. Without the four scenarios whose secret concerns no person
+  returned sets on these four, all cells: 17
+  returned 1-minimal 71% to 90%; named 1-minimal 8% to 39%; failed sets (main run) 20% to 50%
+
+== 5. Cues that state at least one component (primary criterion)
+  all cues of the 116 dialogues: 552/928 (59.5%)
+  returned sets: 1643/1976 (83.1%), cells 81% to 87%; random cues of the same number from the same dialogues 61.5%
+  validated paths: 1044/1203 (86.8%), cells 84% to 88%; random cues of the same number from the same dialogues 62.7%
+  1-minimal returned sets: 1342/1580 (84.9%), cells 82% to 89%; random cues of the same number from the same dialogues 61.9%
+  sufficient named sets: 1561/1884 (82.9%), cells 79% to 88%; random cues of the same number from the same dialogues 61.7%
+  sets from the named start, else full: 1764/2018 (87.4%), cells 84% to 89%; random cues of the same number from the same dialogues 61.0%
+
+== 6. Paired difference in 1-minimal sets over all 116 dialogues, and scenario bootstrap of two odds ratios
+  GPT-4o-mini A: returned minus named 35 points (25 to 45)
+  GPT-4o-mini B: returned minus named 31 points (21 to 41)
+  Qwen3.6-27B A: returned minus named 10 points (1 to 20)
+  Qwen3.6-27B B: returned minus named 13 points (4 to 22)
+  Gemini 2.5 Flash-Lite A: returned minus named 44 points (34 to 54)
+  Gemini 2.5 Flash-Lite B: returned minus named 51 points (41 to 60)
+  transfer, complete against incomplete sets, strata source cell by receiver, 862 judgments: 3.83 (2.49 to 5.94)
+  lost under an edit, complete against incomplete sets, strata cell, primary criterion: 0.88 (0.53 to 1.48)
+  lost under an edit, complete against incomplete sets, strata cell, strict criterion: 0.56 (0.33 to 0.96)
