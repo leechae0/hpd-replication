@@ -19,7 +19,7 @@ path-guided hiding analysis and English-instruction run (`code/exp4_recheck.py`,
 `results/exp4/`, `results/exp5/`).
 Mirror: https://github.com/leechae0/hpd-replication.
 
-> The submitted manuscript (December 2026) reports the unified run in its main text and in a supplementary file (Sections S1 and S2). For that run, its analyses and the mapping from scripts to the reported numbers, see `docs/REPLICATION_UNIFIED_RUN.md`. That guide begins with a table that maps its section and table numbers to those of the submitted manuscript. The section numbers cited below in this README (Section S1 and so on) belong to the earlier manuscript.
+> The submitted manuscript (December 2026) reports the unified run in its main text and in a supplementary file (Sections S1 and S2). For that run, its analyses and the mapping from the tables, figures and sections of the manuscript to scripts and reports, see `docs/REPLICATION_UNIFIED_RUN.md`. The section numbers cited below in this README (Section S1 and so on) belong to the earlier manuscript.
 
 ## Description
 
