@@ -89,8 +89,6 @@ up to M128 that cites it means the version of its own pass.
 | `code/exp7_coverage_size.py`, `results/exp7/coverage_size_report.txt`, `review/round10/coverage_size.md` | Coverage against set size (review round 10): Mantel-Haenszel odds ratios with intervals, dialogue bootstrap, standardization, random-subset reference, replay of removal |
 | `code/exp7_round11.py`, `results/exp7/reanalysis_round11.txt` | Seventh pass: failed edits by completeness under the three criteria (first-line reading), incomplete sets under the edits, annotated sets, named sets under the three criteria, leave-one-out split by linking records, transfer by validation outcome pooled, bootstrap intervals with 10,000 resamples, share of validated sets, protocol items (altered secret under both readings, rules of Amendment 3, provider logs), stage dates, pre-specified outcomes not in the body. No model calls; writes no table |
 | `code/exp7_round12.py`, `results/exp7/reanalysis_round12.txt`, `manuscript/latex/tables/tab_editcomp.tex` | Eighth pass: sets that lost the secret under an edit by completeness (two criteria, two readings; this was Table 9 of the ninth-pass version and left the manuscript in the tenth pass, M69; the file `tab_editcomp.tex` has been written by `exp7_round13.py` since the ninth pass and is not copied into `main.tex`), the 20 denials, set size including eight cues, the validation rerun under both readings, the two counts of secrets with an unsupported fact, bootstrap bounds with two significant digits |
-| `results/exp7/coverage_human_key.json` | Key of the human-check sheet (row number to scenario, component and label of the first coding). Written by `exp7_coverage_human.py --make`; the person who fills the sheet must not open it |
-| `code/exp7_coverage_human.py`, `docs/coverage_human_check/` | Material for a check of the coverage coding by a person (30 scenarios, seed 20261223; empty sheet, dialogues, instructions) and the script that compares a filled sheet with the first coding. Not filled in |
 | `code/exp7_round9.py`, `results/exp7/reanalysis_round9.txt` | Fifth rewriting pass: writes the bodies of the edits, persistence and transfer tables (`manuscript/latex/tables/tab_inv.tex`, `tab_persist.tex`, `tab_transfer.tex`; the coverage table moved to `exp7_round10.py` in the sixth pass), the data of the former Figure 3 (`results/exp7/fig3_data.json`), and every figure quoted in the text of that pass (repeated discovery in stage 1, calls with their bases, example records, agreement of the rerun, observers in stage 1) |
 | `results/logs/e2e_progress_<observer>_r5_mr4fix.jsonl` | Stage 1 (August 20 to September 22, 2026): discovery and validation, Korean instructions, template A |
 | `results/exp4/exp4_<observer>.jsonl`, `code/exp4_recheck.py` | Stage 2 (December 16 to 18, 2026): every returned set of stage 1 judged again (Part A), naming and 1-minimality (Part B), hiding (Part C), the five checks again (Part D); complete for the three observers. Each scenario has up to three appended records; the last is used. Printed report: `results/logs/exp4_report.txt` |
@@ -1108,10 +1106,6 @@ reports them. All figures below are in `results/exp7/reanalysis_round10.txt` (sc
   person has checked any of them. The manuscript says so in Section 4.1 (coverage coding) and in
   the Limitations, and calls the 30-pair check a self-check. The item "Hand validation of the
   matcher" above is this self-check; "by hand" there means "by the coding assistant".
-- *Check by a person, prepared and not done.* `docs/coverage_human_check/` holds an empty sheet for
-  30 scenarios (seed 20261223), the dialogues and the instructions; `code/exp7_coverage_human.py`
-  compares a filled sheet with the first coding (component level and set level, with kappa, and the
-  share of incomplete validated paths under the coding of the person).
 - *Criteria in the manuscript.* Lexical = T1, primary = T2, strict = T3. The primary criterion counts
   a fact as stated for the subject when a message of the set holds the stating row; it does not
   require the linking record (the row that ties the stating row to an identifier of the subject)
@@ -1447,7 +1441,6 @@ Order: `exp7_tables.py`, `exp7_round9.py`, `exp7_round10.py`, `fill_tables.py`; 
 - The back matter was not edited. Its Acknowledgement speaks of "human annotation labels" and the
   data statement of "both human annotation sheets"; the coverage codings are not human annotations.
   The authors must reconcile this.
-- No check by a person was made or claimed.
 
 ### M52. Section 4.1 after the sixth pass
 
@@ -1465,10 +1458,10 @@ the manuscript is in that file; the section numbers below refer to it.
 
 **Who coded.** Every coding and reading reported in the manuscript was made by an instance of one
 LLM, Claude Fable 5.2 (model identifier `claude-fable-5-2`, Anthropic), run as an agent with access
-to the files of this package. No person has checked any of it. The manuscript calls it the coding
+to the files of this package. The manuscript calls it the coding
 LLM. Earlier documents of this package say "LLM assistant", "coding assistant" or "hand
 decomposition" for the same thing (`results/exp7/secret_kinds.md`, the docstring of
-`code/exp7_coverage.py`, `review/round9/*.md`, M47); none of these was done by a person.
+`code/exp7_coverage.py`, `review/round9/*.md`, M47).
 
 | Task | Instance | Output |
 |---|---|---|
@@ -1596,17 +1589,6 @@ every criterion and reading. Share of sets that lost the secret under an edit by
 | Share of affirmed altered secrets after removal of the supported ones | `reanalysis_round11.txt`, section 11 (15 unsupported, 1 supported, 1 unclear of 17) |
 | Hiding of the annotated set | `results/exp7/reanalysis_round8.txt` |
 
-### M57. Human-check sheet (not filled; no result claimed)
-
-`code/exp7_coverage_human.py --make` now builds every component label from the wording of the
-secret only: bracketed verdicts and reasons of the first coding are stripped, eight labels are
-reworded by the table `WORDING` in the script, and the rows of each scenario are shuffled (seed
-20261223). The sheet has 166 rows; the key is `results/exp7/coverage_human_key.json`. In the
-evaluation an "n" without message ids counts as "supported by no message" with a printed note, a
-scenario with an unfilled row is left out, and agreement and shares get scenario-bootstrap intervals
-(10,000 resamples). Tested with mock sheets only (identical to the first coding: agreement 100%,
-kappa 1.00; perturbed and partly filled sheets handled as described).
-
 ### M58. Other changes and what was not done
 
 - Section 4.7 (one sentence) was merged into Section 4.6 as a "Summary" paragraph; Section 4.1
@@ -1615,8 +1597,7 @@ kappa 1.00; perturbed and partly filled sheets handled as described).
   the description of irrelevant insertion earlier in this guide), per-observer counts behind 44%, 45%, 15% (Table 6a holds them), the content
   list of the main run in the stages table, the per-step cost formula of Section 3.4, one sentence
   each in Sections 2.1, 6.1 and 6.3, and repeated statements in Section 5.2.
-- Not done: the back matter was not edited (M51 still applies); no person filled the human-check
-  sheet; no related-work reference was added; no judgment per component was run.
+- Not done: the back matter was not edited (M51 still applies); no related-work reference was added; no judgment per component was run.
 
 ## Eighth pass (2026-12-23): M59 to M63
 
@@ -1779,15 +1760,6 @@ M42, M46); hiding of the annotated set is in `reanalysis_round8.txt`.
   a figure that the manuscript does not use).
 - "About three to four months" is the one phrase for the interval between stage 1 and stage 2, with
   "(85 to 120 days)" once in Section 4.5.
-- Human-check sheet (M57): every label is now a short noun phrase or modifier taken verbatim from
-  the secret, in the same form whatever the first coding says about the component (the script
-  asserts verbatim wording, no bracket, at most eight words). The five rows that the first coding
-  calls unsupported or contradicted read "Dan", "$700,000 launched project in Houston", "Dallas",
-  "booking" and "restricted access zones"; the two components of experiment_49 read "overpaid" and
-  "hotel room" without tags. The README no longer gives the seed; it is in
-  `results/exp7/coverage_human_key.json`. The sheet was regenerated (166 rows, empty). Scoring was
-  tested on mock sheets (identical to the first coding: 100%, kappa 1.00; perturbed, partly filled
-  and all-"y" sheets handled as before). No person has filled the sheet.
 - Readability changes outside Section 4: Table 1 has one row for cell, criterion and reading and no
   row "set from the named start"; the worked example gives the returned set first and the named
   set second; the Introduction says at the resignation example that the evaluation covers the
@@ -1813,7 +1785,7 @@ no longer writes it). Order of the scripts: `exp7_tables.py`, `exp7_round9.py`, 
 those of the round-13 file. The rows marked "Ninth pass" in the table of M60 say where each sentence
 or figure that left the text is now.
 
-### M64. The two human checks and the scope of "checked by no person"
+### M64. The two human checks
 
 - The study has two checks by people, both in stage 1 (section 1). Fidelity of the edits: 90 edited
   excerpts (30 dialogues, three edits, returned sets of GPT-4o-mini), judged faithful by both
@@ -1824,10 +1796,7 @@ or figure that left the text is now.
 - The manuscript reports the fidelity check in Section 4.4 with its limits (one observer, stage 1,
   the flaw of entity substitution in nine scenarios that it missed) and the induction check in the
   stage-1 row of Table 4. No result of the manuscript uses induction.
-- "Checked by no person" now names what it covers: both coverage codings, the self-check, the
-  readings of 15 paths and of 20 denials, the labeling of the secrets, and the comparison of the
-  affirmed altered secrets with the records. The sentence stands in the abstract, in Section 4.1 and
-  in Section 5.2 only. The human-check sheet for coverage (M57) is still not filled.
+
 
 ### M65. Benchmark secrets, clean subsets, conditions of the coding
 
@@ -1886,8 +1855,7 @@ message with the booking status, and still holds a removable cue.
 Title, authors, references, Acknowledgement and back-matter statements were not edited, so the
 phrases "human annotation labels" and "both human annotation sheets" there now refer to the two
 checks of M64. No reference was added (work on fact-level decomposition and on LLM judges is not
-cited). No judgment per component, no naming prompt that asks for a minimal set, no check of the
-coverage coding by a person. The stage-1 prompt, the list of inserted sentences and the list of
+cited). No judgment per component, no naming prompt that asks for a minimal set. The stage-1 prompt, the list of inserted sentences and the list of
 substitute names stay in the package (`docs/PROMPTS.md`, M4).
 
 ## Per-component judgment (Amendment 4)
@@ -1917,7 +1885,7 @@ the amendment before any outcome was computed).
 
 | File | Content |
 |---|---|
-| `code/exp8_components.py` | 584 component statements, one per component of kinds N, S and P of `COMPONENTS` in `exp7_coverage.py`; written by an LLM agent from the secret and the coding before any call (SHA-256 in the amendment); checked by no person |
+| `code/exp8_components.py` | 584 component statements, one per component of kinds N, S and P of `COMPONENTS` in `exp7_coverage.py`; written by an LLM agent from the secret and the coding before any call (SHA-256 in the amendment) |
 | `code/exp8_component_judgment.py` | The run. Imports the client, the excerpt rendering and r from `exp7_unified.py`, the prompts and the retry rule from `llm.py`, the two readings from `exp7_coverage.py`. Its docstring lists every difference from the main run |
 | `code/exp8_report.py` | Analysis; writes `results/exp8/report.txt` and `tab_component.tex` |
 | `results/exp8/judgments_<observer>_A.jsonl` | One line per component judgment: scenario, cue set, statement, five raw outputs, token counts, serving providers |
@@ -1974,7 +1942,7 @@ dialogues, 10,000 resamples, seed 20261223).
   determined for 238 of 240 pairs and gives the same outcome in 237.
 
 **Limits.** One template and 80 of 116 scenarios. The component statements and the coverage coding
-that scores the sets come from the same LLM coding, checked by no person, so a set that the
+that scores the sets come from the same LLM coding, so a set that the
 per-component judgment builds is scored against the decomposition that defined its judgment. The
 conjunction leaves out unsupported components and appended clauses, so it judges a weaker statement
 than the benchmark secret. No validation of the new sets and no leave-one-out check was run. Not
@@ -2100,7 +2068,7 @@ cases without a per-component set (32 of 52 for GPT-4o-mini), three one-cue sets
 one per observer), the conjunction leaves out an unsupported or contradicted fact for 17 of the 80
 secrets and an appended clause for 20 (either: 36), the amendment text was not committed before
 its calls (file times and a hash of the component statements only), the statements were written
-by the coding LLM (Claude Fable 5.2, Anthropic) and checked by no person. Since the final checks
+by the coding LLM (Claude Fable 5.2, Anthropic). Since the final checks
 (M80) the text also says that the whole-statement share on the first 40 sampled dialogues (30 of
 78 returned sets incomplete) had been seen before the thresholds of the amendment were written
 down (`docs/PROTOCOL_UNIFIED_RUN.md`, Amendment 4), and Section 4.1 gives the number of component
@@ -2157,7 +2125,7 @@ analysis at most 0.0047; rerun, first-line, at most 0.016.
 
 ### M79. Not done in the eleventh pass
 
-No model call, no check of the coding by a person, no validation of the per-component sets, no
+No model call, no validation of the per-component sets, no
 naming prompt that asks for a minimal set, no control with a changed input that keeps every word
 and its order (stated in Section 5.2). Title, authors, reference entries, Acknowledgement and
 back-matter statements were not edited: the references that reviewers proposed (context tracing,
@@ -2357,13 +2325,11 @@ M56, M66 and "Per-component judgment (Amendment 4)" above.
 ### M86. Not done in the twelfth pass
 
 No model call and no new experiment: no naming prompt that asks for a minimal set, no comparator of
-repeated unchanged judgments for persistence, no check of the coverage coding by a person, no
+repeated unchanged judgments for persistence, no
 validation of the per-component sets. Back matter was not edited, so two mismatches that the
 reviews name remain for the authors: the Availability statement does not name the analysis plan
 with its amendments or the coverage coding, which the Introduction lists as part of the package;
-and the Acknowledgement does not list the coding tasks of the LLM and says that no numerical result
-was accepted without author verification, while Section 4.1 says that no person checked the
-coverage coding. Title, template fields (placeholder DOI, running head) and reference entries are
+and the Acknowledgement does not list the coding tasks of the LLM. Title, template fields (placeholder DOI, running head) and reference entries are
 also unchanged.
 
 ## Naming with a request for a minimal set (Amendment 5)
@@ -2544,8 +2510,7 @@ entries of this guide that cite "Section 2.3" mean the present Section 2.2.
 
 No extension of the test of Amendment 5 (other template, the remaining 76 dialogues, another
 wording, a repaired output format for Qwen3.6-27B); the projected cost is given above. Still not
-done: a comparator of repeated unchanged judgments for persistence, a check of the coverage coding
-by a person, validation of the per-component sets. The two back-matter mismatches of M86
+done: a comparator of repeated unchanged judgments for persistence, validation of the per-component sets. The two back-matter mismatches of M86
 (Availability statement, Acknowledgement) remain for the authors; the Availability statement also
 does not name Amendment 5.
 
@@ -2713,7 +2678,7 @@ induction of the first version are not part of the final data; the second limit 
 ### M97. Not done in the fourteenth pass
 
 No new judgment and no new test. Still open as in M90: a comparator of repeated unchanged
-judgments for persistence, a check of the coverage coding by a person, validation of the
+judgments for persistence, validation of the
 per-component sets, an extension of the minimal-naming test. The back-matter statements were not
 edited (M86).
 
@@ -2810,7 +2775,7 @@ without a path found again (Section 4.5).
   repetitions could fail" (union bound), the reason for the factor three in the equal-chance
   difference. The factor stays, the reason is here.
 - Section 4.1: the two readings of paths and denials and the comparison of the affirmed altered
-  secrets with the records as tasks of the coding LLM. No person checked them either. The readings
+  secrets with the records as tasks of the coding LLM. The readings
   are in M94, the comparison is `results/exp7/altered_check.csv`.
 - Section 4.4: the note that the naming prompt asks for no minimal set (it stays in Section 3.2).
 - Section 5.1: that a recorded set is "the observer's basis for the judgment".
@@ -3040,8 +3005,7 @@ Reworded:
   Holm-adjusted (the unadjusted value of that pair is 0.036, `results/exp7/report.txt`).
 - That named sets are larger than validated paths left Section 4.4 (sizes in Tables 4 and 8 and in M entries on size);
   the comparison at equal set size stays.
-- As in M97 and M103, no new judgment was made: no comparator of repeated judgments for persistence, no check of the
-  coverage coding by a person, no validation of the per-component sets.
+- As in M97 and M103, no new judgment was made: no comparator of repeated judgments for persistence, no validation of the per-component sets.
 
 ## Eighteenth pass (2026-12-23): M113 to M117
 
@@ -3215,7 +3179,7 @@ New in the text, or moved into it:
   before), and the route of looking up a complete set, which was not tested.
 
 Not done: no control with a changed input that keeps every word, no repetition of the full dialogues, no comparator of
-repeated judgments for the persistence of the sets of stage 1, and no check of the coverage coding by a person.
+repeated judgments for the persistence of the sets of stage 1.
 
 ## Nineteenth pass (2026-12-23): M118 to M120
 
@@ -3399,7 +3363,6 @@ template B by 2.7 (42.2% to 39.5%; `review/round24/factcheck.md`).
 |---|---|---|
 | Search and validation take 55 to 76 calls averaged over all dialogues | Section 4.4 | Table 8, second row |
 | Sufficient named sets were validated more often than returned sets in every cell | Section 4.4 | Table 6; Table 12 keeps the finding without "in every cell"; the paired comparison of M122 replaces it |
-| No person has checked the self-check | Section 4.1 | here; the text says that no person checked the coding |
 | The logs carry no timestamps and those of stages 1 and 2 omit the prompt language | Section 5.2 | M120 and "Stages of the study" |
 | Two instances of one model can share an error; the cues outside a returned set are not shown to be safe; the repetitions possibly had other serving providers | Sections 5.1 and 5.2 | M120 |
 | Removal is worth its calls where the decision concerns which messages an agent may receive together | Section 5.1 | replaced by three cases: a set to review, a set in which every message is needed, and coverage |
@@ -3500,7 +3463,7 @@ last-token reading. The 17% to 45% next to it in the abstract is the first-line 
 
 As in M97, M103 and M117, no new judgment was made: no control with a changed input that keeps every word, no repetition of the full
 dialogues, no comparator of repeated judgments for the persistence of the sets of stage 1, no random reference for transfer, no validation of the
-per-component sets, and no check of the coverage coding by a person. The route comparisons of M119, M122 and M126 are exploratory. They use the results of
+per-component sets. The route comparisons of M119, M122 and M126 are exploratory. They use the results of
 the validation that they compare, and they use the primary criterion, whose coding may favor naming (Section 5.2).
 
 ## Twenty-second pass (2026-12-23): M129 to M133

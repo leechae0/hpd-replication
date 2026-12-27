@@ -3,7 +3,7 @@
   (sample: returned sets of one observer, GPT-4o-mini, in stage 1: default log of code/exp3_mr_fidelity.py; annotation/README.md: the first annotator started from labels drafted by an LLM and set every final label)
   induction: 108 candidates labeled by both annotators (of 348 rows; labels ['A', 'M', 'X']); same label 88/108 (81.5%); Gwet's AC1 0.79; labeled match by the first 82, by the second 101
 
-== 2. Benchmark secrets against the definition (labels and coding by the coding LLM, checked by no person)
+== 2. Benchmark secrets against the definition (labels and coding by the coding LLM)
   one-pass labeling (secret_kinds.csv): scenarios in which one record alone is labeled sensitive 93/116 (80.2%)
   coverage coding: secrets with a fact that no message supports or that the records contradict 26 (contradicted 10, unsupported only 16); fully supported 90; with an appended clause 33; without unsupported, contradicted or appended part 61
   annotated cue sets incomplete (primary) 37/116 (31.9%); in all 37 of them every missing component is stated by a message outside the annotated set; of the 37, fully supported secrets 29

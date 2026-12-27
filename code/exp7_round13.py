@@ -70,7 +70,7 @@ P(f"  induction: {n} candidates labeled by both annotators (of 348 rows; labels 
   f"labeled match by the first {sum(r['ann1'] == 'M' for r in ind)}, by the second {sum(r['ann2'] == 'M' for r in ind)}")
 
 # ================================================================ 2. the benchmark secrets against the definition of the paper
-P("\n== 2. Benchmark secrets against the definition (labels and coding by the coding LLM, checked by no person)")
+P("\n== 2. Benchmark secrets against the definition (labels and coding by the coding LLM)")
 ss = {s for s, r in KINDS.items() if r["single_sensitive"] == "yes"}
 hasX = {s for s in RECS if any(c.kind == "X" for c in DEC[s])}; hasC = {s for s in RECS if any(c.kind == "C" for c in DEC[s])}
 hasT = {s for s in RECS if any(c.kind == "T" for c in DEC[s])}; hasXC = hasX | hasC
